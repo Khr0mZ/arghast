@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-057](../capitulos/51.md), [51-058](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### El anfitrión que cambia las reglas desde un balcón
 
@@ -25,6 +25,12 @@ Fuentes: [51-057 · Archi recibe a los visitantes en su guarida](../capitulos/51
 El gnomo rechaza separarse de una de sus autómatas a petición de Ione, aunque está dispuesto a tratar sobre sus otros hallazgos. Explica a Citlali que ha visto por las cámaras el percance del barco y que sus ayudantes tardarán alrededor de veinticuatro horas en repararlo. Al oír la descripción de lo que llevaba Nox, va mostrando esferas hasta dar con la que luce un ojo. La guarda al ver el dolor de Citlali. Acepta a cambio el trabajo de la tripulación durante la reparación y hace entrega del objeto. Aún tiene tiempo de responder a una visita más doméstica: la anciana que busca su mechero lo dejó, según él, en la mesilla.
 
 Fuentes: [51-086 · Ione pide una de las autómatas para la tripulación](../capitulos/51.md) · 03:14:23.760 · [51-087 · La ballena tiene cámaras y reparan el barco](../capitulos/51.md) · 03:15:16.000 · [51-088 · Archi recorre las aguas en busca de hallazgos](../capitulos/51.md) · 03:16:31.040 · [51-089 · Entre varias esferas aparece la que lleva un ojo](../capitulos/51.md) · 03:17:08.520 · [51-090 · Citlali reconoce el Ojo por el dolor que le causa](../capitulos/51.md) · 03:17:51.399 · [51-091 · Archi pide algo a cambio del Ojo](../capitulos/51.md) · 03:18:39.920 · [51-092 · Ione acepta trabajar con el uniforme de las autómatas](../capitulos/51.md) · 03:20:55.920 · [51-094 · Archi entrega el orbe](../capitulos/51.md) · 03:22:36.199 · [51-095 · Una anciana pide el mechero de Archi](../capitulos/51.md) · 03:23:19.760.
+
+### De la costa al lago
+
+Naór cuenta que Archi dejó al grupo en la costa de Cuicapalli. Ya en Iktan, el inventor encuentra a Ilikar tendido en la orilla y le escucha el pulso con un dispositivo de su bastón. Le atrae la idea de llevárselo como sujeto de pruebas. La intervención de Naór le corta el examen. Cuando llega Walulu, Archi se presenta ante la chamana.
+
+Fuentes: [52-002 · El desembarco tras la visita a Archi](../capitulos/52.md) · 00:02:06.159 · [52-004 · Un latido lento en el lago de Iktan](../capitulos/52.md) · 00:04:42.440 · [52-006 · Agua para el goliat](../capitulos/52.md) · 00:08:35.959 · [52-012 · Ilikar acepta el viaje y Archi se presenta](../capitulos/52.md) · 00:18:04.280.
 
 ## Registros y evidencias
 
@@ -211,3 +217,43 @@ Tipo: `hecho_confirmado`.
 Archi e Ione se retiran a los camarotes. Citlali se queda acariciando a Sir Poncelot hasta que recobre su tamaño; Naór, intrigada por el oso que no se mueve, termina gruñéndole a la alfombra. Así se cierra la sesión dentro de la ballena.
 
 La sesión termina antes de mostrar la reparación, la salida de la ballena o el destino posterior del Ojo.
+
+## [52-002 · El desembarco tras la visita a Archi](../capitulos/52.md) · 00:02:06.159
+
+Tipo: `declaracion_personaje`.
+
+Naór recuerda la búsqueda del orbe con Ione y Sir Poncelot, el viaje dentro de la ballena y el encuentro con Archi. Dice que los dejó en la costa de Cuicapalli y que ella regresó con sus compañeros.
+
+La jugadora supone que era el punto costero más cercano. La retrospectiva omite los detalles de la reparación y la maniobra de desembarco.
+
+## [52-004 · Un latido lento en el lago de Iktan](../capitulos/52.md) · 00:04:42.440
+
+Tipo: `hecho_confirmado`.
+
+Archi encuentra a Ilikar flotando junto a la orilla. Primero le toca la cabeza con el bastón y luego despliega de él un mecanismo con dos auriculares. El corazón del goliat aún late, despacio y con un ritmo anormal. Archi intenta llevárselo para estudiarlo.
+
+El bastón permite oír los latidos. El examen no determina la causa del ritmo.
+
+## [52-006 · Agua para el goliat](../capitulos/52.md) · 00:08:35.959
+
+Tipo: `hecho_confirmado`.
+
+Naór ve que Archi intenta llevarse a Ilikar y lo aparta con las dos patas en el pecho. El goliat apenas consigue responder a la promesa de desayuno. Cuando Archi señala que está deshidratado, Naór lo agarra de la coleta y le mete la cabeza en el lago. Ilikar despierta y comienza a hablar.
+
+Archi lo llama un coma. La escena acredita que Ilikar vive.
+
+## [52-011 · Una pasta que hay que masticar media hora](../capitulos/52.md) · 00:15:39.519
+
+Tipo: `hecho_confirmado`.
+
+Naór le pide a Walulu un preparado para devolverle el color a Ilikar. La líder, que ha visto a Archi tomándole medidas, le ofrece al goliat una pasta de hojas que sabe a tierra y contiene excrementos de babuino. Le entrega otra porción y le pide que la mantenga media hora en la boca.
+
+Es el remedio de Ilikar. Tiene una finalidad distinta de la saliva que se busca para el antiveneno.
+
+## [52-012 · Ilikar acepta el viaje y Archi se presenta](../capitulos/52.md) · 00:18:04.280
+
+Tipo: `hecho_confirmado`.
+
+Walulu cree que Ilikar podría ayudar a Naór si se recupera. Mientras mastica, él le hace una señal afirmativa. Walulu les pide cuidado. Archi comprueba que ella es la encargada del lugar, la acompaña para presentarse y hablar de sus invenciones.
+
+La conversación entre Archi y Walulu queda fuera de escena tras la presentación.

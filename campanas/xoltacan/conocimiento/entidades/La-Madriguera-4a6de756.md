@@ -12,7 +12,7 @@ Base para revisar equivalencia: [16-018](../capitulos/16.md).
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Alojamiento y ropa en Cuicapalli
 

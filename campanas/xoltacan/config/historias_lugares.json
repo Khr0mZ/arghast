@@ -1,5 +1,5 @@
 {
-  "revisado_hasta": 51,
+  "revisado_hasta": 52,
   "entidades": {
     "Atlan": [
       {
@@ -45,6 +45,14 @@
         "referencias": [
           "51-005",
           "51-006"
+        ]
+      },
+      {
+        "titulo": "La espera en Iktan",
+        "texto": "A su vuelta Naór sigue preguntándose dónde estará el emisario que esperaba de Atlan. Piensa en pedirle soldados a Walulu para salir a buscarlo. Más tarde, al conocer a Glob y Lime, se presenta como princesa de su pueblo.",
+        "referencias": [
+          "52-005",
+          "52-022"
         ]
       }
     ],
@@ -185,6 +193,15 @@
           "50-082",
           "50-083",
           "50-087"
+        ]
+      },
+      {
+        "titulo": "Una vuelta a la costa y noticias de ataque",
+        "texto": "Naór sitúa en la costa de Cuicapalli el regreso desde la ballena de Archi. Más tarde Walulu le cuenta que tiene noticias de un ataque en Cuicapalli. La chamana necesita reponer los medios con que esperaba contrarrestar el veneno, y en la jungla cercana se abre la grieta por la que llegan dos nuevos viajeros.",
+        "referencias": [
+          "52-002",
+          "52-009",
+          "52-013"
         ]
       }
     ],
@@ -691,6 +708,17 @@
         "referencias": [
           "51-009",
           "51-010"
+        ]
+      },
+      {
+        "titulo": "Dos huéspedes ante el altar",
+        "texto": "La guardia reconoce a Naór en el camino de regreso con Ilikar. Glob y Lime atraviesan una ciudad de casas de madera para entrar en la capilla de piedra donde trabaja Walulu. Allí entregan su carga y reciben la bienvenida de la chamana. De la visita sale también un encargo para Naór: ocuparse de las nuevas llegadas.",
+        "referencias": [
+          "52-071",
+          "52-072",
+          "52-073",
+          "52-074",
+          "52-075"
         ]
       }
     ],
@@ -1506,6 +1534,15 @@
           "50-075",
           "50-076"
         ]
+      },
+      {
+        "titulo": "La noticia llega a Naór",
+        "texto": "Walulu cuenta a Naór que la expedición halló las raíces envenenadas y una planta que devolvía los muertos. Da el árbol por muerto. Naór pregunta por los yuan-ti y por la protección de Iktan; la chamana ignora quién provocó la pérdida y explica que necesitaba la resina para un antiveneno.",
+        "referencias": [
+          "52-008",
+          "52-009",
+          "52-010"
+        ]
       }
     ],
     "Ballena de Archi": [
@@ -1537,6 +1574,13 @@
           "51-087",
           "51-088",
           "51-098"
+        ]
+      },
+      {
+        "titulo": "El desembarco que recuerda Naór",
+        "texto": "La siguiente noticia de la tripulación llega por Naór, que ya ha vuelto a Iktan. Cuenta que Archi los dejó en la costa de Cuicapalli. Su testimonio sitúa el desembarco, aunque no describe qué hicieron para sacar el barco ni cómo terminó su reparación.",
+        "referencias": [
+          "52-002"
         ]
       }
     ],
@@ -1571,6 +1615,22 @@
           "51-052",
           "51-053",
           "51-055"
+        ]
+      }
+    ],
+    "Estanque de los cuellos largos": [
+      {
+        "titulo": "De abrevadero a paso de la estampida",
+        "texto": "Un cuello que sobresale entre los árboles anuncia la presencia de los herbívoros. En el agua y en las orillas conviven varias especies; Naór explica lo peligroso que sería encontrarse delante si se asustasen. Glob se acerca a pedir la muestra mientras los demás se reparten cerca de los arbustos. El sonido que llega del noreste vacía el abrevadero. Los troncos caen con el paso del depredador y los animales se han alejado cuando termina el combate.",
+        "referencias": [
+          "52-031",
+          "52-033",
+          "52-034",
+          "52-038",
+          "52-044",
+          "52-052",
+          "52-057",
+          "52-065"
         ]
       }
     ]

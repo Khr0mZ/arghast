@@ -17,14 +17,15 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Anillo familiar de Erendriel](entidades/Anillo-familiar-de-Erendriel-c7122c90.md) | 05, 12, 28 | 3 |
 | [Antorchas verdes del templo yuan-ti](entidades/Antorchas-verdes-del-templo-yuan-ti-8c2df68a.md) | 49 | 2 |
 | [Arcan](entidades/Arcan-575a8930.md) | 20 | 1 |
-| [Archi](entidades/Archi-22babde5.md) | 51 | 23 |
+| [Archi](entidades/Archi-22babde5.md) | 51, 52 | 28 |
 | [Armin](entidades/Armin-c0521ab7.md) | 07, 09, 11, 12, 13, 15, 16, 21, 23, 35, 42, 43 | 12 |
-| [Atlan](entidades/Atlan-519e55fc.md) | 17, 20, 31, 41, 45, 48, 50, 51 | 18 |
+| [Atlan](entidades/Atlan-519e55fc.md) | 17, 20, 31, 41, 45, 48, 50, 51, 52 | 20 |
 | [Autómatas de la ballena de Archi](entidades/Autómatas-de-la-ballena-de-Archi-07458f53.md) | 51 | 27 |
 | [Axi](entidades/Axi-076869f2.md) | 02, 06, 09, 10, 11, 12, 13, 15, 17, 18, 20, 21, 22, 27, 33 | 165 |
 | [Ayoto](entidades/Ayoto-7c7c4eff.md) | 02, 04, 08, 10, 13, 14, 16, 18, 19, 22, 27, 29, 39, 44 | 205 |
+| [Baba de dinosaurio para Walulu](entidades/Baba-de-dinosaurio-para-Walulu-246dba93.md) | 52 | 8 |
 | [Babs](entidades/Babs-3adc62fc.md) | 02, 07, 09, 13, 24, 38, 42, 46 | 11 |
-| [Ballena de Archi](entidades/Ballena-de-Archi-1980631c.md) | 51 | 32 |
+| [Ballena de Archi](entidades/Ballena-de-Archi-1980631c.md) | 51, 52 | 33 |
 | [Beso de sirena](entidades/Beso-de-sirena-8c103afc.md) | 49 | 1 |
 | [Bling](entidades/Bling-bc5b046d.md) | 03, 04, 06, 08, 10, 11, 12, 14, 16, 19, 21, 22, 25, 26, 28, 34, 36, 41 | 230 |
 | [Botellas antitoxina de la cueva](entidades/Botellas-antitoxina-de-la-cueva-6f835d9d.md) | 48 | 4 |
@@ -46,7 +47,7 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Citlali](entidades/Citlali-7eb580a0.md) | 01, 02, 03, 04, 07, 08, 09, 10, 11, 12, 15, 16, 18, 19, 22, 23, 24, 25, 28, 32, 33, 34, 37, 39, 41, 43, 46, 48, 49, 51 | 336 |
 | [Claro de los restos envenenados](entidades/Claro-de-los-restos-envenenados-bd7fbf82.md) | 40 | 3 |
 | [Clolgedranx](entidades/Clolgedranx-00df299b.md) | 31, 39, 40, 41, 42, 47, 48, 49, 50 | 92 |
-| [Colegio de Iktan](entidades/Colegio-de-Iktan-68dc028f.md) | 45, 46, 47, 48, 50 | 21 |
+| [Colegio de Iktan](entidades/Colegio-de-Iktan-68dc028f.md) | 45, 46, 47, 48, 50, 52 | 22 |
 | [Collar antiguo de oro con gemas](entidades/Collar-antiguo-de-oro-con-gemas-3d905793.md) | 04, 05 | 4 |
 | [Collar de Blink](entidades/Collar-de-Blink-46915cef.md) | 19, 21, 22, 25, 26, 28 | 13 |
 | [Collar de plata de Leo](entidades/Collar-de-plata-de-Leo-f78f577f.md) | 21 | 3 |
@@ -60,10 +61,11 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Criatura serpentina que ataca al corcel](entidades/Criatura-serpentina-que-ataca-al-corcel-7948a4be.md) | 49 | 1 |
 | [Criatura tentacular del altar](entidades/Criatura-tentacular-del-altar-48831e3e.md) | 45 | 9 |
 | [Cuchillas Negras](entidades/Cuchillas-Negras-4efaf7d7.md) | 11 | 1 |
+| [Cuellos largos del estanque](entidades/Cuellos-largos-del-estanque-46933d40.md) | 52 | 17 |
 | [Cueva de la Hoja Caída](entidades/Cueva-de-la-Hoja-Caída-20edad06.md) | 30 | 4 |
 | [Cueva del lago cercano a Cuicapalli](entidades/Cueva-del-lago-cercano-a-Cuicapalli-a70a1ca5.md) | 44 | 5 |
 | [Cueva envenenada explorada por el grupo](entidades/Cueva-envenenada-explorada-por-el-grupo-ba71b17d.md) | 48 | 56 |
-| [Cuicapalli](entidades/Cuicapalli-93f3918c.md) | 01, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 39, 40, 41, 44, 46, 50 | 70 |
+| [Cuicapalli](entidades/Cuicapalli-93f3918c.md) | 01, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 39, 40, 41, 44, 46, 50, 52 | 73 |
 | [Devorafango](entidades/Devorafango-19096b0a.md) | 44 | 24 |
 | [Diario de capitán del mercante](entidades/Diario-de-capitán-del-mercante-7f77e970.md) | 14 | 2 |
 | [Diario Terran del nawal](entidades/Diario-Terran-del-nawal-5733150d.md) | 08, 10, 11, 12, 35 | 9 |
@@ -85,6 +87,7 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Espada invocada de Oghma](entidades/Espada-invocada-de-Oghma-726887ac.md) | 50 | 5 |
 | [Espinas del Devorafango](entidades/Espinas-del-Devorafango-a86c9a6a.md) | 44 | 9 |
 | [Estandarte de Eleanor](entidades/Estandarte-de-Eleanor-837678a0.md) | 43 | 1 |
+| [Estanque de los cuellos largos](entidades/Estanque-de-los-cuellos-largos-a2cafc88.md) | 52 | 6 |
 | [Estatua del campeón](entidades/Estatua-del-campeón-0200420a.md) | 51 | 4 |
 | [Estatuas trampa del templo yuan-ti](entidades/Estatuas-trampa-del-templo-yuan-ti-05907089.md) | 49 | 6 |
 | [Eztli](entidades/Eztli-aa25ee65.md) | 34, 39, 43, 46, 48 | 35 |
@@ -96,11 +99,12 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Fuerte Aurora](entidades/Fuerte-Aurora-a4c5c23c.md) | 07, 12, 23, 26, 28, 35, 37, 42, 51 | 17 |
 | [Fular de alas de mosca de Ione](entidades/Fular-de-alas-de-mosca-de-Ione-e38231b0.md) | 42 | 1 |
 | [Gemas del collar antiguo](entidades/Gemas-del-collar-antiguo-0563c688.md) | 04, 06, 07, 09, 10, 11 | 11 |
+| [Glob](entidades/Glob-18d00f7d.md) | 52 | 41 |
 | [Gobs](entidades/Gobs-b5170ecf.md) | 08, 09, 10, 11, 24, 26, 42, 43 | 10 |
 | [Gorro de capitana de Ione](entidades/Gorro-de-capitana-de-Ione-bf4d4070.md) | 42 | 1 |
-| [Gran Árbol Anciano](entidades/Gran-Árbol-Anciano-6fb9447d.md) | 50 | 21 |
+| [Gran Árbol Anciano](entidades/Gran-Árbol-Anciano-6fb9447d.md) | 50, 52 | 23 |
 | [Granja de Patata](entidades/Granja-de-Patata-e043db80.md) | 15, 16, 47, 49 | 7 |
-| [Guardia de Iktan](entidades/Guardia-de-Iktan-17ab0cd4.md) | 47, 49, 50 | 6 |
+| [Guardia de Iktan](entidades/Guardia-de-Iktan-17ab0cd4.md) | 47, 49, 50, 52 | 7 |
 | [Guayacán](entidades/Guayacán-c518627b.md) | 22, 27, 30, 40, 44 | 82 |
 | [Gustavo](entidades/Gustavo-ec29b76d.md) | 02, 09, 38 | 3 |
 | [Guía sirénida enviada por Maris](entidades/Guía-sirénida-enviada-por-Maris-8830c537.md) | 45 | 13 |
@@ -108,11 +112,11 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Herrero de Cuicapalli](entidades/Herrero-de-Cuicapalli-1106fdb1.md) | 44 | 2 |
 | [Hospital de Shiaru](entidades/Hospital-de-Shiaru-67a23d77.md) | 08, 24 | 3 |
 | [Humo del Paso de los Muertos](entidades/Humo-del-Paso-de-los-Muertos-36fcb957.md) | 16 | 1 |
-| [Iktan](entidades/Iktan-335d5cc8.md) | 01, 17, 19, 20, 31, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 50, 51 | 137 |
-| [Ilikar](entidades/Ilikar-755f167e.md) | 38, 40, 42, 43, 45, 46, 50 | 66 |
+| [Iktan](entidades/Iktan-335d5cc8.md) | 01, 17, 19, 20, 31, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52 | 147 |
+| [Ilikar](entidades/Ilikar-755f167e.md) | 38, 40, 42, 43, 45, 46, 50, 52 | 107 |
 | [Infiltrada serpiente del festival de Iktan](entidades/Infiltrada-serpiente-del-festival-de-Iktan-cc19509d.md) | 41 | 12 |
 | [Invictus](entidades/Invictus-5085618a.md) | 42, 51 | 22 |
-| [Ione](entidades/Ione-ec3b92ed.md) | 01, 02, 03, 04, 05, 06, 07, 09, 10, 11, 12, 13, 15, 20, 21, 23, 24, 25, 26, 28, 29, 33, 34, 35, 36, 37, 38, 40, 42, 43, 46, 47, 51 | 415 |
+| [Ione](entidades/Ione-ec3b92ed.md) | 01, 02, 03, 04, 05, 06, 07, 09, 10, 11, 12, 13, 15, 20, 21, 23, 24, 25, 26, 28, 29, 33, 34, 35, 36, 37, 38, 40, 42, 43, 46, 47, 51, 52 | 417 |
 | [Ivet](entidades/Ivet-97eb78fa.md) | 29, 45, 50 | 10 |
 | [Jack](entidades/Jack-b5fd03dd.md) | 03, 05, 07, 12, 13, 15, 23, 24, 28, 33, 35, 38, 42 | 39 |
 | [Jackie, cautivo referido por Taylor](entidades/Jackie-cautivo-referido-por-Taylor-f0ec4f13.md) | 42 | 1 |
@@ -120,15 +124,16 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Johnson](entidades/Johnson-3013b18f.md) | 35 | 1 |
 | [Jones](entidades/Jones-fe16a941.md) | 26 | 1 |
 | [Juana](entidades/Juana-02af4b32.md) | 14 | 1 |
-| [Kamar Tar’Khuan](entidades/Kamar-Tar-Khuan-15cd406e.md) | 16, 17, 20, 31, 45 | 8 |
+| [Kamar Tar’Khuan](entidades/Kamar-Tar-Khuan-15cd406e.md) | 16, 17, 20, 31, 45, 52 | 9 |
 | [Kilzer](entidades/Kilzer-0533b843.md) | 01, 02, 04, 05, 06, 07, 08, 11, 12, 13, 15, 17, 21, 23, 29, 32, 49, 50 | 259 |
 | [La Madriguera](entidades/La-Madriguera-4a6de756.md) | 16 | 1 |
 | [La Sirena Borracha](entidades/La-Sirena-Borracha-11fa65c0.md) | 01, 04, 06, 09 | 8 |
 | [Lago Tachan](entidades/Lago-Tachan-1d971a21.md) | 45 | 4 |
-| [Leo](entidades/Leo-5bc426e8.md) | 21, 31, 41, 45, 46, 47, 48, 50, 51 | 56 |
+| [Leo](entidades/Leo-5bc426e8.md) | 21, 31, 41, 45, 46, 47, 48, 50, 51, 52 | 58 |
 | [Leona](entidades/Leona-2b8bf065.md) | 19, 21, 30, 40, 41, 44, 50 | 114 |
 | [Lianas y zombis del Gran Árbol Anciano](entidades/Lianas-y-zombis-del-Gran-Árbol-Anciano-67776937.md) | 50 | 25 |
 | [Libro histórico mostrado por Walulu](entidades/Libro-histórico-mostrado-por-Walulu-5f49a224.md) | 47 | 2 |
+| [Lime](entidades/Lime-c9665c96.md) | 52 | 38 |
 | [Liz](entidades/Liz-44787480.md) | 01, 04, 06, 07, 09, 10, 11, 13, 14, 20, 25, 31, 33, 35, 43 | 21 |
 | [Lucy](entidades/Lucy-a3fa95a3.md) | 05, 12 | 2 |
 | [Lunaria](entidades/Lunaria-b1fae852.md) | 05, 07, 09, 10, 13, 16, 22, 25, 30, 32, 35, 37, 39, 43, 46 | 174 |
@@ -167,7 +172,7 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Mugre](entidades/Mugre-4f12024c.md) | 02, 24, 28, 38, 42, 46 | 8 |
 | [Mungo](entidades/Mungo-f6412c65.md) | 12 | 1 |
 | [Nawals](entidades/Nawals-a88bf28f.md) | 08 | 2 |
-| [Naór](entidades/Naór-c8088b23.md) | 16, 17, 18, 20, 21, 22, 30, 31, 41, 45, 46, 47, 48, 50, 51 | 262 |
+| [Naór](entidades/Naór-c8088b23.md) | 16, 17, 18, 20, 21, 22, 30, 31, 41, 45, 46, 47, 48, 50, 51, 52 | 318 |
 | [Negociación](entidades/Negociación-a72f1836.md) | 09, 23, 36, 46 | 8 |
 | [Nelli](entidades/Nelli-6548917b.md) | 14, 16, 19, 22 | 11 |
 | [No muertos de la cueva envenenada](entidades/No-muertos-de-la-cueva-envenenada-0236ada6.md) | 48 | 21 |
@@ -176,7 +181,7 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Nox](entidades/Nox-43930f60.md) | 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 23, 24, 25, 26, 28, 32, 33, 34, 35, 36, 37, 38, 39, 42, 43, 46, 51 | 388 |
 | [Ojo Ausente](entidades/Ojo-Ausente-63804c5e.md) | 13, 24, 28, 42, 46 | 6 |
 | [Ojo-orbe de Molly y Bonny](entidades/Ojo-orbe-de-Molly-y-Bonny-e7cddb33.md) | 49, 51 | 6 |
-| [Ojo-orbe recuperado por Nox](entidades/Ojo-orbe-recuperado-por-Nox-12b28a6c.md) | 28, 37, 42, 51 | 16 |
+| [Ojo-orbe recuperado por Nox](entidades/Ojo-orbe-recuperado-por-Nox-12b28a6c.md) | 28, 37, 42, 51, 52 | 17 |
 | [Oliver](entidades/Oliver-7efa869d.md) | 47 | 1 |
 | [Papeles abisales recuperados por Patata](entidades/Papeles-abisales-recuperados-por-Patata-abbfc01f.md) | 49 | 12 |
 | [Parroter](entidades/Parroter-b4c38dab.md) | 16, 18, 30, 44 | 15 |
@@ -190,7 +195,7 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Pirata llamado Jim](entidades/Pirata-llamado-Jim-192ceb69.md) | 24 | 1 |
 | [Piratas ocupantes de Shiaru](entidades/Piratas-ocupantes-de-Shiaru-a0abb723.md) | 47, 49 | 3 |
 | [Pix](entidades/Pix-fa7d3d95.md) | 01, 02, 03, 10, 11, 12, 13, 14, 18, 24, 25, 32, 33, 37, 38, 46 | 38 |
-| [Planta de cadáveres del árbol](entidades/Planta-de-cadáveres-del-árbol-6c5e12c7.md) | 50 | 13 |
+| [Planta de cadáveres del árbol](entidades/Planta-de-cadáveres-del-árbol-6c5e12c7.md) | 50, 52 | 14 |
 | [Pociones de Arwen](entidades/Pociones-de-Arwen-b00f2e8b.md) | 28, 34 | 2 |
 | [Profundos](entidades/Profundos-545f3506.md) | 29, 45 | 28 |
 | [Proyector de la ballena de Archi](entidades/Proyector-de-la-ballena-de-Archi-9ffe1653.md) | 51 | 5 |
@@ -200,7 +205,8 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Ras Racor](entidades/Ras-Racor-8b121ec0.md) | 17, 20, 50 | 8 |
 | [Relicario de gema negra](entidades/Relicario-de-gema-negra-11753981.md) | 14 | 4 |
 | [Relámpago del Mar](entidades/Relámpago-del-Mar-99ad3f91.md) | 42 | 11 |
-| [Resina del Gran Árbol Anciano](entidades/Resina-del-Gran-Árbol-Anciano-9a8b159d.md) | 50 | 10 |
+| [Resina del Gran Árbol Anciano](entidades/Resina-del-Gran-Árbol-Anciano-9a8b159d.md) | 50, 52 | 12 |
+| [Ristel](entidades/Ristel-f0db1910.md) | 52 | 3 |
 | [Roca de los sacerdotes al norte de Iktan](entidades/Roca-de-los-sacerdotes-al-norte-de-Iktan-3f5ba2f1.md) | 41 | 5 |
 | [Ruinas de la orilla del lago de Iktan](entidades/Ruinas-de-la-orilla-del-lago-de-Iktan-2d8d2c7e.md) | 47 | 14 |
 | [Ruinas del ataque al escuadrón sirénido](entidades/Ruinas-del-ataque-al-escuadrón-sirénido-85098f88.md) | 45 | 4 |
@@ -215,7 +221,7 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Sello que usa Madame Oghma](entidades/Sello-que-usa-Madame-Oghma-a29e21ee.md) | 50 | 1 |
 | [Serpiente esquelética de la cueva envenenada](entidades/Serpiente-esquelética-de-la-cueva-envenenada-6a850e93.md) | 48 | 24 |
 | [Shiaru](entidades/Shiaru-5ededd31.md) | 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 16, 17, 18, 20, 21, 23, 24, 25, 27, 28, 29, 32, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 46, 47, 48, 49, 51 | 89 |
-| [Sir Poncelot](entidades/Sir-Poncelot-7646ac87.md) | 03, 04, 06, 07, 11, 18, 20, 21, 23, 25, 26, 28, 29, 33, 35, 36, 37, 38, 40, 42, 43, 46, 51 | 290 |
+| [Sir Poncelot](entidades/Sir-Poncelot-7646ac87.md) | 03, 04, 06, 07, 11, 18, 20, 21, 23, 25, 26, 28, 29, 33, 35, 36, 37, 38, 40, 42, 43, 46, 51, 52 | 292 |
 | [Sirena cautiva del altar](entidades/Sirena-cautiva-del-altar-ab1a1fa4.md) | 45 | 6 |
 | [Smith](entidades/Smith-9f542590.md) | 35 | 2 |
 | [Sonriente](entidades/Sonriente-47913733.md) | 42 | 1 |
@@ -229,13 +235,14 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Templo de Perlasal](entidades/Templo-de-Perlasal-37176dcf.md) | 29, 45 | 4 |
 | [Templo yuan-ti del mapa de Walulu](entidades/Templo-yuan-ti-del-mapa-de-Walulu-d2a92dfd.md) | 49 | 67 |
 | [Tentacol](entidades/Tentacol-0a1037cb.md) | 41, 45, 47, 50 | 130 |
-| [Tesara Queen](entidades/Tesara-Queen-ad298bcb.md) | 31, 40, 47, 48, 50 | 147 |
+| [Tesara Queen](entidades/Tesara-Queen-ad298bcb.md) | 31, 40, 47, 48, 50, 52 | 148 |
 | [Tesoro de la cueva envenenada](entidades/Tesoro-de-la-cueva-envenenada-95c0c080.md) | 48 | 5 |
 | [Tim](entidades/Tim-aac09a64.md) | 34 | 1 |
+| [Tiranosaurio no muerto de la estampida](entidades/Tiranosaurio-no-muerto-de-la-estampida-1ce28aa5.md) | 52 | 12 |
 | [Tiranosaurios de la aldea caníbal](entidades/Tiranosaurios-de-la-aldea-caníbal-27838773.md) | 46 | 17 |
 | [Tlachka](entidades/Tlachka-2b338118.md) | 01, 04, 08, 25, 27, 29, 37, 39, 44 | 129 |
 | [Tommy](entidades/Tommy-5bee7cef.md) | 24 | 1 |
-| [Tortas](entidades/Tortas-9c0d0a8e.md) | 40, 41, 42, 45, 47, 48, 50 | 145 |
+| [Tortas](entidades/Tortas-9c0d0a8e.md) | 40, 41, 42, 45, 47, 48, 50, 52 | 148 |
 | [Tortuga terapeuta del templo de Iktan](entidades/Tortuga-terapeuta-del-templo-de-Iktan-608e7047.md) | 48 | 3 |
 | [Tribu de la Hoja Caída](entidades/Tribu-de-la-Hoja-Caída-bc015591.md) | 30 | 3 |
 | [Tripulación del Zampaolas](entidades/Tripulación-del-Zampaolas-fa2aeebc.md) | 03, 06, 42, 43, 46, 47, 49, 51 | 35 |
@@ -245,13 +252,13 @@ Catálogo revisado de personajes, lugares, facciones y objetos. Las variantes ac
 | [Urnas funerarias del templo del mapa de Walulu](entidades/Urnas-funerarias-del-templo-del-mapa-de-Walulu-d12ff899.md) | 49 | 2 |
 | [Valle Blanco](entidades/Valle-Blanco-eac45eb7.md) | 40 | 1 |
 | [Viales verdes de la roca norte](entidades/Viales-verdes-de-la-roca-norte-47ff8591.md) | 41 | 2 |
-| [Walulu](entidades/Walulu-b09835b6.md) | 31, 39, 40, 41, 45, 46, 47, 48, 49, 50, 51 | 68 |
+| [Walulu](entidades/Walulu-b09835b6.md) | 31, 39, 40, 41, 45, 46, 47, 48, 49, 50, 51, 52 | 83 |
 | [Winscore](entidades/Winscore-0649306b.md) | 24, 30, 34, 41 | 70 |
-| [Xoltacan](entidades/Xoltacan-38a8651d.md) | 35, 36, 40, 41, 42, 45, 48 | 10 |
-| [Yuan-ti](entidades/Yuan-ti-682c1e38.md) | 18, 22, 40, 41, 44, 45, 49, 50 | 34 |
+| [Xoltacan](entidades/Xoltacan-38a8651d.md) | 35, 36, 40, 41, 42, 45, 48, 52 | 12 |
+| [Yuan-ti](entidades/Yuan-ti-682c1e38.md) | 18, 22, 40, 41, 44, 45, 49, 50, 52 | 37 |
 | [Zampaolas](entidades/Zampaolas-e0f1bbc3.md) | 01, 02, 03, 04, 05, 07, 09, 11, 13, 33, 34, 35, 36, 37, 38, 42, 43, 46, 51 | 84 |
 | [Zamuria](entidades/Zamuria-eaa59600.md) | 45 | 2 |
 | [Zarial](entidades/Zarial-c5a038cf.md) | 20, 21, 34 | 32 |
 | [Zarynth](entidades/Zarynth-4dfb2d7b.md) | 01, 05, 07, 08, 10, 12, 15, 16 | 35 |
-| [Zippo](entidades/Zippo-b013fbca.md) | 01, 02, 04, 07, 18, 23, 27, 29, 36, 40, 41, 42, 46 | 53 |
+| [Zippo](entidades/Zippo-b013fbca.md) | 01, 02, 04, 07, 18, 23, 27, 29, 36, 40, 41, 42, 46, 52 | 61 |
 | [Zoltan](entidades/Zoltan-5aadd2f1.md) | 46, 47 | 27 |

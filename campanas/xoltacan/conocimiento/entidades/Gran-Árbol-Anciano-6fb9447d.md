@@ -12,13 +12,19 @@ Base para revisar equivalencia: [50-014](../capitulos/50.md), [50-015](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Una rama entre la podredumbre
 
 En un islote al noroeste, rodeado de agua y unido a la orilla por un puente, Tortas reconoce el árbol que vio plantar de pequeño. Bajo las ramas hay huesos y una planta que alberga muertos. El líquido de la corteza está corrompido. Solo una rama de la copa permite conseguir una pequeña cantidad de la savia que necesita Walulu.
 
 Fuentes: [50-015 · Tortas recuerda la plantación del árbol](../capitulos/50.md) · 00:20:07.559 · [50-017 · Walulu confirma que el árbol está al noroeste](../capitulos/50.md) · 00:22:50.480 · [50-028 · El Gran Árbol Anciano ocupa un islote rodeado de agua](../capitulos/50.md) · 00:37:57.880 · [50-034 · La herida del tronco exuda un líquido negro](../capitulos/50.md) · 00:47:50.240 · [50-038 · Del hueco sale una planta repleta de cuerpos](../capitulos/50.md) · 00:53:45.480 · [50-073 · Entre los huesos del árbol solo asoma líquido negro](../capitulos/50.md) · 01:58:11.520 · [50-074 · El corte de Tentacol en la corteza rezuma el mismo líquido oscuro](../capitulos/50.md) · 01:59:28.679 · [50-075 · Una rama alta conserva una porción viva](../capitulos/50.md) · 02:00:39.520 · [50-076 · Tortas recoge un poco de savia en una cantimplora](../capitulos/50.md) · 02:01:55.679.
+
+### La noticia llega a Naór
+
+Walulu cuenta a Naór que la expedición halló las raíces envenenadas y una planta que devolvía los muertos. Da el árbol por muerto. Naór pregunta por los yuan-ti y por la protección de Iktan; la chamana ignora quién provocó la pérdida y explica que necesitaba la resina para un antiveneno.
+
+Fuentes: [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680 · [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240 · [52-010 · El encargo de conseguir saliva de un cuello largo](../capitulos/52.md) · 00:14:34.720.
 
 ## Registros y evidencias
 
@@ -189,3 +195,19 @@ Tipo: `declaracion_personaje`.
 Tortas pregunta si el estado del árbol anuncia otro enemigo además del dragón y de los yuan-ti. Walulu baja la cabeza y admite que no lo sabe. Tortas se pone a su disposición desde su roca. Walulu espera que la paz le permita prescindir de esa ayuda, pero teme que los acontecimientos indiquen lo contrario.
 
 La duda de Walulu no convierte las tres amenazas en aliadas ni demuestra que haya una tercera.
+
+## [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680
+
+Tipo: `declaracion_personaje`.
+
+Walulu le cuenta a Naór que el árbol de la resina ha muerto. Según la gente que envió, en su base abundaban el veneno y unas plantas extrañas. Una planta gigante regurgitaba cadáveres. Cuando Naór pregunta por los yuan-ti, Walulu contesta que desconoce la autoría.
+
+Walulu reproduce el informe de la expedición. No presenció la contaminación.
+
+## [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240
+
+Tipo: `declaracion_personaje`.
+
+Naór teme que el árbol sostuviera el ritual protector de Iktan. Walulu la tranquiliza en ese punto: necesitaban la resina para intentar contrarrestar el veneno de los yuan-ti. Le han llegado noticias de que también han atacado Cuicapalli. Perder el árbol complica la preparación del remedio.
+
+El ataque a Cuicapalli llega por noticias recibidas por Walulu.

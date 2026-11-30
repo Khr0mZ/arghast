@@ -1,5 +1,9 @@
 # Lugares y regiones de Xoltacan
 
+## El estanque de los cuellos largos
+
+Naór sigue un cuello que sobresale del arbolado hasta un estanque frecuentado por varias especies. Glob pide saliva a uno de los grandes herbívoros mientras sus compañeros se distribuyen por la orilla. El sonido que precede a la estampida llega del noreste. El estanque se reconoce por este encuentro; la expedición no da coordenadas para volver. [Expedición al estanque](capitulos/52.md).
+
 ## La ballena en el arrecife
 
 En el lugar que Erandy reconoció en su visión, el agua deja ver restos de la batalla. La sombra que asciende entre los pecios resulta ser una ballena capaz de engullir el Zampaolas. Tras una pared de carne se abre una puerta atornillada. Un pasillo de baldosas, un cuadrilátero y un taller comunican con la galería y el salón de Archi. La ballena recorre el mar, de modo que el punto donde se traga el barco solo sitúa el encuentro. [Viaje y recorrido interior](capitulos/51.md).

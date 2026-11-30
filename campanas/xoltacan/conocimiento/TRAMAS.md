@@ -1,5 +1,9 @@
 # Seguimiento de tramas entre capítulos
 
+## Una alternativa a la resina
+
+Walulu había guardado bajo el altar la poca resina que Tortas consiguió del Gran Árbol. Cuando vuelve a ver a Naór le explica para qué la quería y le pide saliva de un cuello largo. En el estanque, Glob habla con el animal y obtiene su consentimiento. Walulu recibe la muestra en Iktan y considera que servirá. El remedio sigue pendiente de preparación y prueba. [La expedición de Tortas](capitulos/50.md) · [La entrega de los plasmoides](capitulos/52.md).
+
 ## Del pecio del Invictus a la colección de Archi
 
 El Ojo que Nox llevaba en la chaqueta antes de la explosión acaba en la colección de Archi. Entre ambos episodios, Molly reconoce que había visto una segunda esfera y Erandi localiza la zona de la batalla. Al ofrecer un día de trabajo, Ione consigue que el inventor le entregue el objeto. El vídeo deja a los expedicionarios dentro de la ballena, mientras reparan su nave. [El Invictus](capitulos/42.md) · [La investigación del templo](capitulos/49.md) · [La recuperación del Ojo](capitulos/51.md).

@@ -12,7 +12,7 @@ Base para revisar equivalencia: [31-023](../capitulos/31.md), [31-024](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### La heredera que protege los caminos ocultos
 
@@ -73,6 +73,12 @@ Fuentes: [49-013 · Los documentos de Walulu apuntan a templos yuan-ti](../capit
 El peligro en torno a Iktan ha obligado a traer de vuelta a los guardias de los alrededores. Walulu confía a Tortas y sus compañeros la recolección de resina para ayudar a Cuicapalli. Recibe apenas una cantimplora con algo de savia, la guarda bajo el altar y paga al grupo con donaciones. Quiere consultar a Naór y a los dirigentes. A solas con Tortas reconoce que todavía ignora qué ha pasado en el árbol.
 
 Fuentes: [50-012 · Walulu solicita la ayuda del Gran Anciano](../capitulos/50.md) · 00:15:49.480 · [50-013 · Walulu ha llamado de vuelta a los guardias del contorno](../capitulos/50.md) · 00:18:06.919 · [50-014 · El encargo es conseguir resina para ayudar a Cuicapalli](../capitulos/50.md) · 00:18:34.159 · [50-081 · La expedición cuenta a Walulu lo que encontró bajo el árbol](../capitulos/50.md) · 02:09:38.280 · [50-082 · El olor a muerte del árbol difiere de los venenos conocidos](../capitulos/50.md) · 02:10:55.840 · [50-083 · Walulu guarda la muestra bajo el altar](../capitulos/50.md) · 02:11:32.280 · [50-084 · Walulu reparte donaciones del templo](../capitulos/50.md) · 02:12:13.159 · [50-085 · Walulu quiere consultar a Naór y a los dirigentes](../capitulos/50.md) · 02:14:15.000 · [50-089 · Walulu no puede identificar una tercera amenaza](../capitulos/50.md) · 02:19:08.080.
+
+### El ingrediente que falta
+
+La muerte del Gran Árbol la priva de la resina con que esperaba elaborar un antiveneno. Cuenta a Naór que también Cuicapalli ha sido atacada y pide saliva de un cuello largo. Mientras llega la muestra, ayuda a Ilikar a recobrar fuerzas. Recibe a Glob y Lime en el templo y recoge la baba en tarros. A Naór le pide en privado que en adelante atienda a quienes lleguen a Iktan.
+
+Fuentes: [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680 · [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240 · [52-010 · El encargo de conseguir saliva de un cuello largo](../capitulos/52.md) · 00:14:34.720 · [52-011 · Una pasta que hay que masticar media hora](../capitulos/52.md) · 00:15:39.519 · [52-072 · Walulu prepara remedios ante el altar](../capitulos/52.md) · 02:03:10.119 · [52-074 · Walulu acepta la baba en sus tarros](../capitulos/52.md) · 02:07:32.360 · [52-075 · Un favor a cambio de acoger a los recién llegados](../capitulos/52.md) · 02:08:19.480.
 
 ## Registros y evidencias
 
@@ -619,3 +625,123 @@ Tipo: `declaracion_personaje`.
 Naór explica que desconoce a Nox y que intentó obtener de Walulu una excusa para evitar otra salida al agua. Más tarde dirá en cubierta que acompañó a la expedición por Citlali.
 
 Su motivo para embarcar se explicita cuando Naór ve a Citlali subir de vigía.
+
+## [52-005 · La espera del emisario de Atlan continúa](../capitulos/52.md) · 00:07:19.560
+
+Tipo: `declaracion_personaje`.
+
+Después de dejar a Leo en el colegio, donde el pequeño sigue practicando con una espada que aún no puede levantar, Naór pasea pensando en el emisario que debía haber llegado hace semanas. Considera pedirle soldados a Walulu para ir a averiguar qué sucede.
+
+Es una petición que Naór se plantea. Todavía ignora qué ha retrasado al emisario.
+
+## [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680
+
+Tipo: `declaracion_personaje`.
+
+Walulu le cuenta a Naór que el árbol de la resina ha muerto. Según la gente que envió, en su base abundaban el veneno y unas plantas extrañas. Una planta gigante regurgitaba cadáveres. Cuando Naór pregunta por los yuan-ti, Walulu contesta que desconoce la autoría.
+
+Walulu reproduce el informe de la expedición. No presenció la contaminación.
+
+## [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240
+
+Tipo: `declaracion_personaje`.
+
+Naór teme que el árbol sostuviera el ritual protector de Iktan. Walulu la tranquiliza en ese punto: necesitaban la resina para intentar contrarrestar el veneno de los yuan-ti. Le han llegado noticias de que también han atacado Cuicapalli. Perder el árbol complica la preparación del remedio.
+
+El ataque a Cuicapalli llega por noticias recibidas por Walulu.
+
+## [52-010 · El encargo de conseguir saliva de un cuello largo](../capitulos/52.md) · 00:14:34.720
+
+Tipo: `declaracion_personaje`.
+
+Walulu conoce otro ingrediente que quizá sirva y Naór se ofrece a conseguirlo. Le pide las babas de un gran cuello largo y le advierte del tamaño y el peligro del animal. Al oírlo, Naór recuerda la prueba que le impuso su padre a los doce años, relacionada con un tiranosaurio de tres cabezas.
+
+La eficacia del ingrediente todavía debe comprobarse. El subtítulo omite lo que el padre le pidió traer en aquella prueba.
+
+## [52-011 · Una pasta que hay que masticar media hora](../capitulos/52.md) · 00:15:39.519
+
+Tipo: `hecho_confirmado`.
+
+Naór le pide a Walulu un preparado para devolverle el color a Ilikar. La líder, que ha visto a Archi tomándole medidas, le ofrece al goliat una pasta de hojas que sabe a tierra y contiene excrementos de babuino. Le entrega otra porción y le pide que la mantenga media hora en la boca.
+
+Es el remedio de Ilikar. Tiene una finalidad distinta de la saliva que se busca para el antiveneno.
+
+## [52-012 · Ilikar acepta el viaje y Archi se presenta](../capitulos/52.md) · 00:18:04.280
+
+Tipo: `hecho_confirmado`.
+
+Walulu cree que Ilikar podría ayudar a Naór si se recupera. Mientras mastica, él le hace una señal afirmativa. Walulu les pide cuidado. Archi comprueba que ella es la encargada del lugar, la acompaña para presentarse y hablar de sus invenciones.
+
+La conversación entre Archi y Walulu queda fuera de escena tras la presentación.
+
+## [52-018 · El remedio empieza a hacer efecto en el camino](../capitulos/52.md) · 00:28:10.919
+
+Tipo: `explicacion_director`.
+
+Mientras camina con Naór, Ilikar nota que recupera parte de su masa corporal y que las heridas pequeñas se cierran poco a poco. Naór le habla de Ione y Poncelot. Al hablar de su mal comienzo con la capitana, reconoce cuánto le molesta que la llamen gatita.
+
+El director indica una mejoría parcial.
+
+## [52-031 · Un cuello se alza por encima de los árboles](../capitulos/52.md) · 00:49:57.640
+
+Tipo: `hecho_confirmado`.
+
+Mientras comen, todos notan que el suelo tiembla cada vez más. Naór descubre al cuello largo avanzando hacia la cala del norte, donde Walulu había dicho que quizá se acercaban a beber los dinosaurios.
+
+
+
+## [52-069 · Tierra de Walulu para la enferma](../capitulos/52.md) · 01:57:55.599
+
+Tipo: `hecho_confirmado`.
+
+Glob enseña una poción roja de curación. Ilikar aún guarda tierra que le entregó Walulu: hace que Naór abra la boca, se la echa y le mueve la cara para que mastique. Cuando ella pide que recojan la baba, él la carga sobre el hombro.
+
+La poción se muestra, sin que nadie la beba. La tierra es el remedio que Ilikar decide administrarle.
+
+## [52-072 · Walulu prepara remedios ante el altar](../capitulos/52.md) · 02:03:10.119
+
+Tipo: `hecho_confirmado`.
+
+Naór señala el templo e Ilikar guía hasta allí a los recién llegados. En la pequeña capilla de piedra, decorada con plantas, encuentran a Walulu enmascarada y con el mortero en la mano. Ella interrumpe el trabajo para preguntarle a Naór por el encargo.
+
+El director relaciona las hierbas con pociones, curas y pomadas; no identifica cuál estaba preparando.
+
+## [52-073 · Las presentaciones de los dos plasmoides](../capitulos/52.md) · 02:05:22.320
+
+Tipo: `declaracion_personaje`.
+
+Lime presenta a Glob como su primo, afirmación que su compañero niega. Sueltan la baba en el suelo. Ilikar los presenta ante Walulu como semidioses autoproclamados de la hierba y del charco. Las respuestas incompatibles dejan perpleja a la anfitriona.
+
+Se habla en la mesa de que quien niega el parentesco dice la verdad. El título divino lo atribuyen los personajes.
+
+## [52-074 · Walulu acepta la baba en sus tarros](../capitulos/52.md) · 02:07:32.360
+
+Tipo: `hecho_confirmado`.
+
+Walulu recoge baba del suelo con unos tarros, la remueve y la prueba bajo la máscara. A su juicio procede de un ejemplar de edad avanzada y podría servir. Agradece a los plasmoides haber ayudado a Naór y al pueblo, les da la bienvenida y les ofrece ayuda.
+
+La entrega se completa; la edad del animal es una apreciación de Walulu. Su juicio favorable aún no prueba que el preparado funcione.
+
+## [52-075 · Un favor a cambio de acoger a los recién llegados](../capitulos/52.md) · 02:08:19.480
+
+Tipo: `declaracion_personaje`.
+
+Walulu cura a Naór y le susurra que se ocupe de los nuevos: ya vino otra señora y está llegando mucha gente. Le seguirá la corriente delante de Ilikar si ella cumple; en caso contrario le contará al goliat que estaba exagerando su malestar.
+
+La conversación es al oído de Naór. Walulu no da el nombre de la visitante anterior.
+
+## [52-076 · Naór propone cenar junto a la estatua de Tortas](../capitulos/52.md) · 02:09:17.719
+
+Tipo: `declaracion_personaje`.
+
+A petición de Naór, Walulu le da una fruta y pide que la acompañen a descansar. La princesa propone a Ilikar ir a la estatua de Tortas y cenar juntos la fruta con carne.
+
+La invitación queda en propuesta. Tortas aparece mencionado por la estatua, sin intervenir en la escena.
+
+## [52-077 · Ilikar corresponde al obsequio de Glob](../capitulos/52.md) · 02:09:54.320
+
+Tipo: `hecho_confirmado`.
+
+Ilikar se hace con la fruta y se la da a Glob para corresponder a un regalo anterior. Glob acepta el trozo, lo absorbe y nota calor mientras se deshace en su cuerpo. Ante las maniobras de Ilikar y Naór, Walulu se lleva la mano a la cara y la sesión cierra en Iktan.
+
+El director describe el efecto inmediato y cierra la sesión. No se da un nombre preciso a la fruta ni se narra la cena.

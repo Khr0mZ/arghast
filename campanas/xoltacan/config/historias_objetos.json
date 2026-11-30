@@ -1,5 +1,5 @@
 {
-  "revisado_hasta": 51,
+  "revisado_hasta": 52,
   "entidades": {
     "Anillo familiar de Erendriel": [
       {
@@ -1069,6 +1069,16 @@
           "50-082",
           "50-083"
         ]
+      },
+      {
+        "titulo": "Otro ingrediente",
+        "texto": "Walulu necesitaba la resina para contrarrestar el veneno de los yuan-ti. Cuando Naór conoce la pérdida del árbol, le encarga conseguir saliva de un cuello largo. Los viajeros consiguen el sustituto y lo entregan en el templo. Sigue sin verse qué resultado darán las preparaciones.",
+        "referencias": [
+          "52-008",
+          "52-009",
+          "52-010",
+          "52-074"
+        ]
       }
     ],
     "Sello que usa Madame Oghma": [
@@ -1127,6 +1137,21 @@
           "51-046",
           "51-047",
           "51-054"
+        ]
+      }
+    ],
+    "Baba de dinosaurio para Walulu": [
+      {
+        "titulo": "Del estanque al altar",
+        "texto": "Al perder su fuente de resina, Walulu encarga a Naór otro ingrediente. Glob consigue la saliva hablando directamente con el animal, que lo deja cubierto y forma charcos en el suelo. La estampida interrumpe la recogida. Una vez vencido el tiranosaurio, los plasmoides transportan una porción dentro del cuerpo. Walulu la prueba, cree reconocer a un ejemplar bastante anciano y se queda con ella para sus preparaciones.",
+        "referencias": [
+          "52-009",
+          "52-010",
+          "52-041",
+          "52-042",
+          "52-070",
+          "52-073",
+          "52-074"
         ]
       }
     ]

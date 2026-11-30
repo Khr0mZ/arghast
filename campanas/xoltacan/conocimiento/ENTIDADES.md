@@ -371,6 +371,11 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 51, 03:22:36.199: Archi entrega el orbe ([51-094](capitulos/51.md)).
 - Cap. 51, 03:23:19.760: Una anciana pide el mechero de Archi ([51-095](capitulos/51.md)).
 - Cap. 51, 03:26:35.120: La espera termina en los camarotes y junto a la alfombra ([51-098](capitulos/51.md)).
+- Cap. 52, 00:02:06.159: El desembarco tras la visita a Archi ([52-002](capitulos/52.md)).
+- Cap. 52, 00:04:42.440: Un latido lento en el lago de Iktan ([52-004](capitulos/52.md)).
+- Cap. 52, 00:08:35.959: Agua para el goliat ([52-006](capitulos/52.md)).
+- Cap. 52, 00:15:39.519: Una pasta que hay que masticar media hora ([52-011](capitulos/52.md)).
+- Cap. 52, 00:18:04.280: Ilikar acepta el viaje y Archi se presenta ([52-012](capitulos/52.md)).
 
 ## Armin
 
@@ -407,6 +412,8 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:14:15.000: Walulu quiere consultar a Naór y a los dirigentes ([50-085](capitulos/50.md)).
 - Cap. 50, 02:17:13.000: Walulu explica a Tortas por qué peligra la aldea ([50-087](capitulos/50.md)).
 - Cap. 51, 00:03:37.519: Naór patrulla mientras espera noticias de Atlan ([51-005](capitulos/51.md)).
+- Cap. 52, 00:07:19.560: La espera del emisario de Atlan continúa ([52-005](capitulos/52.md)).
+- Cap. 52, 00:35:39.079: De las piedras a la cuerda ([52-022](capitulos/52.md)).
 
 ## Autómatas de la ballena de Archi
 
@@ -814,6 +821,17 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 44, 01:44:11.679: Guayacán usa su oficio de peletero para separar el caparazón ([44-053](capitulos/44.md)).
 - Cap. 44, 01:50:19.480: Ayoto reúne el exoesqueleto para encargar un escudo ([44-055](capitulos/44.md)).
 
+## Baba de dinosaurio para Walulu
+
+- Cap. 52, 00:14:34.720: El encargo de conseguir saliva de un cuello largo ([52-010](capitulos/52.md)).
+- Cap. 52, 00:51:28.799: La recolección que explica Naór a los viajeros ([52-032](capitulos/52.md)).
+- Cap. 52, 01:01:22.480: Una tercera manera de conseguir la baba ([52-037](capitulos/52.md)).
+- Cap. 52, 01:07:31.640: Una petición aceptada sin lucha ([52-041](capitulos/52.md)).
+- Cap. 52, 01:08:45.920: Los charcos y la prueba de Lime ([52-042](capitulos/52.md)).
+- Cap. 52, 01:59:42.880: Dos recipientes vivos para la muestra ([52-070](capitulos/52.md)).
+- Cap. 52, 02:05:22.320: Las presentaciones de los dos plasmoides ([52-073](capitulos/52.md)).
+- Cap. 52, 02:07:32.360: Walulu acepta la baba en sus tarros ([52-074](capitulos/52.md)).
+
 ## Babs
 
 - Cap. 02, 00:06:15.000: Tripulación y enfado de Bonnie ([02-004](capitulos/02.md)).
@@ -862,6 +880,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 51, 03:23:19.760: Una anciana pide el mechero de Archi ([51-095](capitulos/51.md)).
 - Cap. 51, 03:26:01.040: La anciana se lleva la chocolatina ([51-097](capitulos/51.md)).
 - Cap. 51, 03:26:35.120: La espera termina en los camarotes y junto a la alfombra ([51-098](capitulos/51.md)).
+- Cap. 52, 00:02:06.159: El desembarco tras la visita a Archi ([52-002](capitulos/52.md)).
 
 ## Beso de sirena
 
@@ -1790,6 +1809,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 00:22:13.880: Leo saluda a Tortas desde el colegio ([50-016](capitulos/50.md)).
 - Cap. 50, 00:23:43.000: Tryel enseña a Oghma el tatuaje de su brazo ([50-018](capitulos/50.md)).
 - Cap. 50, 02:08:24.800: Tortas vuelve a abrir la puerta del colegio antes de encontrar a Walulu ([50-080](capitulos/50.md)).
+- Cap. 52, 00:07:19.560: La espera del emisario de Atlan continúa ([52-005](capitulos/52.md)).
 
 ## Collar antiguo de oro con gemas
 
@@ -2019,6 +2039,26 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 
 - Cap. 11, 03:01:30.000: Bonnie ve a Nox invisible y recupera moneda y gema ([11-029](capitulos/11.md)).
 
+## Cuellos largos del estanque
+
+- Cap. 52, 00:49:57.640: Un cuello se alza por encima de los árboles ([52-031](capitulos/52.md)).
+- Cap. 52, 00:51:28.799: La recolección que explica Naór a los viajeros ([52-032](capitulos/52.md)).
+- Cap. 52, 00:53:10.280: Las especies del abrevadero ([52-033](capitulos/52.md)).
+- Cap. 52, 00:54:51.000: El peligro de una manada que echa a correr ([52-034](capitulos/52.md)).
+- Cap. 52, 00:57:52.520: Naór pone a prueba el golpe de Lime ([52-035](capitulos/52.md)).
+- Cap. 52, 00:59:20.319: La transformación propuesta y las zarzas ([52-036](capitulos/52.md)).
+- Cap. 52, 01:01:22.480: Una tercera manera de conseguir la baba ([52-037](capitulos/52.md)).
+- Cap. 52, 01:03:27.119: Cada uno toma posición en la orilla ([52-038](capitulos/52.md)).
+- Cap. 52, 01:05:06.680: Un tercer brazo para hacerse ver ([52-039](capitulos/52.md)).
+- Cap. 52, 01:06:19.200: El brontosaurio prueba a su visitante ([52-040](capitulos/52.md)).
+- Cap. 52, 01:07:31.640: Una petición aceptada sin lucha ([52-041](capitulos/52.md)).
+- Cap. 52, 01:11:18.440: El brontosaurio da la alarma ([52-044](capitulos/52.md)).
+- Cap. 52, 01:22:53.600: Naór usa al brontosaurio como atalaya ([52-049](capitulos/52.md)).
+- Cap. 52, 01:25:20.320: Un dinosaurio verde y translúcido ([52-051](capitulos/52.md)).
+- Cap. 52, 01:35:17.480: Los troncos caen sobre Lime y Zippo ([52-057](capitulos/52.md)).
+- Cap. 52, 01:37:51.800: Una orden y una petición de ayuda ([52-058](capitulos/52.md)).
+- Cap. 52, 01:39:28.440: El herbívoro le ofrece una salida a Naór ([52-059](capitulos/52.md)).
+
 ## Cueva de la Hoja Caída
 
 - Cap. 30, 00:31:00.000: Hoja Caída y encargo de mediación ([30-007](capitulos/30.md)).
@@ -2165,6 +2205,9 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 00:18:34.159: El encargo es conseguir resina para ayudar a Cuicapalli ([50-014](capitulos/50.md)).
 - Cap. 50, 02:17:13.000: Walulu explica a Tortas por qué peligra la aldea ([50-087](capitulos/50.md)).
 - Cap. 50, 02:18:33.160: Walulu enumera los contactos de Naór con los dirigentes ([50-088](capitulos/50.md)).
+- Cap. 52, 00:02:06.159: El desembarco tras la visita a Archi ([52-002](capitulos/52.md)).
+- Cap. 52, 00:14:06.240: El árbol servía para preparar un antiveneno ([52-009](capitulos/52.md)).
+- Cap. 52, 00:19:13.159: Una brecha arroja dos plasmoides cerca de Cuicapalli ([52-013](capitulos/52.md)).
 
 ## Devorafango
 
@@ -2892,6 +2935,15 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 
 - Cap. 43, 01:09:48.000: Eleanor marca la retaguardia y llama a cargar ([43-035](capitulos/43.md)).
 
+## Estanque de los cuellos largos
+
+- Cap. 52, 00:49:57.640: Un cuello se alza por encima de los árboles ([52-031](capitulos/52.md)).
+- Cap. 52, 00:53:10.280: Las especies del abrevadero ([52-033](capitulos/52.md)).
+- Cap. 52, 00:54:51.000: El peligro de una manada que echa a correr ([52-034](capitulos/52.md)).
+- Cap. 52, 01:03:27.119: Cada uno toma posición en la orilla ([52-038](capitulos/52.md)).
+- Cap. 52, 01:11:18.440: El brontosaurio da la alarma ([52-044](capitulos/52.md)).
+- Cap. 52, 01:27:21.320: El tiranosaurio que hace caer los árboles ([52-052](capitulos/52.md)).
+
 ## Estatua del campeón
 
 - Cap. 51, 01:19:05.000: El campeón pide que usen el coco ([51-040](capitulos/51.md)).
@@ -3007,6 +3059,50 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 11, 03:01:30.000: Bonnie ve a Nox invisible y recupera moneda y gema ([11-029](capitulos/11.md)).
 - Cap. 11, 03:14:40.000: Gema de Liz obtenida por inspiración; recuento ambiguo ([11-032](capitulos/11.md)).
 
+## Glob
+
+- Cap. 52, 00:19:13.159: Una brecha arroja dos plasmoides cerca de Cuicapalli ([52-013](capitulos/52.md)).
+- Cap. 52, 00:20:26.559: Glob se alza y Lime lo llama primo ([52-014](capitulos/52.md)).
+- Cap. 52, 00:22:15.600: La fruta que arroja el mono ([52-015](capitulos/52.md)).
+- Cap. 52, 00:24:08.039: Glob come rodando por el suelo ([52-016](capitulos/52.md)).
+- Cap. 52, 00:25:38.159: Voces en común al sur de la grieta ([52-017](capitulos/52.md)).
+- Cap. 52, 00:29:25.519: Unos ven armas y otros regalos ([52-019](capitulos/52.md)).
+- Cap. 52, 00:31:37.200: Ilikar abraza a Zippo, el hijo del sol ([52-020](capitulos/52.md)).
+- Cap. 52, 00:33:29.080: Dos supuestos semidioses aclaran que llegaron por accidente ([52-021](capitulos/52.md)).
+- Cap. 52, 00:35:39.079: De las piedras a la cuerda ([52-022](capitulos/52.md)).
+- Cap. 52, 00:37:55.680: La consistencia de Lime y la anatomía de Glob ([52-023](capitulos/52.md)).
+- Cap. 52, 00:41:52.560: Un velero atacado y dos viajes distintos ([52-024](capitulos/52.md)).
+- Cap. 52, 00:43:06.040: La fruta deja a Glob sin capacidad para mentir ([52-025](capitulos/52.md)).
+- Cap. 52, 00:45:15.640: El corazón que Ilikar no llega a ver ([52-026](capitulos/52.md)).
+- Cap. 52, 00:51:28.799: La recolección que explica Naór a los viajeros ([52-032](capitulos/52.md)).
+- Cap. 52, 00:53:10.280: Las especies del abrevadero ([52-033](capitulos/52.md)).
+- Cap. 52, 00:59:20.319: La transformación propuesta y las zarzas ([52-036](capitulos/52.md)).
+- Cap. 52, 01:01:22.480: Una tercera manera de conseguir la baba ([52-037](capitulos/52.md)).
+- Cap. 52, 01:03:27.119: Cada uno toma posición en la orilla ([52-038](capitulos/52.md)).
+- Cap. 52, 01:05:06.680: Un tercer brazo para hacerse ver ([52-039](capitulos/52.md)).
+- Cap. 52, 01:06:19.200: El brontosaurio prueba a su visitante ([52-040](capitulos/52.md)).
+- Cap. 52, 01:07:31.640: Una petición aceptada sin lucha ([52-041](capitulos/52.md)).
+- Cap. 52, 01:08:45.920: Los charcos y la prueba de Lime ([52-042](capitulos/52.md)).
+- Cap. 52, 01:11:18.440: El brontosaurio da la alarma ([52-044](capitulos/52.md)).
+- Cap. 52, 01:17:47.920: La primera oleada derriba a Naór y a Glob ([52-046](capitulos/52.md)).
+- Cap. 52, 01:25:20.320: Un dinosaurio verde y translúcido ([52-051](capitulos/52.md)).
+- Cap. 52, 01:37:51.800: Una orden y una petición de ayuda ([52-058](capitulos/52.md)).
+- Cap. 52, 01:39:28.440: El herbívoro le ofrece una salida a Naór ([52-059](capitulos/52.md)).
+- Cap. 52, 01:43:15.480: El coletazo de Glob casi derriba al tiranosaurio ([52-061](capitulos/52.md)).
+- Cap. 52, 01:45:00.920: Un zombi cae de la boca abierta ([52-062](capitulos/52.md)).
+- Cap. 52, 01:51:28.920: Ilikar traza la línea ([52-065](capitulos/52.md)).
+- Cap. 52, 01:53:23.679: Cadáveres en el vientre ([52-066](capitulos/52.md)).
+- Cap. 52, 01:54:14.040: Ilikar reconoce al dinosaurio verde ([52-067](capitulos/52.md)).
+- Cap. 52, 01:55:28.800: Glob cierra las heridas de Naór ([52-068](capitulos/52.md)).
+- Cap. 52, 01:57:55.599: Tierra de Walulu para la enferma ([52-069](capitulos/52.md)).
+- Cap. 52, 01:59:42.880: Dos recipientes vivos para la muestra ([52-070](capitulos/52.md)).
+- Cap. 52, 02:00:56.079: La guardia abre paso a la princesa ([52-071](capitulos/52.md)).
+- Cap. 52, 02:03:10.119: Walulu prepara remedios ante el altar ([52-072](capitulos/52.md)).
+- Cap. 52, 02:05:22.320: Las presentaciones de los dos plasmoides ([52-073](capitulos/52.md)).
+- Cap. 52, 02:07:32.360: Walulu acepta la baba en sus tarros ([52-074](capitulos/52.md)).
+- Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
+- Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
+
 ## Gobs
 
 - Cap. 08, 00:16:00.000: El elfo rechaza la amputación propuesta por el médico ([08-006](capitulos/08.md)).
@@ -3047,6 +3143,8 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:09:38.280: La expedición cuenta a Walulu lo que encontró bajo el árbol ([50-081](capitulos/50.md)).
 - Cap. 50, 02:10:55.840: El olor a muerte del árbol difiere de los venenos conocidos ([50-082](capitulos/50.md)).
 - Cap. 50, 02:19:08.080: Walulu no puede identificar una tercera amenaza ([50-089](capitulos/50.md)).
+- Cap. 52, 00:12:38.680: Walulu comunica la muerte del Gran Árbol Anciano ([52-008](capitulos/52.md)).
+- Cap. 52, 00:14:06.240: El árbol servía para preparar un antiveneno ([52-009](capitulos/52.md)).
 
 ## Granja de Patata
 
@@ -3066,6 +3164,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 49, 00:04:43.840: Los guardias dejan entrar a Kilzer en Iktan ([49-007](capitulos/49.md)).
 - Cap. 50, 00:03:15.680: Los guardias dejan entrar a Oghma ([50-004](capitulos/50.md)).
 - Cap. 50, 00:18:06.919: Walulu ha llamado de vuelta a los guardias del contorno ([50-013](capitulos/50.md)).
+- Cap. 52, 02:00:56.079: La guardia abre paso a la princesa ([52-071](capitulos/52.md)).
 
 ## Guayacán
 
@@ -3337,6 +3436,16 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:19:59.040: Tryel presenta a Oghma en Los Miaullidos de Angelique ([50-090](capitulos/50.md)).
 - Cap. 50, 02:24:31.760: Tentacol y Chopito regresan al agua; Tortas, a la roca ([50-094](capitulos/50.md)).
 - Cap. 51, 00:06:21.800: La búsqueda del barco pasa por Fuerte Aurora e Iktan ([51-009](capitulos/51.md)).
+- Cap. 52, 00:00:19.240: Los dos recuerdos de la pelea nocturna ([52-001](capitulos/52.md)).
+- Cap. 52, 00:04:42.440: Un latido lento en el lago de Iktan ([52-004](capitulos/52.md)).
+- Cap. 52, 00:08:35.959: Agua para el goliat ([52-006](capitulos/52.md)).
+- Cap. 52, 00:14:06.240: El árbol servía para preparar un antiveneno ([52-009](capitulos/52.md)).
+- Cap. 52, 02:00:56.079: La guardia abre paso a la princesa ([52-071](capitulos/52.md)).
+- Cap. 52, 02:03:10.119: Walulu prepara remedios ante el altar ([52-072](capitulos/52.md)).
+- Cap. 52, 02:07:32.360: Walulu acepta la baba en sus tarros ([52-074](capitulos/52.md)).
+- Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
+- Cap. 52, 02:09:17.719: Naór propone cenar junto a la estatua de Tortas ([52-076](capitulos/52.md)).
+- Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
 
 ## Ilikar
 
@@ -3406,6 +3515,47 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 46, 01:56:01.320: Ione encuentra a la tripulación en la taberna de Iktan ([46-053](capitulos/46.md)).
 - Cap. 46, 02:05:47.159: Eleanor comprueba que Erandy está en la taberna ([46-058](capitulos/46.md)).
 - Cap. 50, 00:00:40.120: Tortas se suma al entrenamiento de la orilla ([50-002](capitulos/50.md)).
+- Cap. 52, 00:00:19.240: Los dos recuerdos de la pelea nocturna ([52-001](capitulos/52.md)).
+- Cap. 52, 00:04:42.440: Un latido lento en el lago de Iktan ([52-004](capitulos/52.md)).
+- Cap. 52, 00:08:35.959: Agua para el goliat ([52-006](capitulos/52.md)).
+- Cap. 52, 00:11:01.959: Ilikar pide cuentas a Naór ([52-007](capitulos/52.md)).
+- Cap. 52, 00:15:39.519: Una pasta que hay que masticar media hora ([52-011](capitulos/52.md)).
+- Cap. 52, 00:18:04.280: Ilikar acepta el viaje y Archi se presenta ([52-012](capitulos/52.md)).
+- Cap. 52, 00:25:38.159: Voces en común al sur de la grieta ([52-017](capitulos/52.md)).
+- Cap. 52, 00:28:10.919: El remedio empieza a hacer efecto en el camino ([52-018](capitulos/52.md)).
+- Cap. 52, 00:29:25.519: Unos ven armas y otros regalos ([52-019](capitulos/52.md)).
+- Cap. 52, 00:31:37.200: Ilikar abraza a Zippo, el hijo del sol ([52-020](capitulos/52.md)).
+- Cap. 52, 00:33:29.080: Dos supuestos semidioses aclaran que llegaron por accidente ([52-021](capitulos/52.md)).
+- Cap. 52, 00:35:39.079: De las piedras a la cuerda ([52-022](capitulos/52.md)).
+- Cap. 52, 00:37:55.680: La consistencia de Lime y la anatomía de Glob ([52-023](capitulos/52.md)).
+- Cap. 52, 00:41:52.560: Un velero atacado y dos viajes distintos ([52-024](capitulos/52.md)).
+- Cap. 52, 00:43:06.040: La fruta deja a Glob sin capacidad para mentir ([52-025](capitulos/52.md)).
+- Cap. 52, 00:45:15.640: El corazón que Ilikar no llega a ver ([52-026](capitulos/52.md)).
+- Cap. 52, 00:53:10.280: Las especies del abrevadero ([52-033](capitulos/52.md)).
+- Cap. 52, 01:01:22.480: Una tercera manera de conseguir la baba ([52-037](capitulos/52.md)).
+- Cap. 52, 01:03:27.119: Cada uno toma posición en la orilla ([52-038](capitulos/52.md)).
+- Cap. 52, 01:10:21.719: Ilikar echa en falta a Naór ([52-043](capitulos/52.md)).
+- Cap. 52, 01:11:18.440: El brontosaurio da la alarma ([52-044](capitulos/52.md)).
+- Cap. 52, 01:14:58.120: Ilikar espera a campo abierto ([52-045](capitulos/52.md)).
+- Cap. 52, 01:17:47.920: La primera oleada derriba a Naór y a Glob ([52-046](capitulos/52.md)).
+- Cap. 52, 01:20:01.480: Zippo sigue a Ilikar entre los corredores ([52-047](capitulos/52.md)).
+- Cap. 52, 01:23:35.600: Las piedras del entrenamiento ([52-050](capitulos/52.md)).
+- Cap. 52, 01:28:25.040: El primer vómito del depredador ([52-053](capitulos/52.md)).
+- Cap. 52, 01:32:46.320: Ilikar llama de vuelta a su arma ([52-056](capitulos/52.md)).
+- Cap. 52, 01:35:17.480: Los troncos caen sobre Lime y Zippo ([52-057](capitulos/52.md)).
+- Cap. 52, 01:37:51.800: Una orden y una petición de ayuda ([52-058](capitulos/52.md)).
+- Cap. 52, 01:51:28.920: Ilikar traza la línea ([52-065](capitulos/52.md)).
+- Cap. 52, 01:53:23.679: Cadáveres en el vientre ([52-066](capitulos/52.md)).
+- Cap. 52, 01:54:14.040: Ilikar reconoce al dinosaurio verde ([52-067](capitulos/52.md)).
+- Cap. 52, 01:55:28.800: Glob cierra las heridas de Naór ([52-068](capitulos/52.md)).
+- Cap. 52, 01:57:55.599: Tierra de Walulu para la enferma ([52-069](capitulos/52.md)).
+- Cap. 52, 01:59:42.880: Dos recipientes vivos para la muestra ([52-070](capitulos/52.md)).
+- Cap. 52, 02:00:56.079: La guardia abre paso a la princesa ([52-071](capitulos/52.md)).
+- Cap. 52, 02:03:10.119: Walulu prepara remedios ante el altar ([52-072](capitulos/52.md)).
+- Cap. 52, 02:05:22.320: Las presentaciones de los dos plasmoides ([52-073](capitulos/52.md)).
+- Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
+- Cap. 52, 02:09:17.719: Naór propone cenar junto a la estatua de Tortas ([52-076](capitulos/52.md)).
+- Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
 
 ## Infiltrada serpiente del festival de Iktan
 
@@ -3864,6 +4014,8 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 51, 03:20:55.920: Ione acepta trabajar con el uniforme de las autómatas ([51-092](capitulos/51.md)).
 - Cap. 51, 03:22:36.199: Archi entrega el orbe ([51-094](capitulos/51.md)).
 - Cap. 51, 03:26:35.120: La espera termina en los camarotes y junto a la alfombra ([51-098](capitulos/51.md)).
+- Cap. 52, 00:02:06.159: El desembarco tras la visita a Archi ([52-002](capitulos/52.md)).
+- Cap. 52, 00:28:10.919: El remedio empieza a hacer efecto en el camino ([52-018](capitulos/52.md)).
 
 ## Ivet
 
@@ -3951,6 +4103,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 31, 02:49:00.000: Gualulu, amiga de la infancia de Naór, y la muerte de su padre ([31-024](capitulos/31.md)).
 - Cap. 31, 03:04:00.000: Naór convoca un concilio y Gualulu apoya al rey ([31-027](capitulos/31.md)).
 - Cap. 45, 03:10:25.239: Ivet reprocha la promesa de unión incumplida y Naór defiende a Atlan ([45-076](capitulos/45.md)).
+- Cap. 52, 00:14:34.720: El encargo de conseguir saliva de un cuello largo ([52-010](capitulos/52.md)).
 
 ## Kilzer
 
@@ -4294,6 +4447,8 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 48, 03:22:36.840: Leo espera y Naór sigue corriendo por la jungla ([48-129](capitulos/48.md)).
 - Cap. 50, 00:22:13.880: Leo saluda a Tortas desde el colegio ([50-016](capitulos/50.md)).
 - Cap. 51, 00:03:37.519: Naór patrulla mientras espera noticias de Atlan ([51-005](capitulos/51.md)).
+- Cap. 52, 00:02:50.800: Naór piensa en Leo y en su cuidadora ([52-003](capitulos/52.md)).
+- Cap. 52, 00:07:19.560: La espera del emisario de Atlan continúa ([52-005](capitulos/52.md)).
 
 ## Leona
 
@@ -4444,6 +4599,47 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 
 - Cap. 47, 02:07:40.440: Walulu remite a un antiguo ritual tras el ataque del dragón ([47-082](capitulos/47.md)).
 - Cap. 47, 02:12:58.280: Walulu acepta estudiar una estrategia contra el dragón ([47-085](capitulos/47.md)).
+
+## Lime
+
+- Cap. 52, 00:19:13.159: Una brecha arroja dos plasmoides cerca de Cuicapalli ([52-013](capitulos/52.md)).
+- Cap. 52, 00:20:26.559: Glob se alza y Lime lo llama primo ([52-014](capitulos/52.md)).
+- Cap. 52, 00:22:15.600: La fruta que arroja el mono ([52-015](capitulos/52.md)).
+- Cap. 52, 00:24:08.039: Glob come rodando por el suelo ([52-016](capitulos/52.md)).
+- Cap. 52, 00:25:38.159: Voces en común al sur de la grieta ([52-017](capitulos/52.md)).
+- Cap. 52, 00:29:25.519: Unos ven armas y otros regalos ([52-019](capitulos/52.md)).
+- Cap. 52, 00:31:37.200: Ilikar abraza a Zippo, el hijo del sol ([52-020](capitulos/52.md)).
+- Cap. 52, 00:33:29.080: Dos supuestos semidioses aclaran que llegaron por accidente ([52-021](capitulos/52.md)).
+- Cap. 52, 00:35:39.079: De las piedras a la cuerda ([52-022](capitulos/52.md)).
+- Cap. 52, 00:37:55.680: La consistencia de Lime y la anatomía de Glob ([52-023](capitulos/52.md)).
+- Cap. 52, 00:41:52.560: Un velero atacado y dos viajes distintos ([52-024](capitulos/52.md)).
+- Cap. 52, 00:43:06.040: La fruta deja a Glob sin capacidad para mentir ([52-025](capitulos/52.md)).
+- Cap. 52, 00:45:15.640: El corazón que Ilikar no llega a ver ([52-026](capitulos/52.md)).
+- Cap. 52, 00:47:09.599: Lime escoge el lugar al que le llevará la fruta ([52-028](capitulos/52.md)).
+- Cap. 52, 00:48:14.760: Una noche de música en el anfiteatro ([52-029](capitulos/52.md)).
+- Cap. 52, 00:49:19.440: Los coros de Ristel ([52-030](capitulos/52.md)).
+- Cap. 52, 00:51:28.799: La recolección que explica Naór a los viajeros ([52-032](capitulos/52.md)).
+- Cap. 52, 00:53:10.280: Las especies del abrevadero ([52-033](capitulos/52.md)).
+- Cap. 52, 00:57:52.520: Naór pone a prueba el golpe de Lime ([52-035](capitulos/52.md)).
+- Cap. 52, 01:03:27.119: Cada uno toma posición en la orilla ([52-038](capitulos/52.md)).
+- Cap. 52, 01:08:45.920: Los charcos y la prueba de Lime ([52-042](capitulos/52.md)).
+- Cap. 52, 01:11:18.440: El brontosaurio da la alarma ([52-044](capitulos/52.md)).
+- Cap. 52, 01:14:58.120: Ilikar espera a campo abierto ([52-045](capitulos/52.md)).
+- Cap. 52, 01:17:47.920: La primera oleada derriba a Naór y a Glob ([52-046](capitulos/52.md)).
+- Cap. 52, 01:28:25.040: El primer vómito del depredador ([52-053](capitulos/52.md)).
+- Cap. 52, 01:29:44.480: Lime se hace alas ([52-054](capitulos/52.md)).
+- Cap. 52, 01:31:21.239: El aliento abrasa la piel podrida ([52-055](capitulos/52.md)).
+- Cap. 52, 01:35:17.480: Los troncos caen sobre Lime y Zippo ([52-057](capitulos/52.md)).
+- Cap. 52, 01:46:43.599: Lime sale por un hueco y derriba al monstruo ([52-063](capitulos/52.md)).
+- Cap. 52, 01:48:35.360: Dos zombis más y una cabeza que rueda ([52-064](capitulos/52.md)).
+- Cap. 52, 01:51:28.920: Ilikar traza la línea ([52-065](capitulos/52.md)).
+- Cap. 52, 01:59:42.880: Dos recipientes vivos para la muestra ([52-070](capitulos/52.md)).
+- Cap. 52, 02:00:56.079: La guardia abre paso a la princesa ([52-071](capitulos/52.md)).
+- Cap. 52, 02:03:10.119: Walulu prepara remedios ante el altar ([52-072](capitulos/52.md)).
+- Cap. 52, 02:05:22.320: Las presentaciones de los dos plasmoides ([52-073](capitulos/52.md)).
+- Cap. 52, 02:07:32.360: Walulu acepta la baba en sus tarros ([52-074](capitulos/52.md)).
+- Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
+- Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
 
 ## Liz
 
@@ -5550,6 +5746,62 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 51, 03:04:51.080: Una poción para la princesa ([51-082](capitulos/51.md)).
 - Cap. 51, 03:11:50.040: Naór destruye el último robot de la prueba ([51-084](capitulos/51.md)).
 - Cap. 51, 03:26:35.120: La espera termina en los camarotes y junto a la alfombra ([51-098](capitulos/51.md)).
+- Cap. 52, 00:00:19.240: Los dos recuerdos de la pelea nocturna ([52-001](capitulos/52.md)).
+- Cap. 52, 00:02:06.159: El desembarco tras la visita a Archi ([52-002](capitulos/52.md)).
+- Cap. 52, 00:02:50.800: Naór piensa en Leo y en su cuidadora ([52-003](capitulos/52.md)).
+- Cap. 52, 00:07:19.560: La espera del emisario de Atlan continúa ([52-005](capitulos/52.md)).
+- Cap. 52, 00:08:35.959: Agua para el goliat ([52-006](capitulos/52.md)).
+- Cap. 52, 00:11:01.959: Ilikar pide cuentas a Naór ([52-007](capitulos/52.md)).
+- Cap. 52, 00:12:38.680: Walulu comunica la muerte del Gran Árbol Anciano ([52-008](capitulos/52.md)).
+- Cap. 52, 00:14:06.240: El árbol servía para preparar un antiveneno ([52-009](capitulos/52.md)).
+- Cap. 52, 00:14:34.720: El encargo de conseguir saliva de un cuello largo ([52-010](capitulos/52.md)).
+- Cap. 52, 00:15:39.519: Una pasta que hay que masticar media hora ([52-011](capitulos/52.md)).
+- Cap. 52, 00:18:04.280: Ilikar acepta el viaje y Archi se presenta ([52-012](capitulos/52.md)).
+- Cap. 52, 00:25:38.159: Voces en común al sur de la grieta ([52-017](capitulos/52.md)).
+- Cap. 52, 00:28:10.919: El remedio empieza a hacer efecto en el camino ([52-018](capitulos/52.md)).
+- Cap. 52, 00:29:25.519: Unos ven armas y otros regalos ([52-019](capitulos/52.md)).
+- Cap. 52, 00:31:37.200: Ilikar abraza a Zippo, el hijo del sol ([52-020](capitulos/52.md)).
+- Cap. 52, 00:33:29.080: Dos supuestos semidioses aclaran que llegaron por accidente ([52-021](capitulos/52.md)).
+- Cap. 52, 00:35:39.079: De las piedras a la cuerda ([52-022](capitulos/52.md)).
+- Cap. 52, 00:37:55.680: La consistencia de Lime y la anatomía de Glob ([52-023](capitulos/52.md)).
+- Cap. 52, 00:41:52.560: Un velero atacado y dos viajes distintos ([52-024](capitulos/52.md)).
+- Cap. 52, 00:43:06.040: La fruta deja a Glob sin capacidad para mentir ([52-025](capitulos/52.md)).
+- Cap. 52, 00:45:15.640: El corazón que Ilikar no llega a ver ([52-026](capitulos/52.md)).
+- Cap. 52, 00:46:36.559: La fruta le juega una mala pasada a Naór ([52-027](capitulos/52.md)).
+- Cap. 52, 00:49:57.640: Un cuello se alza por encima de los árboles ([52-031](capitulos/52.md)).
+- Cap. 52, 00:51:28.799: La recolección que explica Naór a los viajeros ([52-032](capitulos/52.md)).
+- Cap. 52, 00:53:10.280: Las especies del abrevadero ([52-033](capitulos/52.md)).
+- Cap. 52, 00:54:51.000: El peligro de una manada que echa a correr ([52-034](capitulos/52.md)).
+- Cap. 52, 00:57:52.520: Naór pone a prueba el golpe de Lime ([52-035](capitulos/52.md)).
+- Cap. 52, 00:59:20.319: La transformación propuesta y las zarzas ([52-036](capitulos/52.md)).
+- Cap. 52, 01:01:22.480: Una tercera manera de conseguir la baba ([52-037](capitulos/52.md)).
+- Cap. 52, 01:03:27.119: Cada uno toma posición en la orilla ([52-038](capitulos/52.md)).
+- Cap. 52, 01:08:45.920: Los charcos y la prueba de Lime ([52-042](capitulos/52.md)).
+- Cap. 52, 01:10:21.719: Ilikar echa en falta a Naór ([52-043](capitulos/52.md)).
+- Cap. 52, 01:11:18.440: El brontosaurio da la alarma ([52-044](capitulos/52.md)).
+- Cap. 52, 01:17:47.920: La primera oleada derriba a Naór y a Glob ([52-046](capitulos/52.md)).
+- Cap. 52, 01:20:51.320: La nueva furia de Naór ([52-048](capitulos/52.md)).
+- Cap. 52, 01:22:53.600: Naór usa al brontosaurio como atalaya ([52-049](capitulos/52.md)).
+- Cap. 52, 01:23:35.600: Las piedras del entrenamiento ([52-050](capitulos/52.md)).
+- Cap. 52, 01:27:21.320: El tiranosaurio que hace caer los árboles ([52-052](capitulos/52.md)).
+- Cap. 52, 01:32:46.320: Ilikar llama de vuelta a su arma ([52-056](capitulos/52.md)).
+- Cap. 52, 01:35:17.480: Los troncos caen sobre Lime y Zippo ([52-057](capitulos/52.md)).
+- Cap. 52, 01:37:51.800: Una orden y una petición de ayuda ([52-058](capitulos/52.md)).
+- Cap. 52, 01:39:28.440: El herbívoro le ofrece una salida a Naór ([52-059](capitulos/52.md)).
+- Cap. 52, 01:41:03.360: Dos hachazos y un asidero en el cuello ([52-060](capitulos/52.md)).
+- Cap. 52, 01:45:00.920: Un zombi cae de la boca abierta ([52-062](capitulos/52.md)).
+- Cap. 52, 01:46:43.599: Lime sale por un hueco y derriba al monstruo ([52-063](capitulos/52.md)).
+- Cap. 52, 01:51:28.920: Ilikar traza la línea ([52-065](capitulos/52.md)).
+- Cap. 52, 01:55:28.800: Glob cierra las heridas de Naór ([52-068](capitulos/52.md)).
+- Cap. 52, 01:57:55.599: Tierra de Walulu para la enferma ([52-069](capitulos/52.md)).
+- Cap. 52, 01:59:42.880: Dos recipientes vivos para la muestra ([52-070](capitulos/52.md)).
+- Cap. 52, 02:00:56.079: La guardia abre paso a la princesa ([52-071](capitulos/52.md)).
+- Cap. 52, 02:03:10.119: Walulu prepara remedios ante el altar ([52-072](capitulos/52.md)).
+- Cap. 52, 02:05:22.320: Las presentaciones de los dos plasmoides ([52-073](capitulos/52.md)).
+- Cap. 52, 02:07:32.360: Walulu acepta la baba en sus tarros ([52-074](capitulos/52.md)).
+- Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
+- Cap. 52, 02:09:17.719: Naór propone cenar junto a la estatua de Tortas ([52-076](capitulos/52.md)).
+- Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
 
 ## Negociación
 
@@ -6078,6 +6330,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 51, 03:17:51.399: Citlali reconoce el Ojo por el dolor que le causa ([51-090](capitulos/51.md)).
 - Cap. 51, 03:18:39.920: Archi pide algo a cambio del Ojo ([51-091](capitulos/51.md)).
 - Cap. 51, 03:22:36.199: Archi entrega el orbe ([51-094](capitulos/51.md)).
+- Cap. 52, 00:02:06.159: El desembarco tras la visita a Archi ([52-002](capitulos/52.md)).
 
 ## Oliver
 
@@ -6592,6 +6845,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 01:12:27.840: Tortas aturde al zombi que tiene al flanco ([50-048](capitulos/50.md)).
 - Cap. 50, 01:15:00.360: El hedor hace vomitar a Tryel ([50-049](capitulos/50.md)).
 - Cap. 50, 01:16:20.600: Los golpes del eco de Oghma abren el saco y caen seis zombis ([50-050](capitulos/50.md)).
+- Cap. 52, 00:12:38.680: Walulu comunica la muerte del Gran Árbol Anciano ([52-008](capitulos/52.md)).
 
 ## Pociones de Arwen
 
@@ -6704,6 +6958,14 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:08:24.800: Tortas vuelve a abrir la puerta del colegio antes de encontrar a Walulu ([50-080](capitulos/50.md)).
 - Cap. 50, 02:10:55.840: El olor a muerte del árbol difiere de los venenos conocidos ([50-082](capitulos/50.md)).
 - Cap. 50, 02:11:32.280: Walulu guarda la muestra bajo el altar ([50-083](capitulos/50.md)).
+- Cap. 52, 00:12:38.680: Walulu comunica la muerte del Gran Árbol Anciano ([52-008](capitulos/52.md)).
+- Cap. 52, 00:14:06.240: El árbol servía para preparar un antiveneno ([52-009](capitulos/52.md)).
+
+## Ristel
+
+- Cap. 52, 00:47:09.599: Lime escoge el lugar al que le llevará la fruta ([52-028](capitulos/52.md)).
+- Cap. 52, 00:48:14.760: Una noche de música en el anfiteatro ([52-029](capitulos/52.md)).
+- Cap. 52, 00:49:19.440: Los coros de Ristel ([52-030](capitulos/52.md)).
 
 ## Roca de los sacerdotes al norte de Iktan
 
@@ -7235,6 +7497,8 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 51, 03:21:42.840: Sir Poncelot queda diminuto ([51-093](capitulos/51.md)).
 - Cap. 51, 03:24:49.479: La visitante no reconoce a Citlali ([51-096](capitulos/51.md)).
 - Cap. 51, 03:26:35.120: La espera termina en los camarotes y junto a la alfombra ([51-098](capitulos/51.md)).
+- Cap. 52, 00:02:06.159: El desembarco tras la visita a Archi ([52-002](capitulos/52.md)).
+- Cap. 52, 00:28:10.919: El remedio empieza a hacer efecto en el camino ([52-018](capitulos/52.md)).
 
 ## Sirena cautiva del altar
 
@@ -7676,6 +7940,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 48, 03:19:49.239: Tesara recoge una segunda muestra de las pozas ([48-126](capitulos/48.md)).
 - Cap. 48, 03:21:47.680: Los compañeros abandonan la cueva heridos ([48-128](capitulos/48.md)).
 - Cap. 50, 00:26:25.440: Tryel sabe por Tesara que el dragón busca a los hermanos ([50-020](capitulos/50.md)).
+- Cap. 52, 00:02:50.800: Naór piensa en Leo y en su cuidadora ([52-003](capitulos/52.md)).
 
 ## Tesoro de la cueva envenenada
 
@@ -7688,6 +7953,21 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 ## Tim
 
 - Cap. 34, 00:37:00.000: Marina se llevó huevo y Tim muere ([34-006](capitulos/34.md)).
+
+## Tiranosaurio no muerto de la estampida
+
+- Cap. 52, 01:27:21.320: El tiranosaurio que hace caer los árboles ([52-052](capitulos/52.md)).
+- Cap. 52, 01:28:25.040: El primer vómito del depredador ([52-053](capitulos/52.md)).
+- Cap. 52, 01:31:21.239: El aliento abrasa la piel podrida ([52-055](capitulos/52.md)).
+- Cap. 52, 01:32:46.320: Ilikar llama de vuelta a su arma ([52-056](capitulos/52.md)).
+- Cap. 52, 01:39:28.440: El herbívoro le ofrece una salida a Naór ([52-059](capitulos/52.md)).
+- Cap. 52, 01:41:03.360: Dos hachazos y un asidero en el cuello ([52-060](capitulos/52.md)).
+- Cap. 52, 01:43:15.480: El coletazo de Glob casi derriba al tiranosaurio ([52-061](capitulos/52.md)).
+- Cap. 52, 01:45:00.920: Un zombi cae de la boca abierta ([52-062](capitulos/52.md)).
+- Cap. 52, 01:46:43.599: Lime sale por un hueco y derriba al monstruo ([52-063](capitulos/52.md)).
+- Cap. 52, 01:48:35.360: Dos zombis más y una cabeza que rueda ([52-064](capitulos/52.md)).
+- Cap. 52, 01:53:23.679: Cadáveres en el vientre ([52-066](capitulos/52.md)).
+- Cap. 52, 01:54:14.040: Ilikar reconoce al dinosaurio verde ([52-067](capitulos/52.md)).
 
 ## Tiranosaurios de la aldea caníbal
 
@@ -7992,6 +8272,9 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:18:33.160: Walulu enumera los contactos de Naór con los dirigentes ([50-088](capitulos/50.md)).
 - Cap. 50, 02:19:08.080: Walulu no puede identificar una tercera amenaza ([50-089](capitulos/50.md)).
 - Cap. 50, 02:24:31.760: Tentacol y Chopito regresan al agua; Tortas, a la roca ([50-094](capitulos/50.md)).
+- Cap. 52, 00:00:19.240: Los dos recuerdos de la pelea nocturna ([52-001](capitulos/52.md)).
+- Cap. 52, 00:11:01.959: Ilikar pide cuentas a Naór ([52-007](capitulos/52.md)).
+- Cap. 52, 02:09:17.719: Naór propone cenar junto a la estatua de Tortas ([52-076](capitulos/52.md)).
 
 ## Tortuga terapeuta del templo de Iktan
 
@@ -8423,6 +8706,21 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:18:33.160: Walulu enumera los contactos de Naór con los dirigentes ([50-088](capitulos/50.md)).
 - Cap. 50, 02:19:08.080: Walulu no puede identificar una tercera amenaza ([50-089](capitulos/50.md)).
 - Cap. 51, 00:03:37.519: Naór hubiera preferido quedarse en tierra ([51-006](capitulos/51.md)).
+- Cap. 52, 00:07:19.560: La espera del emisario de Atlan continúa ([52-005](capitulos/52.md)).
+- Cap. 52, 00:12:38.680: Walulu comunica la muerte del Gran Árbol Anciano ([52-008](capitulos/52.md)).
+- Cap. 52, 00:14:06.240: El árbol servía para preparar un antiveneno ([52-009](capitulos/52.md)).
+- Cap. 52, 00:14:34.720: El encargo de conseguir saliva de un cuello largo ([52-010](capitulos/52.md)).
+- Cap. 52, 00:15:39.519: Una pasta que hay que masticar media hora ([52-011](capitulos/52.md)).
+- Cap. 52, 00:18:04.280: Ilikar acepta el viaje y Archi se presenta ([52-012](capitulos/52.md)).
+- Cap. 52, 00:28:10.919: El remedio empieza a hacer efecto en el camino ([52-018](capitulos/52.md)).
+- Cap. 52, 00:49:57.640: Un cuello se alza por encima de los árboles ([52-031](capitulos/52.md)).
+- Cap. 52, 01:57:55.599: Tierra de Walulu para la enferma ([52-069](capitulos/52.md)).
+- Cap. 52, 02:03:10.119: Walulu prepara remedios ante el altar ([52-072](capitulos/52.md)).
+- Cap. 52, 02:05:22.320: Las presentaciones de los dos plasmoides ([52-073](capitulos/52.md)).
+- Cap. 52, 02:07:32.360: Walulu acepta la baba en sus tarros ([52-074](capitulos/52.md)).
+- Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
+- Cap. 52, 02:09:17.719: Naór propone cenar junto a la estatua de Tortas ([52-076](capitulos/52.md)).
+- Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
 
 ## Winscore
 
@@ -8509,6 +8807,8 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 45, 03:11:50.040: La invitación al concilio queda pendiente de decisión ([45-077](capitulos/45.md)).
 - Cap. 48, 00:11:20.959: Los archivos sitúan al dragón joven antes de la fundación de Iktan ([48-008](capitulos/48.md)).
 - Cap. 48, 00:12:02.399: El dragón dejó crecer los poblados como fuente de presas ([48-009](capitulos/48.md)).
+- Cap. 52, 00:33:29.080: Dos supuestos semidioses aclaran que llegaron por accidente ([52-021](capitulos/52.md)).
+- Cap. 52, 00:43:06.040: La fruta deja a Glob sin capacidad para mentir ([52-025](capitulos/52.md)).
 
 ## Yuan-ti
 
@@ -8546,6 +8846,9 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:10:55.840: El olor a muerte del árbol difiere de los venenos conocidos ([50-082](capitulos/50.md)).
 - Cap. 50, 02:17:13.000: Walulu explica a Tortas por qué peligra la aldea ([50-087](capitulos/50.md)).
 - Cap. 50, 02:19:08.080: Walulu no puede identificar una tercera amenaza ([50-089](capitulos/50.md)).
+- Cap. 52, 00:12:38.680: Walulu comunica la muerte del Gran Árbol Anciano ([52-008](capitulos/52.md)).
+- Cap. 52, 00:14:06.240: El árbol servía para preparar un antiveneno ([52-009](capitulos/52.md)).
+- Cap. 52, 00:33:29.080: Dos supuestos semidioses aclaran que llegaron por accidente ([52-021](capitulos/52.md)).
 
 ## Zampaolas
 
@@ -8767,6 +9070,14 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 46, 00:02:19.239: Ione protege al grupo y permanece más seria ([46-002](capitulos/46.md)).
 - Cap. 46, 00:04:39.960: La estampida separa a tres viajeras del grupo que iba a Iktan ([46-004](capitulos/46.md)).
 - Cap. 46, 02:05:47.159: Eleanor comprueba que Erandy está en la taberna ([46-058](capitulos/46.md)).
+- Cap. 52, 00:31:37.200: Ilikar abraza a Zippo, el hijo del sol ([52-020](capitulos/52.md)).
+- Cap. 52, 01:03:27.119: Cada uno toma posición en la orilla ([52-038](capitulos/52.md)).
+- Cap. 52, 01:10:21.719: Ilikar echa en falta a Naór ([52-043](capitulos/52.md)).
+- Cap. 52, 01:14:58.120: Ilikar espera a campo abierto ([52-045](capitulos/52.md)).
+- Cap. 52, 01:20:01.480: Zippo sigue a Ilikar entre los corredores ([52-047](capitulos/52.md)).
+- Cap. 52, 01:32:46.320: Ilikar llama de vuelta a su arma ([52-056](capitulos/52.md)).
+- Cap. 52, 01:35:17.480: Los troncos caen sobre Lime y Zippo ([52-057](capitulos/52.md)).
+- Cap. 52, 01:43:15.480: El coletazo de Glob casi derriba al tiranosaurio ([52-061](capitulos/52.md)).
 
 ## Zoltan
 

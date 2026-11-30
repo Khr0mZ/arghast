@@ -54,6 +54,10 @@
     "xoltacan51": {
       "archivo": "campanas/xoltacan/fuentes/51 - nNsgxNdReFk.info.json",
       "sha256": "d87259fd3197cd149315c2a572a633bb634dc9e5c4fefffb57592d4dbb758001"
+    },
+    "xoltacan52": {
+      "archivo": "campanas/xoltacan/fuentes/52 - h4sPK8U_1fM.info.json",
+      "sha256": "3e8ff88a0157c12fd0c6d859149dfcc723964e636bb06e365c81edff4c42b731"
     }
   },
   "campanas": {
@@ -312,6 +316,11 @@
         "video_id": "nNsgxNdReFk",
         "segundos": 12483,
         "fuente": "xoltacan51"
+      },
+      "52": {
+        "video_id": "h4sPK8U_1fM",
+        "segundos": 7917,
+        "fuente": "xoltacan52"
       }
     }
   }

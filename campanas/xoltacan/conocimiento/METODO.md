@@ -1,5 +1,9 @@
 # Método de reconstrucción
 
+## Incorporación de Estampida
+
+Se leyeron los 3.128 segmentos de los subtítulos españoles en tres tramos consecutivos. Para las 77 evidencias se comprobó la cita literal y su intervalo. Se cotejaron las preguntas anteriores y se contrastaron las grafías de los nuevos personajes con el rol escrito de Xoltacan. La tarjeta del directo y la duración del vídeo sitúan la respuesta de Coyote al sello de Oghma tras la partida. [Procedencia y verificación](../revision/fuente_xoltacan_52.json) · [Fuentes de continuidad](continuidad_52.md).
+
 ## Incorporación de Buscando el Ojo
 
 La ficha enlaza 98 evidencias con sus intervalos del subtítulo automático español. La lectura de los 4.844 segmentos se repartió en tres bloques consecutivos. Las figuras de las proyecciones y los modelos de las réplicas se distinguen de los personajes presentes en la ballena. El aviso del directo y la duración del vídeo permiten situar las escenas escritas en torno al 9 de agosto. [Registro de revisión](../revision/fuente_xoltacan_51.json) · [Continuidad](continuidad_51.md).

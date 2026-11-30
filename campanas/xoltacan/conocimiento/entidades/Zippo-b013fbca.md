@@ -12,7 +12,7 @@ Base para revisar equivalencia: [01-022](../capitulos/01.md), [27-003](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Una presencia de fuego junto a Mamá
 
@@ -67,6 +67,12 @@ Fuentes: [46-002 · Ione protege al grupo y permanece más seria](../capitulos/4
 Cipo está con Ilikar en la taberna de Iktan cuando Eleanor llega y comprueba el estado de Erandy. La escena no le asigna un combate nuevo ni un poder distinto.
 
 Fuentes: [46-058 · Eleanor comprueba que Erandy está en la taberna](../capitulos/46.md) · 02:05:47.159.
+
+### Entre el saludo y la carga
+
+La salamandra aparece entre los viajeros cuando Naór e Ilikar van a recibir con las armas a Glob y Lime. Ilikar la abraza aunque se quema un poco. Zippo encuentra una piedra que ofrecer a los visitantes y después, junto al agua, imita al goliat. Cuando huyen los herbívoros permanece con él, sufre el golpe de un tronco y vuelve a ayudarlo durante el combate.
+
+Fuentes: [52-020 · Ilikar abraza a Zippo, el hijo del sol](../capitulos/52.md) · 00:31:37.200 · [52-022 · De las piedras a la cuerda](../capitulos/52.md) · 00:35:39.079 · [52-038 · Cada uno toma posición en la orilla](../capitulos/52.md) · 01:03:27.119 · [52-047 · Zippo sigue a Ilikar entre los corredores](../capitulos/52.md) · 01:20:01.480 · [52-057 · Los troncos caen sobre Lime y Zippo](../capitulos/52.md) · 01:35:17.480 · [52-058 · Una orden y una petición de ayuda](../capitulos/52.md) · 01:37:51.800.
 
 ## Registros y evidencias
 
@@ -493,3 +499,67 @@ Tipo: `hecho_confirmado`.
 Eleanor se concentra en comprobar que Erandy se encuentra bien y se reúne con ella. Cerca están Ilikar jugando con Cipo y Lunaria, a quien el director imagina intentando quemar algún trozo de madera. Eleanor expresa que también quiere coger a Lunaria en brazos; el director advierte que esta no se dejaría.
 
 La llegada y la preocupación de Eleanor no demuestran una curación completa del agotamiento anterior de Erandy. El intento incendiario de Lunaria se expresa de forma conjetural y no acredita otro incendio consumado; tampoco se ejecuta un abrazo forzado a Lunaria.
+
+## [52-020 · Ilikar abraza a Zippo, el hijo del sol](../capitulos/52.md) · 00:31:37.200
+
+Tipo: `hecho_confirmado`.
+
+Zippo se coloca saludando entre ambos grupos. Ilikar frena, reconoce a la salamandra y la abraza aunque le queme. Lo presenta como su amigo y explica que ha querido apodarlo «el hijo del sol». Cuando oye pedir regalos, Zippo le pone una piedra en las manos a uno de los visitantes.
+
+«Hijo del sol» es el apodo que le ha dado Ilikar.
+
+## [52-038 · Cada uno toma posición en la orilla](../capitulos/52.md) · 01:03:27.119
+
+Tipo: `hecho_confirmado`.
+
+Glob se acerca y emplea Hablar con los animales. Los pequeños se apartan de su camino y los triceratops levantan la cabeza. Naór se oculta entre los arbustos, Lime espera con los brazos cruzados y Zippo imita la postura de Ilikar mientras este sigue meditando.
+
+
+
+## [52-043 · Ilikar echa en falta a Naór](../capitulos/52.md) · 01:10:21.719
+
+Tipo: `hecho_confirmado`.
+
+Ilikar busca a Naór detrás de sí y, al no verla, saca la lanza y grita que se la han llevado. Zippo levanta el puño. Desde su escondite, Naór se da cuenta de que Ilikar la está buscando.
+
+La supuesta desaparición es la interpretación de Ilikar. Naór sigue entre los arbustos.
+
+## [52-045 · Ilikar espera a campo abierto](../capitulos/52.md) · 01:14:58.120
+
+Tipo: `hecho_confirmado`.
+
+Los alaridos llegan del noreste y los herbívoros huyen en sentido contrario. Lime se prepara para trepar a un árbol en cuanto aparezca algo. Ilikar sonríe, entra en furia, crece y se coloca en medio de la zona para esperar.
+
+La trepa de Lime se resuelve cuando aparece el depredador.
+
+## [52-047 · Zippo sigue a Ilikar entre los corredores](../capitulos/52.md) · 01:20:01.480
+
+Tipo: `hecho_confirmado`.
+
+Zippo saluda a los animales que huyen y avanza hacia Ilikar, a quien el director describe como muy amigo suyo.
+
+
+
+## [52-056 · Ilikar llama de vuelta a su arma](../capitulos/52.md) · 01:32:46.320
+
+Tipo: `hecho_confirmado`.
+
+Ilikar pide fuego a Zippo y bebe una poción de velocidad. Arroja el arma encendida, la recupera llamándola y repite el ataque antes de decirle a Naór que se quede en su trono mirando.
+
+Ilikar la llama lanza; después la mesa discute si el arma de su ficha es una guja o alabarda.
+
+## [52-057 · Los troncos caen sobre Lime y Zippo](../capitulos/52.md) · 01:35:17.480
+
+Tipo: `hecho_confirmado`.
+
+El diplodoco y los otros dinosaurios golpean los árboles al huir. Un tronco cae sobre Lime y lo deja inmovilizado. Naór mantiene el equilibrio sobre el animal y otro tronco alcanza a Zippo, que aún consigue trepar al arma de Ilikar.
+
+La inmovilización de Lime es momentánea.
+
+## [52-061 · El coletazo de Glob casi derriba al tiranosaurio](../capitulos/52.md) · 01:43:15.480
+
+Tipo: `hecho_confirmado`.
+
+Glob se acerca sin pisar a Zippo y golpea con la cola. El tiranosaurio empieza a venirse abajo, pero su resistencia de no muerto le permite enderezarse y gritar.
+
+El primer tambaleo no acaba con el tiranosaurio.

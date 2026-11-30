@@ -1,0 +1,78 @@
+{
+  "id": "x-1537575075715485747",
+  "campana": "xoltacan",
+  "unidad_revision": "x-1537510110232977481",
+  "hilo_id": "1504602363728756846",
+  "hilo_nombre": "Iktan - La ciudad oculta",
+  "titulo": "Coyote pone a prueba el sello de Oghma",
+  "resumen": "Junto al arroyo, Coyote toca el supuesto detector y convierte la prueba en una broma.",
+  "relato": "Coyote se encoge de hombros y pone la mano sobre la roca que Oghma le ha señalado. Finge recibir una descarga y se echa a reír. Levanta los brazos para que ella vea que sigue entero y le ofrece aullar a la luz de la luna.",
+  "participantes": [
+    "Oghma",
+    "Coyote"
+  ],
+  "evidencias": [
+    {
+      "mensaje_id": "1537575075715485747",
+      "afirmacion": "Coyote toca la roca y finge una descarga antes de reírse.",
+      "tipo": "accion"
+    }
+  ],
+  "notas": [
+    "Coyote finge el calambre. La prueba deja abierta la naturaleza del sello."
+  ],
+  "estado": "continuacion",
+  "revisada": true,
+  "inicio_utc": "2026-08-13T21:34:24.814000+00:00",
+  "fin_utc": "2026-08-13T21:34:24.814000+00:00",
+  "fecha_local": "2026-08-13",
+  "intervalo": {
+    "anterior": 52,
+    "siguiente": 53,
+    "anterior_catalogado": true,
+    "siguiente_catalogado": false,
+    "anterior_fuente": "https://discord.com/channels/946724148628041748/946724149131378707/1537533079118155877",
+    "siguiente_fuente": "https://discord.com/channels/946724148628041748/946724149131378707/1537882794368180227",
+    "ambito": "despues_del_catalogo",
+    "criterio": "horario_y_duracion_con_retrasos",
+    "confianza": "cronologica",
+    "referencias": [
+      {
+        "capitulo": 52,
+        "fecha": "2026-08-13",
+        "inicio_referencia_utc": "2026-08-13T18:44:44+00:00",
+        "fin_estimado_utc": "2026-08-13T20:56:41+00:00",
+        "duracion_video_segundos": 7917,
+        "tipo_referencia": "tarjeta_twitch",
+        "catalogado": true,
+        "fuente": "https://discord.com/channels/946724148628041748/946724149131378707/1537533079118155877"
+      },
+      {
+        "capitulo": 53,
+        "fecha": "2026-08-14",
+        "inicio_referencia_utc": "2026-08-14T17:54:11+00:00",
+        "fin_estimado_utc": null,
+        "duracion_video_segundos": null,
+        "tipo_referencia": "tarjeta_twitch_sin_video",
+        "catalogado": false,
+        "fuente": "https://discord.com/channels/946724148628041748/946724149131378707/1537882794368180227"
+      }
+    ],
+    "nota": "Ordenación por las fechas de los mensajes y los directos de Twitch. El final se estima sumando la duración del vídeo a la hora de referencia del aviso o calendario. El rol anterior a ese final estimado se sitúa antes de la sesión, admitiendo retrasos; el posterior, después. No acredita las horas reales de juego. Un directo sin hora o duración suficiente solo permite orientar por el día; el rol de ese día se conserva antes."
+  },
+  "fuentes": [
+    {
+      "id": "1537575075715485747",
+      "fecha_utc": "2026-08-13T21:34:24.814000+00:00",
+      "fecha_local": "2026-08-13",
+      "editado_utc": null,
+      "texto": "Coyote:\n**Levantó los hombros y tocó la piedra sin problema alguno, fingía que le estaba dando un toque eléctrico pero después soltó una risa burlona**\n\nNop, nada\n\n**Levantó los brazos a la altura de sus hombros**\n\nPero si gustas, puedo ahullarte a la luz de la luna~",
+      "mensaje_sha256": "cfbbeaec7d618b5a4a12c299461853f709f30859cfafbe59ba53e9ed3ef259dd",
+      "tipo_discord": 19,
+      "referencia": "1537528309095866548",
+      "url_discord": "https://discord.com/channels/946724148628041748/1504602363728756846/1537575075715485747",
+      "texto_sha256": "48cbfae93b124c602ebf076a14fd107e31dd4cb3d9236f076a8e45029ffba04a",
+      "adjuntos": []
+    }
+  ]
+}

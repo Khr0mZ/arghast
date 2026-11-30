@@ -401,3 +401,7 @@ Discrepancias, correcciones y cautelas editoriales fechadas por episodio. No tod
 - Cap. 50: Walulu pide a Tortas acompañar a la invitada; el reparto final sitúa a Oghma con Tryel y a Tortas hablando aparte con Walulu. ([ficha](capitulos/50.md)).
 - Cap. 51: La voz de la máquina le resulta familiar a Poncelot. El parecido con la voz de la cinta no demuestra que sean la misma persona. ([ficha](capitulos/51.md)).
 - Cap. 51: Archi pensó que la esfera serviría como fuente de energía. Su suposición y el dolor que sufre Citlali al verla no determinan qué hace el Ojo. ([ficha](capitulos/51.md)).
+- Cap. 52: Naór y el jugador de Ilikar calculan de modo distinto el tiempo transcurrido junto al lago. La sesión acredita su despertar sin fijar cuánto duró el sopor. ([ficha](capitulos/52.md)).
+- Cap. 52: Walulu atribuye a los yuan-ti el veneno contra el que busca protección. Cuando Naór pregunta quién envenenó el Gran Árbol, Walulu reconoce que lo ignora. Las venas verdes del tiranosaurio tampoco permiten atribuirle la misma causa. ([ficha](capitulos/52.md)).
+- Cap. 52: Lime llama primo a Glob. Glob lo niega; la dirección ratifica que dice la verdad. El saludo como semidioses nace de una interpretación de los personajes. ([ficha](capitulos/52.md)).
+- Cap. 52: Archi los dejó en la costa de Cuicapalli según Naór. En este recuerdo no aparecen la maniobra de salida de la ballena ni la reparación acabada del Zampaolas. ([ficha](capitulos/52.md)).

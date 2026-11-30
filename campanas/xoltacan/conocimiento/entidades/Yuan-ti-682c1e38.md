@@ -12,7 +12,7 @@ Base para revisar equivalencia: [18-007](../capitulos/18.md), [22-012](../capitu
 
 ## Intereses y evolución
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Una amenaza antigua que vuelve a salir
 
@@ -43,6 +43,12 @@ Fuentes: [41-011 · Winscore resiste la sugerencia de llevarse la tortuga](../ca
 Los viajeros encuentran a dos figuras ilusorias preparando líquido verde y las atacan por sorpresa. Aparece una abominación, que termina derrotada. Un adversario queda vivo y atado para interrogarlo, pero la orden del bosque impide completar esa investigación. La calidad de las armas y los recipientes ofrecen pistas sin identificar proveedor, jerarquía o alianza con el dragón.
 
 Fuentes: [41-028 · Dos mujeres con la misma aura trabajan junto a la roca](../capitulos/41.md) · 01:14:55.000 · [41-029 · Chopito permite ver los viales verdosos](../capitulos/41.md) · 01:18:00.000 · [41-030 · Tinta de Chopito y ataque por sorpresa](../capitulos/41.md) · 01:20:26.000 · [41-038 · Una abominación sale de la vegetación](../capitulos/41.md) · 01:41:33.000 · [41-039 · Naór queda atrapada y sufre veneno durante el combate](../capitulos/41.md) · 01:42:01.320 · [41-042 · El grupo conserva con vida a un enemigo](../capitulos/41.md) · 01:50:16.000 · [41-046 · La abominación cae tras los últimos ataques](../capitulos/41.md) · 02:08:00.000 · [41-047 · Un prisionero y armas bien forjadas para investigar](../capitulos/41.md) · 02:12:16.360 · [41-049 · Una voz obliga a dejar los cuerpos en el bosque](../capitulos/41.md) · 02:14:26.760 · [41-051 · Naór evacua al grupo y Winscore ve un dragón verde](../capitulos/41.md) · 02:16:37.800.
+
+### El veneno que preocupa a Walulu
+
+Walulu explica que quería usar la resina del Gran Árbol para combatir el veneno de los yuan-ti. Al preguntarle Naór si ellos envenenaron el árbol, dice que lo desconoce. La expedición sale en busca de otro ingrediente mientras sigue abierta la autoría de aquel ataque.
+
+Fuentes: [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680 · [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240 · [52-010 · El encargo de conseguir saliva de un cuello largo](../capitulos/52.md) · 00:14:34.720.
 
 ## Registros y evidencias
 
@@ -317,3 +323,27 @@ Tipo: `declaracion_personaje`.
 Tortas pregunta si el estado del árbol anuncia otro enemigo además del dragón y de los yuan-ti. Walulu baja la cabeza y admite que no lo sabe. Tortas se pone a su disposición desde su roca. Walulu espera que la paz le permita prescindir de esa ayuda, pero teme que los acontecimientos indiquen lo contrario.
 
 La duda de Walulu no convierte las tres amenazas en aliadas ni demuestra que haya una tercera.
+
+## [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680
+
+Tipo: `declaracion_personaje`.
+
+Walulu le cuenta a Naór que el árbol de la resina ha muerto. Según la gente que envió, en su base abundaban el veneno y unas plantas extrañas. Una planta gigante regurgitaba cadáveres. Cuando Naór pregunta por los yuan-ti, Walulu contesta que desconoce la autoría.
+
+Walulu reproduce el informe de la expedición. No presenció la contaminación.
+
+## [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240
+
+Tipo: `declaracion_personaje`.
+
+Naór teme que el árbol sostuviera el ritual protector de Iktan. Walulu la tranquiliza en ese punto: necesitaban la resina para intentar contrarrestar el veneno de los yuan-ti. Le han llegado noticias de que también han atacado Cuicapalli. Perder el árbol complica la preparación del remedio.
+
+El ataque a Cuicapalli llega por noticias recibidas por Walulu.
+
+## [52-021 · Dos supuestos semidioses aclaran que llegaron por accidente](../capitulos/52.md) · 00:33:29.080
+
+Tipo: `declaracion_personaje`.
+
+Una historia de su abuelo lleva a Naór a tomar a los plasmoides por semidioses. En su honor se ofrece otra roca y se les pregunta si han sido enviados contra los yuan-ti. Ellos aclaran que cayeron allí por accidente y rechazan la condición divina. Lime presenta a Glob como primo y Glob vuelve a desmentirlo.
+
+El agua, el viento y la hierba aparecen en las conjeturas de los anfitriones.

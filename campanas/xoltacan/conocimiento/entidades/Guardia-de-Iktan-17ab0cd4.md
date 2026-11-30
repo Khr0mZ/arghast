@@ -12,7 +12,7 @@ Base para revisar equivalencia: [47-083](../capitulos/47.md), [47-084](../capitu
 
 ## Intereses y evolución
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Defensa frente a la hueste y noticias de guaridas
 
@@ -81,3 +81,11 @@ Tipo: `declaracion_personaje`.
 Tras el intento de los yuan-ti de envenenar a la población durante las festividades, Walulu ha reforzado las defensas de Iktan. Para ello ha tenido que hacer volver a muchos guardias que patrullaban los alrededores. Ahora necesita ingredientes de fuera.
 
 Se trata del informe de Walulu; no se atribuye el repliegue a otro ataque ni se establece que todo el contorno esté desguarnecido.
+
+## [52-071 · La guardia abre paso a la princesa](../capitulos/52.md) · 02:00:56.079
+
+Tipo: `hecho_confirmado`.
+
+Al aproximarse a Iktan, Lime y Glob encuentran casas de madera resistente y una vegetación de colores mucho más vivos que en la jungla. Entre la guardia hay lagartos, tabaxis, loxodones y gente conejo. Los guardias hacen una reverencia a Naór y los vecinos saludan a Ilikar y a los recién llegados.
+
+El director compara la entrada con atravesar algo mágico; no establece que los viajeros hayan visto una barrera.

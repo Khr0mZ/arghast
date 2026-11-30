@@ -12,7 +12,7 @@ Base para revisar equivalencia: [35-014](../capitulos/35.md), [36-019](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Una isla de pueblos vivos y ruinas disputadas
 
@@ -107,3 +107,19 @@ Tipo: `explicacion_director`.
 Según la explicación histórica del director, el dragón no se interesaba en atacar las pequeñas ciudades que iban construyéndose. Las dejaba crecer, y quien se perdía en la jungla podía convertirse en alimento para él.
 
 No se identifica a víctimas concretas ni se afirma que nunca hubiera atacado una población en toda su existencia; se describe el comportamiento recogido en la información consultada.
+
+## [52-021 · Dos supuestos semidioses aclaran que llegaron por accidente](../capitulos/52.md) · 00:33:29.080
+
+Tipo: `declaracion_personaje`.
+
+Una historia de su abuelo lleva a Naór a tomar a los plasmoides por semidioses. En su honor se ofrece otra roca y se les pregunta si han sido enviados contra los yuan-ti. Ellos aclaran que cayeron allí por accidente y rechazan la condición divina. Lime presenta a Glob como primo y Glob vuelve a desmentirlo.
+
+El agua, el viento y la hierba aparecen en las conjeturas de los anfitriones.
+
+## [52-025 · La fruta deja a Glob sin capacidad para mentir](../capitulos/52.md) · 00:43:06.040
+
+Tipo: `explicacion_director`.
+
+Glob recoge un fruto de tonos naranjas y rosados, lo deja caer a través de su cabeza y lo disuelve. Siente picor y su piel cambia levemente de color. El director explica que cada fruto mágico produce un efecto aleatorio: durante esta jornada, Glob será incapaz de mentir.
+
+La mención de ballena astral es una comparación de sabor de Glob.

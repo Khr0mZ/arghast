@@ -5,13 +5,13 @@
   "fuentes": "config/fuentes_anuncios_discord.json",
   "criterio": "Se cruzan campaña, número y título, con variantes editoriales explícitas. Nunca se emparejan por proximidad de fechas.",
   "resumen": {
-    "capitulos": 51,
+    "capitulos": 52,
     "twitch": {
-      "documentada": 47,
+      "documentada": 48,
       "asumida": 4
     },
     "youtube": {
-      "publicacion_documentada": 30,
+      "publicacion_documentada": 31,
       "solo_aviso": 21
     }
   },
@@ -1337,6 +1337,32 @@
         "archivo_metadatos": "campanas/xoltacan/fuentes/51 - nNsgxNdReFk.info.json",
         "sha256_metadatos": "d87259fd3197cd149315c2a572a633bb634dc9e5c4fefffb57592d4dbb758001",
         "publicacion_reportada_utc": "2026-11-24T10:00:05+00:00"
+      }
+    },
+    "52": {
+      "video_id": "h4sPK8U_1fM",
+      "twitch": {
+        "estado": "documentada",
+        "fecha": "2026-08-13",
+        "fuentes": [
+          "1537533079118155877"
+        ],
+        "criterio": "campana_numero_y_titulo",
+        "nota": "La tarjeta conservada identifica campaña, capítulo y título; no fija el comienzo exacto del rol.",
+        "variantes": null,
+        "fechas_candidatas": [
+          "2026-08-13"
+        ]
+      },
+      "youtube": {
+        "estado": "publicacion_documentada",
+        "fecha": "2026-11-29",
+        "fecha_aviso": null,
+        "fuentes": [],
+        "origen_fecha": "metadatos_youtube",
+        "archivo_metadatos": "campanas/xoltacan/fuentes/52 - h4sPK8U_1fM.info.json",
+        "sha256_metadatos": "3e8ff88a0157c12fd0c6d859149dfcc723964e636bb06e365c81edff4c42b731",
+        "publicacion_reportada_utc": "2026-11-29T10:00:11+00:00"
       }
     }
   },

@@ -12,7 +12,7 @@ Base para revisar equivalencia: [16-003](../capitulos/16.md), [17-006](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### El reino del que parte la convocatoria
 
@@ -43,6 +43,12 @@ Fuentes: [45-074 · Maris recibe a Coyote y ofrece presentar a Naór ante su mad
 Naór continúa haciendo patrullas mientras espera noticias del emisario de Atlan. Se embarca con Citlali sin haber recibido la visita y sin aventurar una razón para la demora.
 
 Fuentes: [51-005 · Naór patrulla mientras espera noticias de Atlan](../capitulos/51.md) · 00:03:37.519 · [51-006 · Naór hubiera preferido quedarse en tierra](../capitulos/51.md) · 00:03:37.519.
+
+### La espera en Iktan
+
+A su vuelta Naór sigue preguntándose dónde estará el emisario que esperaba de Atlan. Piensa en pedirle soldados a Walulu para salir a buscarlo. Más tarde, al conocer a Glob y Lime, se presenta como princesa de su pueblo.
+
+Fuentes: [52-005 · La espera del emisario de Atlan continúa](../capitulos/52.md) · 00:07:19.560 · [52-022 · De las piedras a la cuerda](../capitulos/52.md) · 00:35:39.079.
 
 ## Registros y evidencias
 
@@ -189,3 +195,19 @@ Tipo: `declaracion_personaje`.
 Naór sigue patrullando con los soldados y aún espera al emisario de Atlan. Ha comprado a Leo un espadón; su primera lección consiste en levantarlo y el pequeño todavía no puede.
 
 No se explica el motivo de la demora del emisario.
+
+## [52-005 · La espera del emisario de Atlan continúa](../capitulos/52.md) · 00:07:19.560
+
+Tipo: `declaracion_personaje`.
+
+Después de dejar a Leo en el colegio, donde el pequeño sigue practicando con una espada que aún no puede levantar, Naór pasea pensando en el emisario que debía haber llegado hace semanas. Considera pedirle soldados a Walulu para ir a averiguar qué sucede.
+
+Es una petición que Naór se plantea. Todavía ignora qué ha retrasado al emisario.
+
+## [52-022 · De las piedras a la cuerda](../capitulos/52.md) · 00:35:39.079
+
+Tipo: `hecho_confirmado`.
+
+Después de negar que sean semidioses, los plasmoides devuelven el gesto de los regalos con la fruta del mono y una cuerda. Naór se presenta como princesa de Atlan y empieza a llamar a Ilikar «mi futuro…» antes de dejarle la palabra. Él se presenta como errante de la montaña.
+
+Naór deja la frase incompleta. El intercambio no formaliza un compromiso.

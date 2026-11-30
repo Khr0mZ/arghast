@@ -53,7 +53,7 @@
   "intervalo": {
     "anterior": 52,
     "siguiente": 53,
-    "anterior_catalogado": false,
+    "anterior_catalogado": true,
     "siguiente_catalogado": false,
     "anterior_fuente": "https://discord.com/channels/946724148628041748/946724149131378707/1537533079118155877",
     "siguiente_fuente": "https://discord.com/channels/946724148628041748/946724149131378707/1537882794368180227",
@@ -65,10 +65,10 @@
         "capitulo": 52,
         "fecha": "2026-08-13",
         "inicio_referencia_utc": "2026-08-13T18:44:44+00:00",
-        "fin_estimado_utc": null,
-        "duracion_video_segundos": null,
-        "tipo_referencia": "tarjeta_twitch_sin_video",
-        "catalogado": false,
+        "fin_estimado_utc": "2026-08-13T20:56:41+00:00",
+        "duracion_video_segundos": 7917,
+        "tipo_referencia": "tarjeta_twitch",
+        "catalogado": true,
         "fuente": "https://discord.com/channels/946724148628041748/946724149131378707/1537533079118155877"
       },
       {

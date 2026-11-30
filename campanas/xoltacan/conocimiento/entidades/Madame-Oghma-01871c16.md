@@ -12,7 +12,7 @@ Base para revisar equivalencia: [50-003](../capitulos/50.md), [50-004](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Una emisaria a la puerta de la taberna
 

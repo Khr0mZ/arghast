@@ -12,7 +12,7 @@ Base para revisar equivalencia: [14-015](../capitulos/14.md), [14-016](../capitu
 
 ## Origen y recorrido
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### La desesperación escrita antes de la maldición
 

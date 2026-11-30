@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-056](../capitulos/51.md), [51-062](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Una monja mecánica en el salón
 

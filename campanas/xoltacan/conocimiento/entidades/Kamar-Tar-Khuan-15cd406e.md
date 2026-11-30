@@ -12,7 +12,7 @@ Base para revisar equivalencia: [16-003](../capitulos/16.md), [16-015](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### El rey que busca reunir a los clanes
 
@@ -91,3 +91,11 @@ Tipo: `declaracion_personaje`.
 Ivet lamenta que las tribus de la superficie lleven años sin comunicarse con ellos. Recuerda una promesa del padre de Naór de mantener unidas a las tribus, pero sostiene que se han separado. Naór responde que Atlan quedó aislado con la responsabilidad del sur y que otros líderes evitan el contacto. Más adelante defiende que su pueblo sí ha ayudado y ha cumplido su promesa de proteger la frontera meridional.
 
 Son posiciones políticas de las interlocutoras; la discusión no reconstruye por sí sola todos los términos del pacto, las ayudas dadas o la responsabilidad de cada tribu.
+
+## [52-010 · El encargo de conseguir saliva de un cuello largo](../capitulos/52.md) · 00:14:34.720
+
+Tipo: `declaracion_personaje`.
+
+Walulu conoce otro ingrediente que quizá sirva y Naór se ofrece a conseguirlo. Le pide las babas de un gran cuello largo y le advierte del tamaño y el peligro del animal. Al oírlo, Naór recuerda la prueba que le impuso su padre a los doce años, relacionada con un tiranosaurio de tres cabezas.
+
+La eficacia del ingrediente todavía debe comprobarse. El subtítulo omite lo que el padre le pidió traer en aquella prueba.

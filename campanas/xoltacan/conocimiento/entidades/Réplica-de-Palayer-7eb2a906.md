@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-056](../capitulos/51.md), [51-067](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### La drow que cambia el polvo por la maza
 

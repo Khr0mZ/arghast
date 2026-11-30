@@ -12,7 +12,7 @@ Base para revisar equivalencia: [45-002](../capitulos/45.md), [45-012](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Corrientes entre Iktan y el mar
 

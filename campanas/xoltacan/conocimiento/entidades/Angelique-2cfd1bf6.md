@@ -12,7 +12,7 @@ Base para revisar equivalencia: [39-020](../capitulos/39.md), [45-007](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Los intentos de Coyote
 

@@ -12,7 +12,7 @@ Base para revisar equivalencia: [38-003](../capitulos/38.md), [38-005](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Un náufrago que encuentra una tripulación
 
@@ -61,6 +61,12 @@ Fuentes: [42-050 · Ilikar y Cipo derriban el mástil de un buque](../capitulos/
 Ilikar aparece en la taberna de Iktan, junto a Erandy, Lunaria y Sir Poncelot. El director lo muestra jugando con Cipo cuando Eleanor vuelve a reunirse con los compañeros.
 
 Fuentes: [46-053 · Ione encuentra a la tripulación en la taberna de Iktan](../capitulos/46.md) · 01:56:01.320 · [46-058 · Eleanor comprueba que Erandy está en la taberna](../capitulos/46.md) · 02:05:47.159.
+
+### Un despertar y un regalo de vuelta
+
+Ilikar despierta junto al lago, flaco y sediento. La pasta que le da Walulu empieza a cerrar las heridas pequeñas y a devolverle parte de su tamaño durante la marcha. Reencuentra a Zippo, recibe a los dos plasmoides con la lanza en la mano y acaba peleando a su lado. Traza una raya ante los zombis y los abate con el arma. De vuelta en el templo, reserva para Glob la fruta que recibe Naór para corresponder a su primer regalo.
+
+Fuentes: [52-004 · Un latido lento en el lago de Iktan](../capitulos/52.md) · 00:04:42.440 · [52-006 · Agua para el goliat](../capitulos/52.md) · 00:08:35.959 · [52-011 · Una pasta que hay que masticar media hora](../capitulos/52.md) · 00:15:39.519 · [52-018 · El remedio empieza a hacer efecto en el camino](../capitulos/52.md) · 00:28:10.919 · [52-020 · Ilikar abraza a Zippo, el hijo del sol](../capitulos/52.md) · 00:31:37.200 · [52-022 · De las piedras a la cuerda](../capitulos/52.md) · 00:35:39.079 · [52-065 · Ilikar traza la línea](../capitulos/52.md) · 01:51:28.920 · [52-069 · Tierra de Walulu para la enferma](../capitulos/52.md) · 01:57:55.599 · [52-077 · Ilikar corresponde al obsequio de Glob](../capitulos/52.md) · 02:09:54.320.
 
 ## Registros y evidencias
 
@@ -591,3 +597,331 @@ Tipo: `declaracion_personaje`.
 Tortas cuenta que encontró a Naór e Ilikar entrenando junto al agua y se unió a ellos. Cuando los dos acabaron inconscientes en la orilla, el anciano volvió a meditar en su piedra.
 
 Recuerdo de Tortas, sin reconstrucción de las causas ni de la duración de la inconsciencia.
+
+## [52-001 · Los dos recuerdos de la pelea nocturna](../capitulos/52.md) · 00:00:19.240
+
+Tipo: `declaracion_personaje`.
+
+Ilikar recuerda que conoció a Naór en Iktan y salió a pelear con ella. Acabó sangrando sobre una piedra. Naór lamenta que su brusquedad arruinara el encuentro y recuerda que luego perdió el conocimiento entrenando con Tortas. Al despertar dejó descansar al goliat.
+
+Ilikar calcula unas dos semanas y duda de si estaba vivo. Su inmovilidad forma parte de la retrospectiva.
+
+## [52-004 · Un latido lento en el lago de Iktan](../capitulos/52.md) · 00:04:42.440
+
+Tipo: `hecho_confirmado`.
+
+Archi encuentra a Ilikar flotando junto a la orilla. Primero le toca la cabeza con el bastón y luego despliega de él un mecanismo con dos auriculares. El corazón del goliat aún late, despacio y con un ritmo anormal. Archi intenta llevárselo para estudiarlo.
+
+El bastón permite oír los latidos. El examen no determina la causa del ritmo.
+
+## [52-006 · Agua para el goliat](../capitulos/52.md) · 00:08:35.959
+
+Tipo: `hecho_confirmado`.
+
+Naór ve que Archi intenta llevarse a Ilikar y lo aparta con las dos patas en el pecho. El goliat apenas consigue responder a la promesa de desayuno. Cuando Archi señala que está deshidratado, Naór lo agarra de la coleta y le mete la cabeza en el lago. Ilikar despierta y comienza a hablar.
+
+Archi lo llama un coma. La escena acredita que Ilikar vive.
+
+## [52-007 · Ilikar pide cuentas a Naór](../capitulos/52.md) · 00:11:01.959
+
+Tipo: `declaracion_personaje`.
+
+Ilikar se ve más flaco y con menos músculo. Pregunta cuánto tiempo ha pasado y por qué lo abandonó. Naór da una estimación de dos ciclos lunares y dice que creyó que se hacía el dormido. Intenta animarlo con carne y sopa y le aclara que el maestro Tortas también disfruta de la sopa de tortuga.
+
+La cuenta de dos ciclos lunares difiere del cálculo inicial del jugador. El diálogo no fija la duración exacta.
+
+## [52-011 · Una pasta que hay que masticar media hora](../capitulos/52.md) · 00:15:39.519
+
+Tipo: `hecho_confirmado`.
+
+Naór le pide a Walulu un preparado para devolverle el color a Ilikar. La líder, que ha visto a Archi tomándole medidas, le ofrece al goliat una pasta de hojas que sabe a tierra y contiene excrementos de babuino. Le entrega otra porción y le pide que la mantenga media hora en la boca.
+
+Es el remedio de Ilikar. Tiene una finalidad distinta de la saliva que se busca para el antiveneno.
+
+## [52-012 · Ilikar acepta el viaje y Archi se presenta](../capitulos/52.md) · 00:18:04.280
+
+Tipo: `hecho_confirmado`.
+
+Walulu cree que Ilikar podría ayudar a Naór si se recupera. Mientras mastica, él le hace una señal afirmativa. Walulu les pide cuidado. Archi comprueba que ella es la encargada del lugar, la acompaña para presentarse y hablar de sus invenciones.
+
+La conversación entre Archi y Walulu queda fuera de escena tras la presentación.
+
+## [52-017 · Voces en común al sur de la grieta](../capitulos/52.md) · 00:25:38.159
+
+Tipo: `hecho_confirmado`.
+
+Glob oye voces humanas entre el ruido de los animales. Los plasmoides reconocen palabras en común hacia el sur. Aunque uno aconseja cautela, el otro ha oído que el plano es muy amigable y acaban saludando a gritos. Los caminantes que tienen delante son Naór e Ilikar.
+
+Los plasmoides han oído hablar del carácter de este plano; lo que saben de sus habitantes todavía es muy poco.
+
+## [52-018 · El remedio empieza a hacer efecto en el camino](../capitulos/52.md) · 00:28:10.919
+
+Tipo: `explicacion_director`.
+
+Mientras camina con Naór, Ilikar nota que recupera parte de su masa corporal y que las heridas pequeñas se cierran poco a poco. Naór le habla de Ione y Poncelot. Al hablar de su mal comienzo con la capitana, reconoce cuánto le molesta que la llamen gatita.
+
+El director indica una mejoría parcial.
+
+## [52-019 · Unos ven armas y otros regalos](../capitulos/52.md) · 00:29:25.519
+
+Tipo: `hecho_confirmado`.
+
+Al oír los saludos del norte, Ilikar se pregunta si los dos limos son comestibles y saca la lanza. Naór toma el hacha al ver interrumpido su paseo con él. Glob y Lime creen que podrían estar ofreciéndoles regalos. Los combatientes alzan las armas y los plasmoides siguen saludando al correr hacia ellos.
+
+La escena se interrumpe antes de que se golpeen.
+
+## [52-020 · Ilikar abraza a Zippo, el hijo del sol](../capitulos/52.md) · 00:31:37.200
+
+Tipo: `hecho_confirmado`.
+
+Zippo se coloca saludando entre ambos grupos. Ilikar frena, reconoce a la salamandra y la abraza aunque le queme. Lo presenta como su amigo y explica que ha querido apodarlo «el hijo del sol». Cuando oye pedir regalos, Zippo le pone una piedra en las manos a uno de los visitantes.
+
+«Hijo del sol» es el apodo que le ha dado Ilikar.
+
+## [52-021 · Dos supuestos semidioses aclaran que llegaron por accidente](../capitulos/52.md) · 00:33:29.080
+
+Tipo: `declaracion_personaje`.
+
+Una historia de su abuelo lleva a Naór a tomar a los plasmoides por semidioses. En su honor se ofrece otra roca y se les pregunta si han sido enviados contra los yuan-ti. Ellos aclaran que cayeron allí por accidente y rechazan la condición divina. Lime presenta a Glob como primo y Glob vuelve a desmentirlo.
+
+El agua, el viento y la hierba aparecen en las conjeturas de los anfitriones.
+
+## [52-022 · De las piedras a la cuerda](../capitulos/52.md) · 00:35:39.079
+
+Tipo: `hecho_confirmado`.
+
+Después de negar que sean semidioses, los plasmoides devuelven el gesto de los regalos con la fruta del mono y una cuerda. Naór se presenta como princesa de Atlan y empieza a llamar a Ilikar «mi futuro…» antes de dejarle la palabra. Él se presenta como errante de la montaña.
+
+Naór deja la frase incompleta. El intercambio no formaliza un compromiso.
+
+## [52-023 · La consistencia de Lime y la anatomía de Glob](../capitulos/52.md) · 00:37:55.680
+
+Tipo: `hecho_confirmado`.
+
+Lime ofrece un tercer brazo y despliega un cuarto. Tiene una forma más humana y su cuerpo se compara con plastilina dura. Ilikar atraviesa con la mano el pecho viscoso de Glob. El plasmoide explica que carece de estómago; por dentro se distinguen los filamentos de su sistema nervioso y habla abriendo poros en la piel.
+
+La comparación de Ilikar con raíces pertenece a su manera de describir los filamentos.
+
+## [52-024 · Un velero atacado y dos viajes distintos](../capitulos/52.md) · 00:41:52.560
+
+Tipo: `declaracion_personaje`.
+
+Al preguntarles cómo llegaron, uno de los plasmoides habla de un viaje en velero, un ataque y el tiempo que pasó flotando en el mar infinito antes de encontrarse en la isla. El compañero precisa que él no estaba a bordo: coincidieron al salir por la misma abertura.
+
+Los subtítulos no identifican al narrador de esta intervención ni permiten fijar cuánto tiempo pasó a la deriva.
+
+## [52-025 · La fruta deja a Glob sin capacidad para mentir](../capitulos/52.md) · 00:43:06.040
+
+Tipo: `explicacion_director`.
+
+Glob recoge un fruto de tonos naranjas y rosados, lo deja caer a través de su cabeza y lo disuelve. Siente picor y su piel cambia levemente de color. El director explica que cada fruto mágico produce un efecto aleatorio: durante esta jornada, Glob será incapaz de mentir.
+
+La mención de ballena astral es una comparación de sabor de Glob.
+
+## [52-026 · El corazón que Ilikar no llega a ver](../capitulos/52.md) · 00:45:15.640
+
+Tipo: `hecho_confirmado`.
+
+Naór reparte fruta y usa las garras para pelar la de Ilikar y darle forma de corazón. Él tiene los ojos puestos en Glob y se la mete en la boca sin mirarla. El efecto de su fruta le vuelve la voz grave y gutural, con ventaja para intimidar y desventaja para persuadir.
+
+Los efectos de los dos frutos se adjudican por separado.
+
+## [52-033 · Las especies del abrevadero](../capitulos/52.md) · 00:53:10.280
+
+Tipo: `hecho_confirmado`.
+
+En el estanque, que forma parte del lago, pacen y beben pequeños herbívoros, triceratops de colores y estegosaurios. Se apartan al paso del brontosaurio que llega hasta el agua y empieza a beber.
+
+
+
+## [52-037 · Una tercera manera de conseguir la baba](../capitulos/52.md) · 01:01:22.480
+
+Tipo: `hecho_confirmado`.
+
+Ilikar clava la lanza y apoya una mano en el suelo para meditar. Naór considera ir por los árboles mientras sus compañeros distraen al animal. Al precisar que la baba sale de la boca, recuerdan que Glob puede hablar con los animales y pedirla directamente.
+
+
+
+## [52-038 · Cada uno toma posición en la orilla](../capitulos/52.md) · 01:03:27.119
+
+Tipo: `hecho_confirmado`.
+
+Glob se acerca y emplea Hablar con los animales. Los pequeños se apartan de su camino y los triceratops levantan la cabeza. Naór se oculta entre los arbustos, Lime espera con los brazos cruzados y Zippo imita la postura de Ilikar mientras este sigue meditando.
+
+
+
+## [52-043 · Ilikar echa en falta a Naór](../capitulos/52.md) · 01:10:21.719
+
+Tipo: `hecho_confirmado`.
+
+Ilikar busca a Naór detrás de sí y, al no verla, saca la lanza y grita que se la han llevado. Zippo levanta el puño. Desde su escondite, Naór se da cuenta de que Ilikar la está buscando.
+
+La supuesta desaparición es la interpretación de Ilikar. Naór sigue entre los arbustos.
+
+## [52-044 · El brontosaurio da la alarma](../capitulos/52.md) · 01:11:18.440
+
+Tipo: `hecho_confirmado`.
+
+El grupo oye romperse ramas y un gruñido interrumpido por una regurgitación. El ruido altera a los herbívoros. Glob pregunta qué ocurre y el brontosaurio le dice que ya viene y que hay que correr.
+
+Todos oyen los ruidos. La conversación se desarrolla gracias al hechizo de Glob. Todavía no ven quién se acerca.
+
+## [52-045 · Ilikar espera a campo abierto](../capitulos/52.md) · 01:14:58.120
+
+Tipo: `hecho_confirmado`.
+
+Los alaridos llegan del noreste y los herbívoros huyen en sentido contrario. Lime se prepara para trepar a un árbol en cuanto aparezca algo. Ilikar sonríe, entra en furia, crece y se coloca en medio de la zona para esperar.
+
+La trepa de Lime se resuelve cuando aparece el depredador.
+
+## [52-046 · La primera oleada derriba a Naór y a Glob](../capitulos/52.md) · 01:17:47.920
+
+Tipo: `hecho_confirmado`.
+
+Los herbívoros pequeños atraviesan el grupo a la carrera. Lime los esquiva con una pirueta y los animales se desvían al ver el tamaño de Ilikar. A Naór y a Glob los golpean al pasar y ambos quedan en el suelo.
+
+
+
+## [52-047 · Zippo sigue a Ilikar entre los corredores](../capitulos/52.md) · 01:20:01.480
+
+Tipo: `hecho_confirmado`.
+
+Zippo saluda a los animales que huyen y avanza hacia Ilikar, a quien el director describe como muy amigo suyo.
+
+
+
+## [52-050 · Las piedras del entrenamiento](../capitulos/52.md) · 01:23:35.600
+
+Tipo: `hecho_confirmado`.
+
+Naór llama a Ilikar para poner en práctica el entrenamiento y le lanza una piedra. La primera falla; la segunda le da de lleno. La mesa registra siete puntos de daño tras reducirlo a la mitad. Naór remata el intercambio con un beso y un guiño.
+
+La mesa asocia el intercambio a mantener la furia. La intención de Naór era llamar su atención.
+
+## [52-053 · El primer vómito del depredador](../capitulos/52.md) · 01:28:25.040
+
+Tipo: `hecho_confirmado`.
+
+Al llegar, el tiranosaurio grita y empieza a vomitar zombis. Se le queda uno medio encallado en los dientes y sigue avanzando, visiblemente incómodo. Lime aprovecha su reacción preparada y trepa unos quince pies por el árbol cercano.
+
+La resolución de esa primera regurgitación describe un zombi encallado. No fija cuántos consigue dejar en el terreno.
+
+## [52-056 · Ilikar llama de vuelta a su arma](../capitulos/52.md) · 01:32:46.320
+
+Tipo: `hecho_confirmado`.
+
+Ilikar pide fuego a Zippo y bebe una poción de velocidad. Arroja el arma encendida, la recupera llamándola y repite el ataque antes de decirle a Naór que se quede en su trono mirando.
+
+Ilikar la llama lanza; después la mesa discute si el arma de su ficha es una guja o alabarda.
+
+## [52-057 · Los troncos caen sobre Lime y Zippo](../capitulos/52.md) · 01:35:17.480
+
+Tipo: `hecho_confirmado`.
+
+El diplodoco y los otros dinosaurios golpean los árboles al huir. Un tronco cae sobre Lime y lo deja inmovilizado. Naór mantiene el equilibrio sobre el animal y otro tronco alcanza a Zippo, que aún consigue trepar al arma de Ilikar.
+
+La inmovilización de Lime es momentánea.
+
+## [52-058 · Una orden y una petición de ayuda](../capitulos/52.md) · 01:37:51.800
+
+Tipo: `declaracion_personaje`.
+
+Naór invoca su condición de princesa y exige que su montura vuelva hacia el goliat. Glob también se dirige al diplodoco, pidiéndole por favor que los ayude.
+
+Las palabras de Naór sobre su pueblo son una bravata suya. La respuesta del animal llega mediante un movimiento.
+
+## [52-065 · Ilikar traza la línea](../capitulos/52.md) · 01:51:28.920
+
+Tipo: `hecho_confirmado`.
+
+Ilikar se coloca al lado de Naór, raya el suelo con su arma y desafía a los zombis a cruzar. La imbuye de electricidad, acaba con el primero y atraviesa al otro de un lanzamiento. Los demás animales ya han huido cuando termina el combate.
+
+Los otros dinosaurios se alejan del grupo; no se les da por muertos.
+
+## [52-066 · Cadáveres en el vientre](../capitulos/52.md) · 01:53:23.679
+
+Tipo: `hecho_confirmado`.
+
+Dentro del estómago del tiranosaurio quedan cadáveres y zombis. Alguien saca un par y se los lanza a Ilikar, que los patea. Glob objeta que le parece mal que se pongan a matar personas en mitad de un ataque.
+
+La protesta expresa cómo los ve Glob. El subtítulo no da el nombre del personaje que entra en la boca.
+
+## [52-067 · Ilikar reconoce al dinosaurio verde](../capitulos/52.md) · 01:54:14.040
+
+Tipo: `hecho_confirmado`.
+
+Ilikar apunta con el arma al dinosaurio que le habla y le pregunta quién es. Se distingue su cuerpo verdoso, viscoso y translúcido; Glob vuelve a su forma habitual. Poco después reabsorbe un pseudópodo arrancado que yacía junto a las fauces.
+
+El cambio de forma aclara la identidad del dinosaurio que había luchado al lado del grupo.
+
+## [52-068 · Glob cierra las heridas de Naór](../capitulos/52.md) · 01:55:28.800
+
+Tipo: `hecho_confirmado`.
+
+A petición de Ilikar, Glob acerca sus manos luminosas a las sienes de Naór y la cura. Ella dice estar mareada y se recuesta sobre el goliat. A la sospecha de un envenenamiento, Glob responde que es druida. Ilikar cree que la princesa ha soportado cosas peores.
+
+El cierre de las heridas se menciona en voz alta. La actuación posterior de Naór no convierte el mordisco o los golpes de la lucha en fingidos.
+
+## [52-069 · Tierra de Walulu para la enferma](../capitulos/52.md) · 01:57:55.599
+
+Tipo: `hecho_confirmado`.
+
+Glob enseña una poción roja de curación. Ilikar aún guarda tierra que le entregó Walulu: hace que Naór abra la boca, se la echa y le mueve la cara para que mastique. Cuando ella pide que recojan la baba, él la carga sobre el hombro.
+
+La poción se muestra, sin que nadie la beba. La tierra es el remedio que Ilikar decide administrarle.
+
+## [52-070 · Dos recipientes vivos para la muestra](../capitulos/52.md) · 01:59:42.880
+
+Tipo: `hecho_confirmado`.
+
+Ilikar pregunta a los dos plasmoides si pueden transportar la baba sin digerirla. Entre ambos absorben una porción que se ve flotar dentro de sus cuerpos. Con la muestra y con Naór sobre el hombro de Ilikar, emprenden el regreso.
+
+La escena muestra el transporte de una porción del ingrediente, sin precisar su volumen.
+
+## [52-071 · La guardia abre paso a la princesa](../capitulos/52.md) · 02:00:56.079
+
+Tipo: `hecho_confirmado`.
+
+Al aproximarse a Iktan, Lime y Glob encuentran casas de madera resistente y una vegetación de colores mucho más vivos que en la jungla. Entre la guardia hay lagartos, tabaxis, loxodones y gente conejo. Los guardias hacen una reverencia a Naór y los vecinos saludan a Ilikar y a los recién llegados.
+
+El director compara la entrada con atravesar algo mágico; no establece que los viajeros hayan visto una barrera.
+
+## [52-072 · Walulu prepara remedios ante el altar](../capitulos/52.md) · 02:03:10.119
+
+Tipo: `hecho_confirmado`.
+
+Naór señala el templo e Ilikar guía hasta allí a los recién llegados. En la pequeña capilla de piedra, decorada con plantas, encuentran a Walulu enmascarada y con el mortero en la mano. Ella interrumpe el trabajo para preguntarle a Naór por el encargo.
+
+El director relaciona las hierbas con pociones, curas y pomadas; no identifica cuál estaba preparando.
+
+## [52-073 · Las presentaciones de los dos plasmoides](../capitulos/52.md) · 02:05:22.320
+
+Tipo: `declaracion_personaje`.
+
+Lime presenta a Glob como su primo, afirmación que su compañero niega. Sueltan la baba en el suelo. Ilikar los presenta ante Walulu como semidioses autoproclamados de la hierba y del charco. Las respuestas incompatibles dejan perpleja a la anfitriona.
+
+Se habla en la mesa de que quien niega el parentesco dice la verdad. El título divino lo atribuyen los personajes.
+
+## [52-075 · Un favor a cambio de acoger a los recién llegados](../capitulos/52.md) · 02:08:19.480
+
+Tipo: `declaracion_personaje`.
+
+Walulu cura a Naór y le susurra que se ocupe de los nuevos: ya vino otra señora y está llegando mucha gente. Le seguirá la corriente delante de Ilikar si ella cumple; en caso contrario le contará al goliat que estaba exagerando su malestar.
+
+La conversación es al oído de Naór. Walulu no da el nombre de la visitante anterior.
+
+## [52-076 · Naór propone cenar junto a la estatua de Tortas](../capitulos/52.md) · 02:09:17.719
+
+Tipo: `declaracion_personaje`.
+
+A petición de Naór, Walulu le da una fruta y pide que la acompañen a descansar. La princesa propone a Ilikar ir a la estatua de Tortas y cenar juntos la fruta con carne.
+
+La invitación queda en propuesta. Tortas aparece mencionado por la estatua, sin intervenir en la escena.
+
+## [52-077 · Ilikar corresponde al obsequio de Glob](../capitulos/52.md) · 02:09:54.320
+
+Tipo: `hecho_confirmado`.
+
+Ilikar se hace con la fruta y se la da a Glob para corresponder a un regalo anterior. Glob acepta el trozo, lo absorbe y nota calor mientras se deshace en su cuerpo. Ante las maniobras de Ilikar y Naór, Walulu se lleva la mano a la cara y la sesión cierra en Iktan.
+
+El director describe el efecto inmediato y cierra la sesión. No se da un nombre preciso a la fruta ni se narra la cena.

@@ -12,7 +12,7 @@ Base para revisar equivalencia: [49-040](../capitulos/49.md), [49-041](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Ataques, protección y curación
 

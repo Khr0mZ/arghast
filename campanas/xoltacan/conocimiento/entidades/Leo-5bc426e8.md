@@ -12,7 +12,7 @@ Base para revisar equivalencia: [21-007](../capitulos/21.md), [31-001](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Un niño que esperaba a sus padres
 
@@ -523,3 +523,19 @@ Tipo: `declaracion_personaje`.
 Naór sigue patrullando con los soldados y aún espera al emisario de Atlan. Ha comprado a Leo un espadón; su primera lección consiste en levantarlo y el pequeño todavía no puede.
 
 No se explica el motivo de la demora del emisario.
+
+## [52-003 · Naór piensa en Leo y en su cuidadora](../capitulos/52.md) · 00:02:50.800
+
+Tipo: `declaracion_personaje`.
+
+Tras la travesía, Naór se imagina yendo a buscar a Leo para contarle lo sucedido y llevarle un regalo al colegio. También quiere dar las gracias a Tessa por cuidar del pequeño.
+
+La jugadora introduce estos planes con «supongo».
+
+## [52-005 · La espera del emisario de Atlan continúa](../capitulos/52.md) · 00:07:19.560
+
+Tipo: `declaracion_personaje`.
+
+Después de dejar a Leo en el colegio, donde el pequeño sigue practicando con una espada que aún no puede levantar, Naór pasea pensando en el emisario que debía haber llegado hace semanas. Considera pedirle soldados a Walulu para ir a averiguar qué sucede.
+
+Es una petición que Naór se plantea. Todavía ignora qué ha retrasado al emisario.

@@ -320,3 +320,7 @@ Historial de preguntas planteadas en cada episodio. Algunas reciben respuesta de
 - Cap. 51: ¿Qué buscaba el robot filmado en el palacio de Kuroto y de dónde obtuvo Archi esa grabación? ([ficha](capitulos/51.md)).
 - Cap. 51: ¿Quién es la anciana del mechero y qué historia comparte con Citlali? ([ficha](capitulos/51.md)).
 - Cap. 51: ¿Quién construyó las máquinas de la ballena y qué relación tiene la voz grabada con su inventor? ([ficha](capitulos/51.md)).
+- Cap. 52: ¿Qué abrió la grieta cerca de Cuicapalli y por qué coincidieron en ella Glob y Lime? ([ficha](capitulos/52.md)).
+- Cap. 52: ¿Podrá Walulu preparar con la baba un antiveneno eficaz para Cuicapalli? ([ficha](capitulos/52.md)).
+- Cap. 52: ¿Qué convirtió al tiranosaurio de la estampida en un no muerto con zombis en su interior? ([ficha](capitulos/52.md)).
+- Cap. 52: ¿Cómo organizará Naór la acogida de quienes lleguen a Iktan? ([ficha](capitulos/52.md)).

@@ -256,6 +256,13 @@ No se modifica ningún original. Estas equivalencias agrupan etiquetas de fichas
 | Réplica de Serafina | Réplica de Serafina; Réplica de Serafina (C008) | La película del proyector y los retratos muestran a quien inspira la figura; en el salón pelea la réplica construida por Archi. [51-056](capitulos/51.md), [51-062](capitulos/51.md), [51-065](capitulos/51.md), [51-069](capitulos/51.md), [51-076](capitulos/51.md), [51-081](capitulos/51.md), [51-083](capitulos/51.md) |
 | Réplica de Palayer | Réplica de Palayer | El nombre se oye con varias formas en los subtítulos. La identificación con Palayer, de grafía provisional, se apoya en su presentación y en la descripción de la combatiente. [51-056](capitulos/51.md), [51-067](capitulos/51.md), [51-076](capitulos/51.md), [51-084](capitulos/51.md) |
 | Anciana del mechero | Anciana del mechero | El episodio no fija su nombre. Citlali recuerda una deuda de hierba y la anciana recuerda a una chocolatera de más edad. [51-095](capitulos/51.md), [51-096](capitulos/51.md), [51-097](capitulos/51.md) |
+| Glob | Glob | Grafía provisional de los subtítulos. Lime lo llama primo; Glob niega el parentesco. [52-013](capitulos/52.md), [52-014](capitulos/52.md), [52-016](capitulos/52.md) |
+| Lime | Lime | Grafía provisional. Lim, Line y Slime son variantes de los subtítulos de esta sesión. [52-013](capitulos/52.md), [52-014](capitulos/52.md), [52-023](capitulos/52.md) |
+| Ristel | Ristel | Grafía provisional. El repertorio que la mesa compara con otra música no da nombre a su banda. [52-028](capitulos/52.md), [52-029](capitulos/52.md), [52-030](capitulos/52.md) |
+| Cuellos largos del estanque | Cuellos largos del estanque | La mesa alterna brontosaurio y diplodoco. Se distinguen los actos que describe sin deducir cuántos individuos intervienen a partir de esas palabras. [52-031](capitulos/52.md), [52-033](capitulos/52.md), [52-039](capitulos/52.md) |
+| Tiranosaurio no muerto de la estampida | Tiranosaurio no muerto de la estampida | Las venas verdes sugieren veneno a Naór. La fuente deja sin identificar qué lo animó y de dónde procedían los cuerpos. [52-044](capitulos/52.md), [52-052](capitulos/52.md), [52-053](capitulos/52.md) |
+| Estanque de los cuellos largos | Estanque de los cuellos largos | Nombre descriptivo. La sesión permite localizar el encuentro por el estanque y los animales, sin coordenadas exactas. [52-031](capitulos/52.md), [52-033](capitulos/52.md), [52-034](capitulos/52.md) |
+| Baba de dinosaurio para Walulu | Baba de dinosaurio para Walulu | La muestra queda en tarros. Su utilidad para elaborar un remedio se expresa como expectativa de Walulu. [52-009](capitulos/52.md), [52-010](capitulos/52.md), [52-041](capitulos/52.md) |
 
 ## Separaciones fundamentales
 

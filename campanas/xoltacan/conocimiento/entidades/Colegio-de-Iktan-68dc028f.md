@@ -12,7 +12,7 @@ Base para revisar equivalencia: [45-002](../capitulos/45.md), [45-003](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Las dos horas anteriores al viaje
 
@@ -213,3 +213,11 @@ Tipo: `hecho_confirmado`.
 Al llegar, una pequeña capilla de piedra contrasta con las casas de madera. Tortas vuelve a equivocarse de puerta y abre la del colegio. Esta vez los niños la reconocen y se agachan sin esperar a la maestra. Ya ante Walulu, la expedición anuncia que trae savia y también malas noticias.
 
 Se conservan como destinos distintos la clase y la capilla.
+
+## [52-005 · La espera del emisario de Atlan continúa](../capitulos/52.md) · 00:07:19.560
+
+Tipo: `declaracion_personaje`.
+
+Después de dejar a Leo en el colegio, donde el pequeño sigue practicando con una espada que aún no puede levantar, Naór pasea pensando en el emisario que debía haber llegado hace semanas. Considera pedirle soldados a Walulu para ir a averiguar qué sucede.
+
+Es una petición que Naór se plantea. Todavía ignora qué ha retrasado al emisario.

@@ -12,7 +12,7 @@ Base para revisar equivalencia: [03-027](../capitulos/03.md), [38-005](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Una pirata endeudada y un secreto peligroso
 
@@ -3419,3 +3419,19 @@ Tipo: `hecho_confirmado`.
 Archi e Ione se retiran a los camarotes. Citlali se queda acariciando a Sir Poncelot hasta que recobre su tamaño; Naór, intrigada por el oso que no se mueve, termina gruñéndole a la alfombra. Así se cierra la sesión dentro de la ballena.
 
 La sesión termina antes de mostrar la reparación, la salida de la ballena o el destino posterior del Ojo.
+
+## [52-002 · El desembarco tras la visita a Archi](../capitulos/52.md) · 00:02:06.159
+
+Tipo: `declaracion_personaje`.
+
+Naór recuerda la búsqueda del orbe con Ione y Sir Poncelot, el viaje dentro de la ballena y el encuentro con Archi. Dice que los dejó en la costa de Cuicapalli y que ella regresó con sus compañeros.
+
+La jugadora supone que era el punto costero más cercano. La retrospectiva omite los detalles de la reparación y la maniobra de desembarco.
+
+## [52-018 · El remedio empieza a hacer efecto en el camino](../capitulos/52.md) · 00:28:10.919
+
+Tipo: `explicacion_director`.
+
+Mientras camina con Naór, Ilikar nota que recupera parte de su masa corporal y que las heridas pequeñas se cierran poco a poco. Naór le habla de Ione y Poncelot. Al hablar de su mal comienzo con la capitana, reconoce cuánto le molesta que la llamen gatita.
+
+El director indica una mejoría parcial.

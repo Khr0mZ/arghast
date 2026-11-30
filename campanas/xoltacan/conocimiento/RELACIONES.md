@@ -1,5 +1,9 @@
 # Relaciones documentadas
 
+## Del entrenamiento junto al lago a la pesca
+
+Naór pasa de buscarle desayuno a Ilikar a conseguirle el remedio de Walulu. Al encontrarse con los plasmoides no logra terminar la frase con que iba a presentarlo. En el combate vuelve a las piedras con las que practicaron y, después, juega a prolongar los cuidados del goliat aunque Glob ya le ha cerrado las heridas. Ilikar acaba dando a Glob la fruta que Naór quería compartir con él. La conversación continúa en el rol escrito, cuando es Ilikar quien invita a Naór a pescar. [El entrenamiento anterior](rol_escrito/escenas/x-1531236090323669164.md) · [Estampida](capitulos/52.md) · [La pesca posterior](rol_escrito/escenas/x-1537586608071770186.md).
+
 ## Ione vuelve a ponerse al timón
 
 Naór e Ione se dan el brazo y acuerdan cómo tratarse en cubierta. Naór reconoce a Ione como capitana y esta la recibe como parte de la tripulación. Cuando Sir Poncelot insiste en arriesgarse el primero, Ione le recuerda que él también es de los suyos y merece protección. Citlali, que comparte con la capitana el duelo por Nox, avista desde la cofa la sombra que sube entre los pecios. [Capítulo 51](capitulos/51.md) · [La conversación antes de embarcar](rol_escrito/escenas/x-1535461403065057411.md).

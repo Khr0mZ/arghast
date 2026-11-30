@@ -12,7 +12,7 @@ Base para revisar equivalencia: [28-013](../capitulos/28.md), [28-019](../capitu
 
 ## Origen y recorrido
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Un ojo arrancado durante la huida
 
@@ -167,3 +167,11 @@ Tipo: `hecho_confirmado`.
 Acordadas las condiciones del trabajo y mientras se disponen a marcharse hacia el ascensor, Archi entrega el orbe. La tripulación ha recuperado el objeto que buscaba antes de que el barco esté listo para salir.
 
 La línea enuncia la entrega, pero no precisa dónde lo guardan después. No se recupera un cuerpo en esta escena.
+
+## [52-002 · El desembarco tras la visita a Archi](../capitulos/52.md) · 00:02:06.159
+
+Tipo: `declaracion_personaje`.
+
+Naór recuerda la búsqueda del orbe con Ione y Sir Poncelot, el viaje dentro de la ballena y el encuentro con Archi. Dice que los dejó en la costa de Cuicapalli y que ella regresó con sus compañeros.
+
+La jugadora supone que era el punto costero más cercano. La retrospectiva omite los detalles de la reparación y la maniobra de desembarco.

@@ -12,7 +12,7 @@ Base para revisar equivalencia: [40-007](../capitulos/40.md), [40-011](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### El protector abandona la piedra
 
@@ -1217,3 +1217,27 @@ Tipo: `hecho_confirmado`.
 La última escena abandona la mesa de Angelique. En el lago cercano a Iktan, Chopito y Tentacol vuelven a meterse en el agua. En la zona que había destrozado un antiguo dragón, Tortas sube a su roca y medita sobre su próximo entrenamiento. Con esas dos imágenes se despide la sesión.
 
 La imagen no bautiza el lago, no identifica al dragón antiguo ni atribuye un nuevo poder a la roca.
+
+## [52-001 · Los dos recuerdos de la pelea nocturna](../capitulos/52.md) · 00:00:19.240
+
+Tipo: `declaracion_personaje`.
+
+Ilikar recuerda que conoció a Naór en Iktan y salió a pelear con ella. Acabó sangrando sobre una piedra. Naór lamenta que su brusquedad arruinara el encuentro y recuerda que luego perdió el conocimiento entrenando con Tortas. Al despertar dejó descansar al goliat.
+
+Ilikar calcula unas dos semanas y duda de si estaba vivo. Su inmovilidad forma parte de la retrospectiva.
+
+## [52-007 · Ilikar pide cuentas a Naór](../capitulos/52.md) · 00:11:01.959
+
+Tipo: `declaracion_personaje`.
+
+Ilikar se ve más flaco y con menos músculo. Pregunta cuánto tiempo ha pasado y por qué lo abandonó. Naór da una estimación de dos ciclos lunares y dice que creyó que se hacía el dormido. Intenta animarlo con carne y sopa y le aclara que el maestro Tortas también disfruta de la sopa de tortuga.
+
+La cuenta de dos ciclos lunares difiere del cálculo inicial del jugador. El diálogo no fija la duración exacta.
+
+## [52-076 · Naór propone cenar junto a la estatua de Tortas](../capitulos/52.md) · 02:09:17.719
+
+Tipo: `declaracion_personaje`.
+
+A petición de Naór, Walulu le da una fruta y pide que la acompañen a descansar. La princesa propone a Ilikar ir a la estatua de Tortas y cenar juntos la fruta con carne.
+
+La invitación queda en propuesta. Tortas aparece mencionado por la estatua, sin intervenir en la escena.

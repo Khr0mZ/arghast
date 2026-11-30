@@ -12,7 +12,7 @@ Base para revisar equivalencia: [50-040](../capitulos/50.md), [50-045](../capitu
 
 ## Origen y recorrido
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Ataques desde dos posiciones
 

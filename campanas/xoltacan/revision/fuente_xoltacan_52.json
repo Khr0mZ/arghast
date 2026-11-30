@@ -1,0 +1,158 @@
+{
+  "capitulo": 52,
+  "id": "h4sPK8U_1fM",
+  "title": "D&D Aventuras en Xoltacan - Capítulo 52 - Estampida",
+  "duration": 7917,
+  "channel": "Lichpol",
+  "channel_id": "UCWJ11LdxIuDJpbknXpSPgeg",
+  "webpage_url": "https://www.youtube.com/watch?v=h4sPK8U_1fM",
+  "upload_date": "20261129",
+  "recuperado_el": "2026-11-30",
+  "herramienta": "yt-dlp",
+  "version": "2026.08.19",
+  "originales": {
+    "campanas/xoltacan/fuentes/52 - h4sPK8U_1fM.es-orig.txt": {
+      "bytes": 139232,
+      "sha256": "6869184685518a2535cd37b13cd625963e367286119f848baeded7a722bff08c"
+    },
+    "campanas/xoltacan/fuentes/52 - h4sPK8U_1fM.es-orig.vtt": {
+      "bytes": 923350,
+      "sha256": "ea8f657ad0c8e790b67802c4984c41c673e20631865b4f641e522451783f6388"
+    },
+    "campanas/xoltacan/fuentes/52 - h4sPK8U_1fM.es.txt": {
+      "bytes": 139232,
+      "sha256": "6869184685518a2535cd37b13cd625963e367286119f848baeded7a722bff08c"
+    },
+    "campanas/xoltacan/fuentes/52 - h4sPK8U_1fM.es.vtt": {
+      "bytes": 923350,
+      "sha256": "ea8f657ad0c8e790b67802c4984c41c673e20631865b4f641e522451783f6388"
+    },
+    "campanas/xoltacan/fuentes/52 - h4sPK8U_1fM.info.json": {
+      "bytes": 544776,
+      "sha256": "3e8ff88a0157c12fd0c6d859149dfcc723964e636bb06e365c81edff4c42b731"
+    }
+  },
+  "lectura_integral": true,
+  "bloques": [
+    {
+      "bloque": 1,
+      "primera_linea": 1,
+      "ultima_linea": 1043,
+      "primer_segmento": "c000001",
+      "ultimo_segmento": "c002085",
+      "inicio": "00:00:00.000",
+      "fin": "00:46:36.549",
+      "segmentos": 1043,
+      "palabras": 5781,
+      "lectura_completa": true,
+      "evidencias": [
+        "52-001",
+        "52-026"
+      ],
+      "citas_cotejadas": 26,
+      "etapas": 6
+    },
+    {
+      "bloque": 2,
+      "primera_linea": 1044,
+      "ultima_linea": 2086,
+      "primer_segmento": "c002087",
+      "ultimo_segmento": "c004171",
+      "inicio": "00:46:36.559",
+      "fin": "01:29:38.990",
+      "segmentos": 1043,
+      "palabras": 5921,
+      "lectura_completa": true,
+      "evidencias": [
+        "52-027",
+        "52-053"
+      ],
+      "citas_cotejadas": 27,
+      "etapas": 6
+    },
+    {
+      "bloque": 3,
+      "primera_linea": 2087,
+      "ultima_linea": 3128,
+      "primer_segmento": "c004173",
+      "ultimo_segmento": "c006255",
+      "inicio": "01:29:39.000",
+      "fin": "02:11:57.760",
+      "segmentos": 1042,
+      "palabras": 5908,
+      "lectura_completa": true,
+      "evidencias": [
+        "52-054",
+        "52-077"
+      ],
+      "citas_cotejadas": 24,
+      "etapas": 6
+    }
+  ],
+  "total_segmentos": 3128,
+  "audio_cotejado": false,
+  "integracion": {
+    "etapas": 18,
+    "evidencias": 77,
+    "fichas_nuevas": 7,
+    "preguntas_previas_cotejadas": 318,
+    "actualizaciones": [
+      "P16-004",
+      "P17-001",
+      "P17-003",
+      "P17-004",
+      "P20-004",
+      "P21-004",
+      "P22-004",
+      "P24-004",
+      "P31-005",
+      "P38-002",
+      "P39-004",
+      "P40-001",
+      "P40-007",
+      "P41-001",
+      "P47-010",
+      "P48-001",
+      "P48-005",
+      "P50-001",
+      "P50-002",
+      "P50-003",
+      "P51-002"
+    ],
+    "preguntas_nuevas": 4,
+    "preguntas_totales": 322
+  },
+  "rol": {
+    "inicio_referencia_utc": "2026-08-13T18:44:44+00:00",
+    "fin_estimado_utc": "2026-08-13T20:56:41+00:00",
+    "escenas": 327,
+    "mensajes_unicos": 6723,
+    "antes": [
+      49,
+      11
+    ],
+    "despues": [
+      1,
+      26,
+      13,
+      20
+    ],
+    "unico_mensaje_reubicado": "1537575075715485747",
+    "version_comparada": "1e48f8c867c7f299f836b19b01416dabb180e3e7",
+    "sha256_fuentes_completas": "846426ae91d77be078c90c68fba0860cc5b44034068b049ff3daf02ca656854e",
+    "metodo": "Cada fuente de escena coincide campo por campo con la versión comparada. La huella conjunta concatena los objetos de mensaje completos, ordenados por ID numérico, serializados como JSON UTF-8 sin escapes ASCII ni espacios, con claves ordenadas y LF tras cada objeto."
+  },
+  "verificacion_local": {
+    "fecha": "2026-11-30",
+    "capitulos_revisados": 52,
+    "evidencias_en_archivo": 1978,
+    "entidades_visibles": 258,
+    "preguntas_cotejadas": 322,
+    "originales_vtt_y_txt_integros": 208,
+    "pruebas_unitarias": 103,
+    "comprobaciones_interfaz": 326,
+    "comprobaciones_rol": 183,
+    "contrato_edicion_verificado": true,
+    "vista_previa_verificada": true
+  }
+}

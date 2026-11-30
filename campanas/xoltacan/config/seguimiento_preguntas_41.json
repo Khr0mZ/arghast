@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revisado_hasta": 51,
+  "revisado_hasta": 52,
   "preguntas": [
     {
       "id": "P41-001",
@@ -8,14 +8,24 @@
       "indice": 1,
       "pregunta": "¿Quién es el emisario de Atlan esperado por Naór y qué explica su retraso? Su ausencia no demuestra captura, muerte o responsabilidad de los hombres serpiente (41-002, 41-004).",
       "estado": "pendiente",
-      "respuesta": "Naór empezó a preguntar por el emisario en la taberna. Al iniciarse el capítulo 51 cuenta que sigue con sus patrullas y que aún no ha llegado el enviado de Atlan. No ha recibido noticias que expliquen la demora.",
+      "respuesta": "Naór empezó a preguntar por el emisario en la taberna. Al iniciarse el capítulo 51 cuenta que sigue con sus patrullas y que aún no ha llegado el enviado de Atlan. No ha recibido noticias que expliquen la demora. Tras volver de la costa, Naór considera pedir soldados para buscar al emisario. En la conversación escrita junto al lago explica que lleva semanas de retraso y debía informarle de cuántos líderes habían recibido aviso.",
       "referencias": [
         "41-002",
         "41-004",
-        "51-005"
+        "51-005",
+        "52-005"
       ],
-      "pendiente": "La identidad y el paradero del emisario, y qué lo ha retrasado.",
-      "revisado_hasta": 51
+      "pendiente": "El nombre del emisario, su paradero y la causa del retraso.",
+      "revisado_hasta": 52,
+      "fuentes_rol": [
+        {
+          "escena": "x-1537586608071770186",
+          "mensaje_id": "1537935049100632125",
+          "descripcion": "Naór explica el cometido del emisario y las semanas que lleva de retraso.",
+          "url": "https://discord.com/channels/946724148628041748/1524091803647741996/1537935049100632125",
+          "texto_sha256": "52b5d2288c3c7e4007e2c9d0fa73e1ee8d371940575a0d797801315c6fcdc8a7"
+        }
+      ]
     },
     {
       "id": "P41-002",
@@ -30,7 +40,7 @@
         "41-051"
       ],
       "pendiente": "La identidad y propósito de la presencia anunciada como «ella».",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P41-003",
@@ -45,7 +55,7 @@
         "41-023"
       ],
       "pendiente": "La causa del dolor, la salida de serpientes y la muerte.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P41-004",
@@ -62,7 +72,7 @@
         "41-046"
       ],
       "pendiente": "La finalidad de retirar al Anciano, los integrantes restantes y el mando de la operación.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P41-005",
@@ -78,7 +88,7 @@
         "41-051"
       ],
       "pendiente": "El destino del cautivo vivo y la información que pudiera proporcionar.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P41-006",
@@ -97,7 +107,7 @@
         "44-056"
       ],
       "pendiente": "La composición de los viales y la relación comprobada entre las distintas muestras de veneno.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P41-007",
@@ -110,7 +120,7 @@
         "41-047"
       ],
       "pendiente": "El fabricante, proveedor y organización que equipa a los adversarios.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P41-008",
@@ -124,7 +134,7 @@
         "41-050"
       ],
       "pendiente": "La causa de la excepción de Tentacol a la compulsión.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P41-009",
@@ -149,7 +159,7 @@
         "48-124"
       ],
       "pendiente": "La propiedad y uso preciso de la cueva, la posición actual del dragón y las demás guaridas.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P41-010",
@@ -168,7 +178,7 @@
         "45-075"
       ],
       "pendiente": "",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P41-011",
@@ -181,7 +191,7 @@
         "41-024"
       ],
       "pendiente": "El origen y la función del brillo mágico detectado en el Anciano.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     }
   ]
 }

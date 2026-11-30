@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-016](../capitulos/51.md), [51-017](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Lo que se encuentra tras la pared de carne
 
@@ -25,6 +25,12 @@ Fuentes: [51-016 · La sombra del tamaño del Invictus asciende](../capitulos/51
 En las entrañas del animal hay un corredor de trampas, un ring y un taller. Más adentro, tras una galería de retratos, se abre el salón de Archi, con ascensor, camarotes y servicio mecánico. El gnomo puede hacer brotar cuchillas del suelo y suspender la gravedad desde un mando. Cuenta que recorre esas aguas buscando hallazgos, que las cámaras le han permitido ver cómo entró el Zampaolas y que sus ayudantes ya lo están reparando. Los visitantes siguen dentro al cierre de la sesión.
 
 Fuentes: [51-037 · El confeti anuncia el Camino del Dragón](../capitulos/51.md) · 01:13:30.480 · [51-043 · Sir Poncelot entrega la cabeza correcta](../capitulos/51.md) · 01:24:22.920 · [51-053 · Los cuatro se reparten la secuencia final](../capitulos/51.md) · 01:45:24.320 · [51-055 · Los cuadros del pasillo acaban a cuestas](../capitulos/51.md) · 01:49:33.000 · [51-057 · Archi recibe a los visitantes en su guarida](../capitulos/51.md) · 01:56:05.840 · [51-063 · Archi acciona las cuchillas de la ballena](../capitulos/51.md) · 02:10:29.880 · [51-073 · Archi apaga la gravedad al ver rota a Calista](../capitulos/51.md) · 02:34:38.160 · [51-077 · La gravedad vuelve de golpe](../capitulos/51.md) · 02:45:57.920 · [51-087 · La ballena tiene cámaras y reparan el barco](../capitulos/51.md) · 03:15:16.000 · [51-088 · Archi recorre las aguas en busca de hallazgos](../capitulos/51.md) · 03:16:31.040 · [51-098 · La espera termina en los camarotes y junto a la alfombra](../capitulos/51.md) · 03:26:35.120.
+
+### El desembarco que recuerda Naór
+
+La siguiente noticia de la tripulación llega por Naór, que ya ha vuelto a Iktan. Cuenta que Archi los dejó en la costa de Cuicapalli. Su testimonio sitúa el desembarco, aunque no describe qué hicieron para sacar el barco ni cómo terminó su reparación.
+
+Fuentes: [52-002 · El desembarco tras la visita a Archi](../capitulos/52.md) · 00:02:06.159.
 
 ## Registros y evidencias
 
@@ -283,3 +289,11 @@ Tipo: `hecho_confirmado`.
 Archi e Ione se retiran a los camarotes. Citlali se queda acariciando a Sir Poncelot hasta que recobre su tamaño; Naór, intrigada por el oso que no se mueve, termina gruñéndole a la alfombra. Así se cierra la sesión dentro de la ballena.
 
 La sesión termina antes de mostrar la reparación, la salida de la ballena o el destino posterior del Ojo.
+
+## [52-002 · El desembarco tras la visita a Archi](../capitulos/52.md) · 00:02:06.159
+
+Tipo: `declaracion_personaje`.
+
+Naór recuerda la búsqueda del orbe con Ione y Sir Poncelot, el viaje dentro de la ballena y el encuentro con Archi. Dice que los dejó en la costa de Cuicapalli y que ella regresó con sus compañeros.
+
+La jugadora supone que era el punto costero más cercano. La retrospectiva omite los detalles de la reparación y la maniobra de desembarco.

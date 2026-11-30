@@ -254,7 +254,7 @@ try {
   await evaluate('document.querySelector("[data-tab=hechos]").click()');
   await check('Todas las evidencias de la cueva están en su capítulo',`document.querySelectorAll(".event").length===${chapter48.afirmaciones.length}&&${chapter48.afirmaciones.length}===129`);
   await evaluate('document.querySelector("[data-tab=preguntas]").click()');
-  await check('Las preguntas del 48 tienen seguimiento sin duplicar la recogida resuelta',`document.querySelectorAll(".question-card").length===${chapter48.preguntas.length}&&[...document.querySelectorAll(".question-card")].every(c=>c.dataset.status==="pendiente")&&!document.querySelector(".question-card").innerText.includes("recoger a Leo")`);
+  await check('Las preguntas del 48 tienen seguimiento sin duplicar la recogida resuelta',`document.querySelectorAll(".question-card").length===${chapter48.preguntas.length}&&[...document.querySelectorAll(".question-card")].every(c=>c.dataset.status===(c.dataset.question==="P48-005"?"parcial":"pendiente"))&&!document.querySelector(".question-card").innerText.includes("recoger a Leo")`);
   await route('#registro/'+chapter48.afirmaciones.at(-1).id);
   await check('El epílogo del 48 carga su cita, vídeo y transcripción','document.querySelector(".quote").textContent.length>0&&document.querySelector(".evidence a").href.includes("FYarBX28XfI")&&document.querySelectorAll(".context-details .transcript-row").length>0');
   await check('Las nueve escenas previas siguen íntegras entre el 47 y el 48','(()=>{const r=JSON.parse(document.getElementById("xoltacan-data").textContent).writtenRole;const s=r.scenes.filter(s=>s.intervalo.anterior===47&&s.intervalo.siguiente===48);return s.length===9&&s.every(s=>s.intervalo.ambito==="entre_capitulos")&&s.reduce((n,s)=>n+s.mensajes,0)===322})()');
@@ -292,7 +292,12 @@ try {
   await check('La recogida de savia enlaza con su cita y el vídeo de Lichpol','document.querySelector(".quote").textContent.length>0&&document.querySelector(".evidence a").href.includes("QkUmNIOuyQI")&&document.querySelectorAll(".context-details .transcript-row").length>0');
   await route('#capitulo/51');
   await check('Buscando el Ojo muestra el relato entero y las fechas del directo y del vídeo','document.querySelector("#content h1").textContent==="Buscando el Ojo"&&document.querySelectorAll(".story-stage").length===24&&document.querySelector(".chapter-dates").innerText.includes("09/08/2026")&&document.querySelector(".chapter-dates").innerText.includes("24/11/2026")');
-  await check('El capítulo 51 queda entre las cuatro escenas de su intervalo','(()=>{const r=globalThis.arghastCampaigns.xoltacan.writtenRole.scenes; const escenas=(a,b)=>r.filter(s=>s.intervalo.anterior===a&&s.intervalo.siguiente===b).map(s=>s.mensajes);return JSON.stringify(escenas(50,51))==="[73,27]"&&JSON.stringify(escenas(51,52))==="[49,12]"})()');
+  await check('El capítulo 51 queda entre las cuatro escenas de su intervalo','(()=>{const r=globalThis.arghastCampaigns.xoltacan.writtenRole.scenes; const escenas=(a,b)=>r.filter(s=>s.intervalo.anterior===a&&s.intervalo.siguiente===b).map(s=>s.mensajes);return JSON.stringify(escenas(50,51))==="[73,27]"&&JSON.stringify(escenas(51,52))==="[49,11]"})()');
+  await route('#capitulo/52');
+  await check('Estampida abre con las dos fechas y sus dieciocho etapas','document.querySelector("#content h1").textContent==="Estampida"&&document.querySelectorAll(".story-stage").length===18&&document.querySelector(".chapter-dates").innerText.includes("13/08/2026")&&document.querySelector(".chapter-dates").innerText.includes("29/11/2026")');
+  await check('La respuesta de Coyote al sello aparece después de Estampida','[...document.querySelectorAll(".role-after-catalogue a")].some(a=>a.hash==="#rol/x-1537575075715485747")');
+  await route('#registro/52-074');
+  await check('La entrega a Walulu enlaza la cita y el vídeo de Lichpol','document.querySelector(".evidence a").href.includes("h4sPK8U_1fM")&&document.querySelectorAll(".context-details .transcript-row").length>0');
   await route('#registro/51-094');
   await check('La entrega del orbe enlaza el vídeo y su transcripción','document.querySelector(".evidence a").href.includes("nNsgxNdReFk")&&document.querySelectorAll(".context-details .transcript-row").length>0');
   await route('#registro/41-023');

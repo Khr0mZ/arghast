@@ -12,7 +12,7 @@ Base para revisar equivalencia: [01-007](../capitulos/01.md), [31-023](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### La ciudad que no se deja encontrar fácilmente
 
@@ -115,6 +115,12 @@ Fuentes: [50-013 · Walulu ha llamado de vuelta a los guardias del contorno](../
 La partida que pretende recuperar el Zampaolas confía el rastro a la montura de Sir Poncelot. En vez de salir a la costa, acaban de nuevo en Iktan. Ese desvío les cuesta otra semana antes de que logren encontrar el barco.
 
 Fuentes: [51-009 · La búsqueda del barco pasa por Fuerte Aurora e Iktan](../capitulos/51.md) · 00:06:21.800 · [51-010 · El mástil asoma entre los árboles](../capitulos/51.md) · 00:07:23.199.
+
+### Dos huéspedes ante el altar
+
+La guardia reconoce a Naór en el camino de regreso con Ilikar. Glob y Lime atraviesan una ciudad de casas de madera para entrar en la capilla de piedra donde trabaja Walulu. Allí entregan su carga y reciben la bienvenida de la chamana. De la visita sale también un encargo para Naór: ocuparse de las nuevas llegadas.
+
+Fuentes: [52-071 · La guardia abre paso a la princesa](../capitulos/52.md) · 02:00:56.079 · [52-072 · Walulu prepara remedios ante el altar](../capitulos/52.md) · 02:03:10.119 · [52-073 · Las presentaciones de los dos plasmoides](../capitulos/52.md) · 02:05:22.320 · [52-074 · Walulu acepta la baba en sus tarros](../capitulos/52.md) · 02:07:32.360 · [52-075 · Un favor a cambio de acoger a los recién llegados](../capitulos/52.md) · 02:08:19.480.
 
 ## Registros y evidencias
 
@@ -1213,3 +1219,83 @@ Tipo: `explicacion_director`.
 La expedición prueba primero al sur, corrige al norte y vuelve a perderse. Un rodeo la lleva a Fuerte Aurora; cuando Poncelot confía el rastro a su montura, acaban otra vez en Iktan. Pierden otra semana antes de regresar a la costa.
 
 El director habla de varias semanas en total y precisa una semana adicional por el regreso a Iktan.
+
+## [52-001 · Los dos recuerdos de la pelea nocturna](../capitulos/52.md) · 00:00:19.240
+
+Tipo: `declaracion_personaje`.
+
+Ilikar recuerda que conoció a Naór en Iktan y salió a pelear con ella. Acabó sangrando sobre una piedra. Naór lamenta que su brusquedad arruinara el encuentro y recuerda que luego perdió el conocimiento entrenando con Tortas. Al despertar dejó descansar al goliat.
+
+Ilikar calcula unas dos semanas y duda de si estaba vivo. Su inmovilidad forma parte de la retrospectiva.
+
+## [52-004 · Un latido lento en el lago de Iktan](../capitulos/52.md) · 00:04:42.440
+
+Tipo: `hecho_confirmado`.
+
+Archi encuentra a Ilikar flotando junto a la orilla. Primero le toca la cabeza con el bastón y luego despliega de él un mecanismo con dos auriculares. El corazón del goliat aún late, despacio y con un ritmo anormal. Archi intenta llevárselo para estudiarlo.
+
+El bastón permite oír los latidos. El examen no determina la causa del ritmo.
+
+## [52-006 · Agua para el goliat](../capitulos/52.md) · 00:08:35.959
+
+Tipo: `hecho_confirmado`.
+
+Naór ve que Archi intenta llevarse a Ilikar y lo aparta con las dos patas en el pecho. El goliat apenas consigue responder a la promesa de desayuno. Cuando Archi señala que está deshidratado, Naór lo agarra de la coleta y le mete la cabeza en el lago. Ilikar despierta y comienza a hablar.
+
+Archi lo llama un coma. La escena acredita que Ilikar vive.
+
+## [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240
+
+Tipo: `declaracion_personaje`.
+
+Naór teme que el árbol sostuviera el ritual protector de Iktan. Walulu la tranquiliza en ese punto: necesitaban la resina para intentar contrarrestar el veneno de los yuan-ti. Le han llegado noticias de que también han atacado Cuicapalli. Perder el árbol complica la preparación del remedio.
+
+El ataque a Cuicapalli llega por noticias recibidas por Walulu.
+
+## [52-071 · La guardia abre paso a la princesa](../capitulos/52.md) · 02:00:56.079
+
+Tipo: `hecho_confirmado`.
+
+Al aproximarse a Iktan, Lime y Glob encuentran casas de madera resistente y una vegetación de colores mucho más vivos que en la jungla. Entre la guardia hay lagartos, tabaxis, loxodones y gente conejo. Los guardias hacen una reverencia a Naór y los vecinos saludan a Ilikar y a los recién llegados.
+
+El director compara la entrada con atravesar algo mágico; no establece que los viajeros hayan visto una barrera.
+
+## [52-072 · Walulu prepara remedios ante el altar](../capitulos/52.md) · 02:03:10.119
+
+Tipo: `hecho_confirmado`.
+
+Naór señala el templo e Ilikar guía hasta allí a los recién llegados. En la pequeña capilla de piedra, decorada con plantas, encuentran a Walulu enmascarada y con el mortero en la mano. Ella interrumpe el trabajo para preguntarle a Naór por el encargo.
+
+El director relaciona las hierbas con pociones, curas y pomadas; no identifica cuál estaba preparando.
+
+## [52-074 · Walulu acepta la baba en sus tarros](../capitulos/52.md) · 02:07:32.360
+
+Tipo: `hecho_confirmado`.
+
+Walulu recoge baba del suelo con unos tarros, la remueve y la prueba bajo la máscara. A su juicio procede de un ejemplar de edad avanzada y podría servir. Agradece a los plasmoides haber ayudado a Naór y al pueblo, les da la bienvenida y les ofrece ayuda.
+
+La entrega se completa; la edad del animal es una apreciación de Walulu. Su juicio favorable aún no prueba que el preparado funcione.
+
+## [52-075 · Un favor a cambio de acoger a los recién llegados](../capitulos/52.md) · 02:08:19.480
+
+Tipo: `declaracion_personaje`.
+
+Walulu cura a Naór y le susurra que se ocupe de los nuevos: ya vino otra señora y está llegando mucha gente. Le seguirá la corriente delante de Ilikar si ella cumple; en caso contrario le contará al goliat que estaba exagerando su malestar.
+
+La conversación es al oído de Naór. Walulu no da el nombre de la visitante anterior.
+
+## [52-076 · Naór propone cenar junto a la estatua de Tortas](../capitulos/52.md) · 02:09:17.719
+
+Tipo: `declaracion_personaje`.
+
+A petición de Naór, Walulu le da una fruta y pide que la acompañen a descansar. La princesa propone a Ilikar ir a la estatua de Tortas y cenar juntos la fruta con carne.
+
+La invitación queda en propuesta. Tortas aparece mencionado por la estatua, sin intervenir en la escena.
+
+## [52-077 · Ilikar corresponde al obsequio de Glob](../capitulos/52.md) · 02:09:54.320
+
+Tipo: `hecho_confirmado`.
+
+Ilikar se hace con la fruta y se la da a Glob para corresponder a un regalo anterior. Glob acepta el trozo, lo absorbe y nota calor mientras se deshace en su cuerpo. Ante las maniobras de Ilikar y Naór, Walulu se lleva la mano a la cara y la sesión cierra en Iktan.
+
+El director describe el efecto inmediato y cierra la sesión. No se da un nombre preciso a la fruta ni se narra la cena.

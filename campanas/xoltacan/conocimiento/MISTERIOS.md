@@ -1,5 +1,9 @@
 # Misterios y tramas de Xoltacan
 
+## Los muertos que lleva el tiranosaurio
+
+Naór distingue venas verdes bajo la carne en descomposición y piensa en veneno. Un zombi sale de la boca del depredador en plena pelea y dos más emergen después de que Lime lo derribe. Al abrirse el vientre aparecen más cuerpos. Nadie identifica a los muertos ni averigua qué animaba al tiranosaurio. [El combate en el estanque](capitulos/52.md) · [Preguntas y evidencias](SEGUIMIENTO.md).
+
 ## La reacción de Citlali al segundo Ojo
 
 Ione reconoce entre los hallazgos de Archi la esfera que llevaba Nox. Citlali cae de rodillas de dolor cuando la ve. Archi acepta guardarla y después la entrega a cambio del trabajo que ofrece Ione. Su primera idea, que la esfera pudiera suministrar energía, es una suposición del inventor. Una conversación posterior aporta su testimonio sobre el hallazgo, y otra conserva la explicación que Ione atribuye a la chamana. [Capítulo 51](capitulos/51.md) · [Testimonios posteriores](continuidad_51.md).

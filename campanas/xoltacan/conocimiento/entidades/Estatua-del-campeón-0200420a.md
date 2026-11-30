@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-039](../capitulos/51.md), [51-040](../capitu
 
 ## Origen y recorrido
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Una calavera para el campeón
 

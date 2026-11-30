@@ -6050,6 +6050,104 @@
         "51-096",
         "51-097"
       ]
+    },
+    {
+      "nombre": "Glob",
+      "tipo": "personaje",
+      "etiquetas": [
+        "Glob"
+      ],
+      "descripcion": "Druida plasmoide de cuerpo verde y translúcido que llega a las cercanías de Cuicapalli por una grieta.",
+      "nota": "Grafía provisional de los subtítulos. Lime lo llama primo; Glob niega el parentesco.",
+      "referencias": [
+        "52-013",
+        "52-014",
+        "52-016"
+      ]
+    },
+    {
+      "nombre": "Lime",
+      "tipo": "personaje",
+      "etiquetas": [
+        "Lime"
+      ],
+      "descripcion": "Plasmoide azul que viste una túnica con una huella de dragón y viaja con Glob.",
+      "nota": "Grafía provisional. Lim, Line y Slime son variantes de los subtítulos de esta sesión.",
+      "referencias": [
+        "52-013",
+        "52-014",
+        "52-023"
+      ]
+    },
+    {
+      "nombre": "Ristel",
+      "tipo": "personaje",
+      "etiquetas": [
+        "Ristel"
+      ],
+      "descripcion": "Amigo de Lime a cuyos conciertos lo acompaña en ocasiones haciendo los coros.",
+      "nota": "Grafía provisional. El repertorio que la mesa compara con otra música no da nombre a su banda.",
+      "referencias": [
+        "52-028",
+        "52-029",
+        "52-030"
+      ]
+    },
+    {
+      "nombre": "Cuellos largos del estanque",
+      "tipo": "personaje",
+      "etiquetas": [
+        "Cuellos largos del estanque"
+      ],
+      "descripcion": "Herbívoros del abrevadero donde Glob obtiene la muestra pedida por Walulu.",
+      "nota": "La mesa alterna brontosaurio y diplodoco. Se distinguen los actos que describe sin deducir cuántos individuos intervienen a partir de esas palabras.",
+      "referencias": [
+        "52-031",
+        "52-033",
+        "52-039"
+      ]
+    },
+    {
+      "nombre": "Tiranosaurio no muerto de la estampida",
+      "tipo": "personaje",
+      "etiquetas": [
+        "Tiranosaurio no muerto de la estampida"
+      ],
+      "descripcion": "Depredador de carne descompuesta que irrumpe en el abrevadero mientras los herbívoros huyen.",
+      "nota": "Las venas verdes sugieren veneno a Naór. La fuente deja sin identificar qué lo animó y de dónde procedían los cuerpos.",
+      "referencias": [
+        "52-044",
+        "52-052",
+        "52-053"
+      ]
+    },
+    {
+      "nombre": "Estanque de los cuellos largos",
+      "tipo": "lugar",
+      "etiquetas": [
+        "Estanque de los cuellos largos"
+      ],
+      "descripcion": "Abrevadero de la jungla al que acuden Naór e Ilikar con Glob, Lime y Zippo en busca del ingrediente de Walulu.",
+      "nota": "Nombre descriptivo. La sesión permite localizar el encuentro por el estanque y los animales, sin coordenadas exactas.",
+      "referencias": [
+        "52-031",
+        "52-033",
+        "52-034"
+      ]
+    },
+    {
+      "nombre": "Baba de dinosaurio para Walulu",
+      "tipo": "objeto",
+      "etiquetas": [
+        "Baba de dinosaurio para Walulu"
+      ],
+      "descripcion": "Saliva que el grupo obtiene de un gran herbívoro para que Walulu ensaye una alternativa a la resina del árbol.",
+      "nota": "La muestra queda en tarros. Su utilidad para elaborar un remedio se expresa como expectativa de Walulu.",
+      "referencias": [
+        "52-009",
+        "52-010",
+        "52-041"
+      ]
     }
   ],
   "exclusiones": [

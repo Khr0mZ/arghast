@@ -12,13 +12,19 @@ Base para revisar equivalencia: [50-014](../capitulos/50.md), [50-072](../capitu
 
 ## Origen y recorrido
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### De la copa al altar
 
 Walulu encarga la resina con la esperanza de contribuir a la defensa de Cuicapalli. Los cortes bajos solo sueltan líquido de descomposición. Tortas encuentra una rama viva y recoge un poco de savia en una cantimplora. Walulu la guarda. Todavía se desconoce si basta para el remedio.
 
 Fuentes: [50-014 · El encargo es conseguir resina para ayudar a Cuicapalli](../capitulos/50.md) · 00:18:34.159 · [50-074 · El corte de Tentacol en la corteza rezuma el mismo líquido oscuro](../capitulos/50.md) · 01:59:28.679 · [50-075 · Una rama alta conserva una porción viva](../capitulos/50.md) · 02:00:39.520 · [50-076 · Tortas recoge un poco de savia en una cantimplora](../capitulos/50.md) · 02:01:55.679 · [50-082 · El olor a muerte del árbol difiere de los venenos conocidos](../capitulos/50.md) · 02:10:55.840 · [50-083 · Walulu guarda la muestra bajo el altar](../capitulos/50.md) · 02:11:32.280.
+
+### Otro ingrediente
+
+Walulu necesitaba la resina para contrarrestar el veneno de los yuan-ti. Cuando Naór conoce la pérdida del árbol, le encarga conseguir saliva de un cuello largo. Los viajeros consiguen el sustituto y lo entregan en el templo. Sigue sin verse qué resultado darán las preparaciones.
+
+Fuentes: [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680 · [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240 · [52-010 · El encargo de conseguir saliva de un cuello largo](../capitulos/52.md) · 00:14:34.720 · [52-074 · Walulu acepta la baba en sus tarros](../capitulos/52.md) · 02:07:32.360.
 
 ## Registros y evidencias
 
@@ -101,3 +107,19 @@ Tipo: `hecho_confirmado`.
 Entregan el recipiente de savia a Walulu. Constata que es muy poca, dice que tendrá que hablar con los otros líderes, guarda el frasquito bajo el altar y busca algo con lo que agradecer la ayuda.
 
 Se cumple la entrega. El volumen no se cuantifica ni se demuestra que baste para una dosis eficaz.
+
+## [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680
+
+Tipo: `declaracion_personaje`.
+
+Walulu le cuenta a Naór que el árbol de la resina ha muerto. Según la gente que envió, en su base abundaban el veneno y unas plantas extrañas. Una planta gigante regurgitaba cadáveres. Cuando Naór pregunta por los yuan-ti, Walulu contesta que desconoce la autoría.
+
+Walulu reproduce el informe de la expedición. No presenció la contaminación.
+
+## [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240
+
+Tipo: `declaracion_personaje`.
+
+Naór teme que el árbol sostuviera el ritual protector de Iktan. Walulu la tranquiliza en ese punto: necesitaban la resina para intentar contrarrestar el veneno de los yuan-ti. Le han llegado noticias de que también han atacado Cuicapalli. Perder el árbol complica la preparación del remedio.
+
+El ataque a Cuicapalli llega por noticias recibidas por Walulu.

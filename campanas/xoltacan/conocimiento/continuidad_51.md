@@ -10,7 +10,7 @@ Archi enseña la esfera que buscaban. En cuanto la ve, Citlali cae de rodillas c
 
 El aviso del directo identifica «Buscando el Ojo» el 9 de agosto de 2026. Marca las 21:15:40 en Madrid. Con las 3 h 28 min 03 s del vídeo, el final de referencia para ordenar los mensajes cae a las 00:43:43 del día 10. La publicación de YouTube es del 24 de noviembre. [Aviso del directo](https://discord.com/channels/946724148628041748/946724149131378707/1536091712404066304) · [Vídeo de Lichpol](https://www.youtube.com/watch?v=nNsgxNdReFk).
 
-Entre los capítulos 50 y 51 quedan los 73 mensajes de la visión de Erandi y los 27 del duelo de Ione y Citlali. Después del 51, antes de la siguiente partida anunciada, quedan la escena de Zoltan y Tessa (49 mensajes) y la de Coyote y Oghma (12). [Zoltan pierde el control de sus rayos](rol_escrito/escenas/x-1536490724164378715.md) · [Coyote guía a Oghma hasta el arroyo](rol_escrito/escenas/x-1537510110232977481.md).
+Entre los capítulos 50 y 51 quedan los 73 mensajes de la visión de Erandi y los 27 del duelo de Ione y Citlali. Después del 51, antes de «Estampida», quedan la escena de Zoltan y Tessa (49 mensajes) y los primeros 11 mensajes del encuentro de Coyote y Oghma. La respuesta de Coyote al sello llegó después del final estimado del capítulo 52. [Zoltan pierde el control de sus rayos](rol_escrito/escenas/x-1536490724164378715.md) · [Coyote guía a Oghma hasta el arroyo](rol_escrito/escenas/x-1537510110232977481.md).
 
 ## Lo que se cuenta más adelante
 

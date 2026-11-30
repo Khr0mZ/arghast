@@ -57,3 +57,4 @@ Las fichas reúnen acontecimientos seleccionados y citados. La tabla distingue d
 | 49 | [Buscando la Verdad](capitulos/49.md) | disponible | revisado | [texto](../derivados/49/lectura.md) |
 | 50 | [Abastecimiento](capitulos/50.md) | disponible | revisado | [texto](../derivados/50/lectura.md) |
 | 51 | [Buscando el Ojo](capitulos/51.md) | disponible | revisado | [texto](../derivados/51/lectura.md) |
+| 52 | [Estampida](capitulos/52.md) | disponible | revisado | [texto](../derivados/52/lectura.md) |

@@ -12,7 +12,7 @@ Base para revisar equivalencia: [39-016](../capitulos/39.md), [47-002](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Un trato en el bosque
 

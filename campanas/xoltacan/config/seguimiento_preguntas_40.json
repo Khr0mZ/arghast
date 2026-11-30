@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revisado_hasta": 51,
+  "revisado_hasta": 52,
   "preguntas": [
     {
       "id": "P40-001",
@@ -8,7 +8,7 @@
       "indice": 1,
       "pregunta": "¿Quién anima los restos y qué relación causal tiene el veneno con los no muertos? La semejanza dracónica y la explicación de Leona no sustituyen un análisis de la muestra (40-016–40-017, 40-026, 40-035).",
       "estado": "pendiente",
-      "respuesta": "La muestra del claro no recibe análisis nuevo. Los adversarios del norte preparan otros recipientes verdes que el grupo considera venenos y Winscore recoge tras el combate. No se identifica al creador de los restos animados ni se demuestra una equivalencia o causalidad entre ambas fuentes. El director describe una historia del dragón creando no muertos para sobrevivir, pero la cueva del 48 y sus muestras no identifican los cuerpos del claro ni prueban que el veneno sea el agente de animación. Tesara no encuentra una marca en la serpiente y el rastro mágico se distingue de las pozas.",
+      "respuesta": "La muestra del claro no recibe análisis nuevo. Los adversarios del norte preparan otros recipientes verdes que el grupo considera venenos y Winscore recoge tras el combate. No se identifica al creador de los restos animados ni se demuestra una equivalencia o causalidad entre ambas fuentes. El director describe una historia del dragón creando no muertos para sobrevivir, pero la cueva del 48 y sus muestras no identifican los cuerpos del claro ni prueban que el veneno sea el agente de animación. Tesara no encuentra una marca en la serpiente y el rastro mágico se distingue de las pozas. El tiranosaurio del estanque tiene venas verdes y transporta muertos en su interior. La semejanza visual suscita en Naór la sospecha de veneno, pero el grupo no identifica un compuesto común con la muestra del claro.",
       "referencias": [
         "40-016",
         "40-017",
@@ -20,10 +20,13 @@
         "48-117",
         "48-124",
         "48-125",
-        "48-127"
+        "48-127",
+        "52-052",
+        "52-062",
+        "52-066"
       ],
       "pendiente": "El origen de la animación de los restos y la función causal del veneno.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P40-002",
@@ -38,7 +41,7 @@
         "40-024"
       ],
       "pendiente": "La extensión restante del daño y la recuperación de la vegetación.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P40-003",
@@ -65,7 +68,7 @@
         "48-124"
       ],
       "pendiente": "La propiedad y uso preciso de la cueva, la posición actual del dragón y las demás guaridas.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P40-004",
@@ -84,7 +87,7 @@
         "48-126"
       ],
       "pendiente": "La información que Eldrat necesita y la aceptación y ejecución de la caza e interrogatorio.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     },
     {
       "id": "P40-005",
@@ -105,7 +108,7 @@
         "50-075"
       ],
       "pendiente": "La explicación de las cifras y su cronología personal.",
-      "revisado_hasta": 51,
+      "revisado_hasta": 52,
       "fuentes_rol": [
         {
           "escena": "x-1527436690531029186",
@@ -139,7 +142,7 @@
         "50-083"
       ],
       "pendiente": "La llegada de los expertos prometidos, la recuperación completa de Eromov y el alcance restante de la operación contra Iktan.",
-      "revisado_hasta": 51,
+      "revisado_hasta": 52,
       "fuentes_rol": [
         {
           "escena": "x-1525362897662906398",
@@ -157,7 +160,7 @@
       "indice": 7,
       "pregunta": "¿Dónde está Cipo tras la patada y de dónde procede el fragmento de espada recuperado? No se resuelven su búsqueda ni la historia del arma (40-003–40-009).",
       "estado": "parcial",
-      "respuesta": "Tras el rescate por Tentacol en el capítulo 41, Cipo vuelve a aparecer con el grupo del Zampaolas. Poncelot lo dispara contra una cubierta y después acompaña a Ilikar por la cadena durante los abordajes. Queda documentada la reunión posterior con el goliat, sin narrar cómo supo del rescate. El fragmento de espada sigue sin origen, dueño o función explicados. La marcha hacia Iktan sitúa a Cipo con los viajeros y, tras la separación del trío, vuelve a aparecer jugando con Ilikar en la taberna. No aporta una procedencia nueva del fragmento de espada.",
+      "respuesta": "Tras el rescate por Tentacol en el capítulo 41, Cipo vuelve a aparecer con el grupo del Zampaolas. Poncelot lo dispara contra una cubierta y después acompaña a Ilikar por la cadena durante los abordajes. Queda documentada la reunión posterior con el goliat, sin narrar cómo supo del rescate. El fragmento de espada sigue sin origen, dueño o función explicados. La marcha hacia Iktan sitúa a Cipo con los viajeros y, tras la separación del trío, vuelve a aparecer jugando con Ilikar en la taberna. No aporta una procedencia nueva del fragmento de espada. Zippo vuelve a interponerse entre Ilikar y dos viajeros en la jungla. El goliat lo reconoce de inmediato y ambos combaten en el estanque.",
       "referencias": [
         "41-008",
         "41-014",
@@ -166,10 +169,13 @@
         "42-045",
         "42-050",
         "46-004",
-        "46-058"
+        "46-058",
+        "52-020",
+        "52-047",
+        "52-057"
       ],
       "pendiente": "El origen, dueño e historia del fragmento de espada.",
-      "revisado_hasta": 51
+      "revisado_hasta": 52
     }
   ]
 }

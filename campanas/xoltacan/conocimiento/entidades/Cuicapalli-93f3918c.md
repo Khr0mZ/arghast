@@ -12,7 +12,7 @@ Base para revisar equivalencia: [01-004](../capitulos/01.md), [16-014](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Una comunidad que recibe a los extranjeros
 
@@ -49,6 +49,12 @@ Fuentes: [44-001 · Leona busca rastros tras su misión de aviso](../capitulos/4
 Walulu encarga a los viajeros la búsqueda de resina para ayudar a la población contra el veneno de los yuan-ti. La expedición consigue entregar una muestra escasa en Iktan. El capítulo deja pendiente su traslado o utilización en Cuicapalli.
 
 Fuentes: [50-014 · El encargo es conseguir resina para ayudar a Cuicapalli](../capitulos/50.md) · 00:18:34.159 · [50-082 · El olor a muerte del árbol difiere de los venenos conocidos](../capitulos/50.md) · 02:10:55.840 · [50-083 · Walulu guarda la muestra bajo el altar](../capitulos/50.md) · 02:11:32.280 · [50-087 · Walulu explica a Tortas por qué peligra la aldea](../capitulos/50.md) · 02:17:13.000.
+
+### Una vuelta a la costa y noticias de ataque
+
+Naór sitúa en la costa de Cuicapalli el regreso desde la ballena de Archi. Más tarde Walulu le cuenta que tiene noticias de un ataque en Cuicapalli. La chamana necesita reponer los medios con que esperaba contrarrestar el veneno, y en la jungla cercana se abre la grieta por la que llegan dos nuevos viajeros.
+
+Fuentes: [52-002 · El desembarco tras la visita a Archi](../capitulos/52.md) · 00:02:06.159 · [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240 · [52-013 · Una brecha arroja dos plasmoides cerca de Cuicapalli](../capitulos/52.md) · 00:19:13.159.
 
 ## Registros y evidencias
 
@@ -611,3 +617,27 @@ Tipo: `declaracion_personaje`.
 Según lo que Naór le ha contado, Walulu enumera a Eromov de Cuicapalli, a Ivet de Perlasal y a los dos soberanos de los hombres lagarto. Para estos últimos el subtítulo da «Rockshak y Erceg».
 
 Los dos nombres son aproximaciones fonéticas sin grafía ni asignación individual seguras. El «Antonia» improvisado al recordar a Ivet no es otra gobernante. Haber hablado no equivale a aceptar el concilio.
+
+## [52-002 · El desembarco tras la visita a Archi](../capitulos/52.md) · 00:02:06.159
+
+Tipo: `declaracion_personaje`.
+
+Naór recuerda la búsqueda del orbe con Ione y Sir Poncelot, el viaje dentro de la ballena y el encuentro con Archi. Dice que los dejó en la costa de Cuicapalli y que ella regresó con sus compañeros.
+
+La jugadora supone que era el punto costero más cercano. La retrospectiva omite los detalles de la reparación y la maniobra de desembarco.
+
+## [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240
+
+Tipo: `declaracion_personaje`.
+
+Naór teme que el árbol sostuviera el ritual protector de Iktan. Walulu la tranquiliza en ese punto: necesitaban la resina para intentar contrarrestar el veneno de los yuan-ti. Le han llegado noticias de que también han atacado Cuicapalli. Perder el árbol complica la preparación del remedio.
+
+El ataque a Cuicapalli llega por noticias recibidas por Walulu.
+
+## [52-013 · Una brecha arroja dos plasmoides cerca de Cuicapalli](../capitulos/52.md) · 00:19:13.159
+
+Tipo: `explicacion_director`.
+
+En la jungla próxima a Cuicapalli el espacio parece rasgarse en una línea. Dos masas gelatinosas salen de la abertura y ruedan por el suelo. Son Glob y Lime.
+
+La llegada se muestra; el origen de la abertura sigue sin explicación.

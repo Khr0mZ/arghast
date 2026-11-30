@@ -12,7 +12,7 @@ Base para revisar equivalencia: [06-015](../capitulos/06.md), [06-025](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Una liberación que conduce a una trampa
 

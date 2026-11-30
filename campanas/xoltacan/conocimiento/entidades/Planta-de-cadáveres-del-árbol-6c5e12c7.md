@@ -12,7 +12,7 @@ Base para revisar equivalencia: [50-038](../capitulos/50.md), [50-039](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 51.
+Relato revisado hasta el capítulo 52.
 
 ### Los cuerpos de la bolsa vegetal
 
@@ -125,3 +125,11 @@ Tipo: `hecho_confirmado`.
 Oghma proyecta de nuevo su eco y hace que los ataques partan de él. Encadena los golpes y emplea una acción adicional para seguir atacando. La planta revienta. De su interior caen seis zombis, mientras el olor se extiende por el espacio que rodea al árbol.
 
 Los seis que salen en este momento se añaden al que ya había expulsado en un turno anterior.
+
+## [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680
+
+Tipo: `declaracion_personaje`.
+
+Walulu le cuenta a Naór que el árbol de la resina ha muerto. Según la gente que envió, en su base abundaban el veneno y unas plantas extrañas. Una planta gigante regurgitaba cadáveres. Cuando Naór pregunta por los yuan-ti, Walulu contesta que desconoce la autoría.
+
+Walulu reproduce el informe de la expedición. No presenció la contaminación.
