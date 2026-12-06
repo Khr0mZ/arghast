@@ -8,11 +8,11 @@ La sombra que asciende entre los pecios resulta ser el animal. El Invictus solo 
 
 Etiquetas agrupadas: Ballena de Archi; Ballena de las grandes pruebas.
 
-Base para revisar equivalencia: [51-016](../capitulos/51.md), [51-017](../capitulos/51.md), [51-018](../capitulos/51.md), [51-021](../capitulos/51.md), [51-022](../capitulos/51.md), [51-024](../capitulos/51.md), [51-025](../capitulos/51.md), [51-037](../capitulos/51.md), [51-043](../capitulos/51.md), [51-053](../capitulos/51.md), [51-055](../capitulos/51.md), [51-057](../capitulos/51.md), [51-063](../capitulos/51.md), [51-073](../capitulos/51.md), [51-077](../capitulos/51.md), [51-087](../capitulos/51.md), [51-088](../capitulos/51.md), [51-098](../capitulos/51.md).
+Base para revisar equivalencia: [51-016](../capitulos/51.md), [51-017](../capitulos/51.md), [51-018](../capitulos/51.md), [51-021](../capitulos/51.md), [51-022](../capitulos/51.md), [51-024](../capitulos/51.md), [51-025](../capitulos/51.md), [51-037](../capitulos/51.md), [51-043](../capitulos/51.md), [51-053](../capitulos/51.md), [51-055](../capitulos/51.md), [51-057](../capitulos/51.md), [51-063](../capitulos/51.md), [51-073](../capitulos/51.md), [51-077](../capitulos/51.md), [51-087](../capitulos/51.md), [51-088](../capitulos/51.md), [51-098](../capitulos/51.md), [53-001](../capitulos/53.md).
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Lo que se encuentra tras la pared de carne
 
@@ -297,3 +297,11 @@ Tipo: `declaracion_personaje`.
 Naór recuerda la búsqueda del orbe con Ione y Sir Poncelot, el viaje dentro de la ballena y el encuentro con Archi. Dice que los dejó en la costa de Cuicapalli y que ella regresó con sus compañeros.
 
 La jugadora supone que era el punto costero más cercano. La retrospectiva omite los detalles de la reparación y la maniobra de desembarco.
+
+## [53-001 · Iktan recibe a los viajeros de otros planos](../capitulos/53.md) · 00:00:00.240
+
+Tipo: `explicacion_director`.
+
+El director recuerda la llegada de dos plasmoides y de un gnomo de aspecto robótico con una ballena. El gnomo se pasea por Iktan haciendo preguntas y construyendo aparatos.
+
+La comparación de la ciudad con una base de héroes surge como broma de la mesa.

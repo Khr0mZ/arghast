@@ -8,11 +8,11 @@ Grafía provisional. La presentación Tenta y la continuidad con el pulpo enlaza
 
 Etiquetas agrupadas: Tentacol / Tentac (viajero acuático, grafía provisional); Tentacol; Tentac; Tenta.
 
-Base para revisar equivalencia: [41-006](../capitulos/41.md), [41-008](../capitulos/41.md), [41-010](../capitulos/41.md), [41-022](../capitulos/41.md), [41-029](../capitulos/41.md), [41-049](../capitulos/41.md), [45-001](../capitulos/45.md), [45-005](../capitulos/45.md), [45-006](../capitulos/45.md), [45-016](../capitulos/45.md), [45-018](../capitulos/45.md), [45-021](../capitulos/45.md), [45-027](../capitulos/45.md), [45-028](../capitulos/45.md), [45-030](../capitulos/45.md), [45-034](../capitulos/45.md), [45-037](../capitulos/45.md), [45-039](../capitulos/45.md), [45-041](../capitulos/45.md), [45-044](../capitulos/45.md), [45-045](../capitulos/45.md), [45-046](../capitulos/45.md), [45-048](../capitulos/45.md), [45-052](../capitulos/45.md), [45-057](../capitulos/45.md), [45-058](../capitulos/45.md), [45-059](../capitulos/45.md), [45-063](../capitulos/45.md), [45-066](../capitulos/45.md), [45-069](../capitulos/45.md), [45-070](../capitulos/45.md), [45-072](../capitulos/45.md), [45-074](../capitulos/45.md), [47-003](../capitulos/47.md), [47-011](../capitulos/47.md), [47-012](../capitulos/47.md), [47-013](../capitulos/47.md), [47-014](../capitulos/47.md), [47-015](../capitulos/47.md), [47-021](../capitulos/47.md), [47-028](../capitulos/47.md), [47-029](../capitulos/47.md), [47-036](../capitulos/47.md), [47-039](../capitulos/47.md), [47-044](../capitulos/47.md), [47-047](../capitulos/47.md), [47-053](../capitulos/47.md), [47-057](../capitulos/47.md), [47-038](../capitulos/47.md), [47-042](../capitulos/47.md), [47-043](../capitulos/47.md), [47-061](../capitulos/47.md), [47-066](../capitulos/47.md), [47-068](../capitulos/47.md), [47-071](../capitulos/47.md), [47-078](../capitulos/47.md), [47-089](../capitulos/47.md), [50-001](../capitulos/50.md), [50-007](../capitulos/50.md), [50-008](../capitulos/50.md), [50-009](../capitulos/50.md), [50-010](../capitulos/50.md), [50-011](../capitulos/50.md), [50-014](../capitulos/50.md), [50-022](../capitulos/50.md), [50-027](../capitulos/50.md), [50-030](../capitulos/50.md), [50-035](../capitulos/50.md), [50-036](../capitulos/50.md), [50-038](../capitulos/50.md), [50-042](../capitulos/50.md), [50-047](../capitulos/50.md), [50-051](../capitulos/50.md), [50-052](../capitulos/50.md), [50-055](../capitulos/50.md), [50-056](../capitulos/50.md), [50-060](../capitulos/50.md), [50-061](../capitulos/50.md), [50-065](../capitulos/50.md), [50-069](../capitulos/50.md), [50-074](../capitulos/50.md), [50-084](../capitulos/50.md), [50-087](../capitulos/50.md), [50-094](../capitulos/50.md).
+Base para revisar equivalencia: [41-006](../capitulos/41.md), [41-008](../capitulos/41.md), [41-010](../capitulos/41.md), [41-022](../capitulos/41.md), [41-029](../capitulos/41.md), [41-049](../capitulos/41.md), [45-001](../capitulos/45.md), [45-005](../capitulos/45.md), [45-006](../capitulos/45.md), [45-016](../capitulos/45.md), [45-018](../capitulos/45.md), [45-021](../capitulos/45.md), [45-027](../capitulos/45.md), [45-028](../capitulos/45.md), [45-030](../capitulos/45.md), [45-034](../capitulos/45.md), [45-037](../capitulos/45.md), [45-039](../capitulos/45.md), [45-041](../capitulos/45.md), [45-044](../capitulos/45.md), [45-045](../capitulos/45.md), [45-046](../capitulos/45.md), [45-048](../capitulos/45.md), [45-052](../capitulos/45.md), [45-057](../capitulos/45.md), [45-058](../capitulos/45.md), [45-059](../capitulos/45.md), [45-063](../capitulos/45.md), [45-066](../capitulos/45.md), [45-069](../capitulos/45.md), [45-070](../capitulos/45.md), [45-072](../capitulos/45.md), [45-074](../capitulos/45.md), [47-003](../capitulos/47.md), [47-011](../capitulos/47.md), [47-012](../capitulos/47.md), [47-013](../capitulos/47.md), [47-014](../capitulos/47.md), [47-015](../capitulos/47.md), [47-021](../capitulos/47.md), [47-028](../capitulos/47.md), [47-029](../capitulos/47.md), [47-036](../capitulos/47.md), [47-039](../capitulos/47.md), [47-044](../capitulos/47.md), [47-047](../capitulos/47.md), [47-053](../capitulos/47.md), [47-057](../capitulos/47.md), [47-038](../capitulos/47.md), [47-042](../capitulos/47.md), [47-043](../capitulos/47.md), [47-061](../capitulos/47.md), [47-066](../capitulos/47.md), [47-068](../capitulos/47.md), [47-071](../capitulos/47.md), [47-078](../capitulos/47.md), [47-089](../capitulos/47.md), [50-001](../capitulos/50.md), [50-007](../capitulos/50.md), [50-008](../capitulos/50.md), [50-009](../capitulos/50.md), [50-010](../capitulos/50.md), [50-011](../capitulos/50.md), [50-014](../capitulos/50.md), [50-022](../capitulos/50.md), [50-027](../capitulos/50.md), [50-030](../capitulos/50.md), [50-035](../capitulos/50.md), [50-036](../capitulos/50.md), [50-038](../capitulos/50.md), [50-042](../capitulos/50.md), [50-047](../capitulos/50.md), [50-051](../capitulos/50.md), [50-052](../capitulos/50.md), [50-055](../capitulos/50.md), [50-056](../capitulos/50.md), [50-060](../capitulos/50.md), [50-061](../capitulos/50.md), [50-065](../capitulos/50.md), [50-069](../capitulos/50.md), [50-074](../capitulos/50.md), [50-084](../capitulos/50.md), [50-087](../capitulos/50.md), [50-094](../capitulos/50.md), [53-002](../capitulos/53.md), [53-017](../capitulos/53.md), [53-050](../capitulos/53.md), [53-054](../capitulos/53.md), [53-071](../capitulos/53.md), [53-079](../capitulos/53.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Un viajero de las aguas profundas
 
@@ -67,6 +67,18 @@ Fuentes: [47-066 · Chopito abofetea a Tesara y cuestiona su alarma](../capitulo
 Tentacol acompaña a los recolectores, intenta explicar a Oghma qué ha tocado y pelea envuelto en oscuridad. Una liana consigue apresarlo. Se libera y su tentáculo amortigua un golpe que recibe la anciana. Más tarde prueba la corteza con la daga y solo obtiene líquido negro. Tras el reparto de la recompensa, él y Chopito regresan al lago.
 
 Fuentes: [50-027 · Tortas adquiere una cola prensil y Tentacol, savia curativa](../capitulos/50.md) · 00:37:02.480 · [50-035 · Oghma mete la mano en la secreción](../capitulos/50.md) · 00:49:30.680 · [50-042 · Tentacol oscurece su silueta y congela una hoja](../capitulos/50.md) · 01:00:28.400 · [50-051 · Las lianas alcanzan a Tentacol pese a la oscuridad](../capitulos/50.md) · 01:18:34.480 · [50-052 · Tentacol incapacita a la liana y se suelta](../capitulos/50.md) · 01:20:34.280 · [50-060 · El golpe despierta a Oghma y el tentáculo amortigua el daño](../capitulos/50.md) · 01:36:03.360 · [50-074 · El corte de Tentacol en la corteza rezuma el mismo líquido oscuro](../capitulos/50.md) · 01:59:28.679 · [50-094 · Tentacol y Chopito regresan al agua; Tortas, a la roca](../capitulos/50.md) · 02:24:31.760.
+
+### Un discípulo sin instrucciones
+
+Chopito lleva horas fuera y Tentacol sale a buscarlo. Para convencer al recién conocido Eldrath de las bondades de su maestro, le habla de los súbditos que algún día tendrá bajo el agua. Acaba siguiendo al elfo hasta un campo donde su maestro, subido a la cabeza de Tryel, le anuncia una prueba para ganar sus poderes. Tentacol aguanta el aleteo abrazado a Eldrath y tantea las paredes del laberinto con sonidos hasta que Tryel impone silencio. Entonces se sujeta la cuerda a la cintura y sale al norte con sus compañeros.
+
+Fuentes: [53-002 · Tentacol sopesa el poder del dragón](../capitulos/53.md) · 00:01:03.760 · [53-013 · Tentacol sale sin órdenes de Chopito](../capitulos/53.md) · 00:16:32.560 · [53-014 · Un patrón al que le faltan súbditos](../capitulos/53.md) · 00:18:08.760 · [53-017 · Tryel sale de la maleza con Chopito en la cabeza](../capitulos/53.md) · 00:25:25.799 · [53-018 · Los dos desaparecidos invitan al grupo a probar su obra](../capitulos/53.md) · 00:27:15.640 · [53-036 · La cadena de la kusarigama sirve de amarre](../capitulos/53.md) · 00:59:46.680 · [53-038 · El aterrizaje de Tentacol](../capitulos/53.md) · 01:02:05.079 · [53-050 · Una avanzada y una retaguardia entre paredes](../capitulos/53.md) · 01:21:42.840 · [53-051 · Tryel hace callar el laberinto](../capitulos/53.md) · 01:24:22.360 · [53-053 · De espaldas al olor de la fogata](../capitulos/53.md) · 01:27:25.480 · [53-054 · El eco y la cuerda llevan al grupo al norte](../capitulos/53.md) · 01:28:13.199.
+
+### De las sombras al agua
+
+Las sombras de Moil le dan a Tentacol un instante para lanzar el frío de un tentáculo contra uno de los wyverns. El aguijón deshace su concentración. Aún logra derribar a uno con dos descargas antes de que un mordisco lo deje fuera de combate. Recobra el sentido gracias a Tryel y oye la nota que le pone Chopito en acuano. Se está secando. Oghma le echa agua y después envía su eco a sostenerlo en el último trecho hasta el lago.
+
+Fuentes: [53-062 · El frío de un tentáculo alcanza a la bestia](../capitulos/53.md) · 01:42:02.840 · [53-063 · La cola rompe la concentración de Tentacol](../capitulos/53.md) · 01:43:35.119 · [53-068 · Tentacol derriba a uno y cae al retirarse](../capitulos/53.md) · 01:51:48.000 · [53-071 · Palabras de curación para Tentacol y Tesara](../capitulos/53.md) · 02:00:47.199 · [53-075 · Chopito pone su propia nota en acuano](../capitulos/53.md) · 02:06:45.880 · [53-077 · Tentacol pide llegar al agua](../capitulos/53.md) · 02:09:36.679 · [53-079 · Un apoyo hasta el lago](../capitulos/53.md) · 02:11:40.760.
 
 ## Registros y evidencias
 
@@ -1109,3 +1121,363 @@ Tipo: `hecho_confirmado`.
 La última escena abandona la mesa de Angelique. En el lago cercano a Iktan, Chopito y Tentacol vuelven a meterse en el agua. En la zona que había destrozado un antiguo dragón, Tortas sube a su roca y medita sobre su próximo entrenamiento. Con esas dos imágenes se despide la sesión.
 
 La imagen no bautiza el lago, no identifica al dragón antiguo ni atribuye un nuevo poder a la roca.
+
+## [53-002 · Tentacol sopesa el poder del dragón](../capitulos/53.md) · 00:01:03.760
+
+Tipo: `declaracion_personaje`.
+
+Tentacol cuenta que ha estado maquinando con Chopito cómo ganar poder en Iktan y derrotar al dragón. Que la criatura necesite ayuda para entrar en la ciudad le hace dudar del poder que presume tener.
+
+Es la conclusión de Tentacol sobre su adversario.
+
+## [53-013 · Tentacol sale sin órdenes de Chopito](../capitulos/53.md) · 00:16:32.560
+
+Tipo: `hecho_confirmado`.
+
+Chopito lleva horas desaparecido y no ha dejado una nota. Tentacol imagina que su maestro le encomendaría ganar súbditos y se acerca al grupo al reconocer a Oghma y Tessa.
+
+La instrucción procede de una conversación imaginaria de Tentacol.
+
+## [53-014 · Un patrón al que le faltan súbditos](../capitulos/53.md) · 00:18:08.760
+
+Tipo: `declaracion_personaje`.
+
+Tentacol, que dice vivir cerca de Perlasal, acepta ayudar a Eldrath y presenta a Chopito como su patrón y una futura deidad submarina. Tessa le susurra al elfo que sospecha de una secta. Eldrath sigue la corriente a Tentacol y apela al interés que tendría para el pulpo recobrar a Tryel.
+
+La supuesta deidad es una aspiración de Tentacol. El comentario sobre la secta es privado entre Tessa y Eldrath.
+
+## [53-016 · Huellas de ida y vuelta](../capitulos/53.md) · 00:23:03.600
+
+Tipo: `hecho_confirmado`.
+
+Eldrath busca las botas de su hermana en la tierra sin vegetación de las ruinas. Reconoce pisadas marcadas tanto hacia el norte como hacia el sur, se las enseña a sus compañeros y opta por seguir hacia el norte.
+
+El sentido de las pisadas permite reconstruir idas y vueltas, sin revelar aún su propósito.
+
+## [53-017 · Tryel sale de la maleza con Chopito en la cabeza](../capitulos/53.md) · 00:25:25.799
+
+Tipo: `hecho_confirmado`.
+
+Al norte aparece Tryel con Chopito pegado a la cabeza. Oghma achucha al pulpo, que recibe sus caricias hablando en aquan. Eldrath ve a su hermana despeinada, con las manos sucias y un corte en la cara.
+
+La broma de que el pulpo le come la mente no describe un efecto observado.
+
+## [53-018 · Los dos desaparecidos invitan al grupo a probar su obra](../capitulos/53.md) · 00:27:15.640
+
+Tipo: `declaracion_personaje`.
+
+Tryel explica que ha preparado algo con ayuda de Chopito y los invita a participar. El pulpo lo presenta ante Tentacol como una de las pruebas necesarias para obtener sus poderes.
+
+Chopito formula su propia explicación sobre los poderes de su discípula.
+
+## [53-019 · Un ring en la linde de Iktan](../capitulos/53.md) · 00:28:50.640
+
+Tipo: `hecho_confirmado`.
+
+Dentro de los límites de Iktan, Tryel lleva al grupo ante unas empalizadas rudimentarias que cercan un campo. Hay un tope de cajas y barriles en un extremo. La elfa dice que ella y Chopito lo han preparado para enseñarles a luchar contra los dragones.
+
+El grupo va a ensayar en el ring; no se ha acordado atraer allí al dragón.
+
+## [53-020 · Cada cual ocupa su puesto](../capitulos/53.md) · 00:30:34.799
+
+Tipo: `hecho_confirmado`.
+
+Oghma deja el carro libre para Chopito y Tryel se coloca detrás del pulpo. Pide a los viajeros que pasen al otro lado de la valla, se distribuyan por el campo y se dispongan a evitar el aliento del dragón.
+
+Tryel está explicando el ejercicio que van a representar.
+
+## [53-021 · El embudo de Chopito alcanza a Oghma](../capitulos/53.md) · 00:32:49.000
+
+Tipo: `hecho_confirmado`.
+
+Tryel cuenta hasta cinco y pone un embudo delante de Chopito para que barra el campo de lado a lado con tinta. Tentacol, Eldrath y Tessa la evitan. A Oghma la mancha y recurre a la prestidigitación para limpiarse.
+
+El chorro horizontal imita el aliento de un dragón.
+
+## [53-022 · Si uno falla, fallan todos](../capitulos/53.md) · 00:35:04.160
+
+Tipo: `declaracion_personaje`.
+
+Tryel exige que los participantes se ayuden y dispone que el fallo de uno contará contra todo el grupo. Tessa se queda con Oghma y se prepara para moverse más deprisa. Tentacol intenta calcular por dónde pasará la tinta y Eldrath saca una varita.
+
+Es la nueva regla del entrenamiento.
+
+## [53-024 · Eldrath tapona el embudo](../capitulos/53.md) · 00:38:57.400
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lanza una sustancia pegajosa mientras funciona el aspersor. Queda atascada en el embudo, que se hincha y revienta. La tinta cae sobre Tentacol, Eldrath la esquiva y el estallido impide que el chorro alcance a los demás. Tryel le reprocha a su hermano que haya roto el aparato.
+
+Hay confusión con las etiquetas del blanco durante la tirada. El resultado que describe el director es el tapón y la explosión.
+
+## [53-025 · La última descarga cae como lluvia](../capitulos/53.md) · 00:40:43.880
+
+Tipo: `hecho_confirmado`.
+
+Tentacol propone lanzar la tinta al aire con un artefacto de prestidigitación y se prepara un paraguas. En la nueva descarga se cubre, Eldrath esquiva la lluvia y Tessa ayuda a apartar a Oghma. Todos logran librarse. Tryel celebra la colaboración y se la pide expresamente a su hermano.
+
+El resultado comprueba la coordinación en el ensayo, aún sin enfrentamiento real con el dragón.
+
+## [53-026 · La árbitra anuncia la prueba del coletazo](../capitulos/53.md) · 00:43:06.480
+
+Tipo: `hecho_confirmado`.
+
+Tryel responde que su puesto es el de árbitra y conduce al grupo a un recinto circular con cajas en el borde, un mástil y una gran bola. Coloca a Chopito en el centro y explica que el segundo ejercicio consiste en evitar el golpe de la cola de un dragón.
+
+La explicación describe el peligro que imita la segunda prueba.
+
+## [53-029 · Agacharse, resbalar o quedarse junto al borde](../capitulos/53.md) · 00:47:28.960
+
+Tipo: `hecho_confirmado`.
+
+Tessa se agacha en la trayectoria de la cuerda. Eldrath saca aceite de su equipo de bromas para deslizarse. Tentacol se va al exterior del ruedo, esperando que la cuerda se enrolle en el mástil y pierda alcance.
+
+El director aclara que salir de los límites descalifica. La previsión sobre cómo se enrollará la cuerda es de Tentacol.
+
+## [53-030 · La primera pasada se salva por poco](../capitulos/53.md) · 00:49:07.280
+
+Tipo: `hecho_confirmado`.
+
+Oghma interviene para debilitar el esfuerzo de Chopito y se aparta en el último instante. Los cuatro esquivan la bola, que llega a rozar a Tentacol en el límite del terreno.
+
+La acción de Oghma merma la fuerza del barrido. Los subtítulos no dan nombre inequívoco a la habilidad.
+
+## [53-031 · Ocho tentáculos para la segunda vuelta](../capitulos/53.md) · 00:51:10.440
+
+Tipo: `hecho_confirmado`.
+
+Chopito pide a Tentacol que utilice una cuerda elástica. Se propone aprovechar sus ocho tentáculos para hacer girar la bola con efecto.
+
+Es una modificación de la misma prueba del coletazo.
+
+## [53-033 · Los polvos acaban sobre quienes los lanzan](../capitulos/53.md) · 00:53:55.480
+
+Tipo: `hecho_confirmado`.
+
+Eldrath y Tessa se estorban y acaban cubiertos de los polvos destinados a Chopito. La cuerda los golpea y ambos caen. Oghma la mueve con telequinesis y la bola pasa de largo a su lado. Tentacol se había tendido en el suelo y el barrido alcanza también su posición.
+
+El narrador establece que solo Oghma evita la caída. En el giro final, el subtítulo vuelve a decir «tesa» tras describir a Tentacol tendido.
+
+## [53-035 · Las lonas imitarán las alas](../capitulos/53.md) · 00:57:24.200
+
+Tipo: `hecho_confirmado`.
+
+Tryel lleva al grupo a una zona más pequeña con rocas y grandes lonas. Quiere que aprendan a soportar el viento de un aleteo. Tentacol enrolla una cuerda alrededor de Chopito y lo hace girar como una peonza para que sus tentáculos agiten el aire.
+
+La corriente está preparada por quienes dirigen la prueba.
+
+## [53-036 · La cadena de la kusarigama sirve de amarre](../capitulos/53.md) · 00:59:46.680
+
+Tipo: `hecho_confirmado`.
+
+Los participantes buscan cómo sujetarse. Eldrath rodea una roca con la cadena de su kusarigama y se ata a ella, Tentacol se abraza al elfo y Oghma elige otra piedra.
+
+El primer comentario también propone ocultarse detrás de una roca, sin nombrar a quien habla.
+
+## [53-037 · Un pergamino refuerza el vendaval](../capitulos/53.md) · 01:00:27.640
+
+Tipo: `hecho_confirmado`.
+
+Las telas empiezan a moverse cuando gira Chopito. Tryel saca otro pergamino y recita un empujón de viento. Los pies de Eldrath se levantan y a Oghma casi le despegan los talones del suelo. Todos consiguen seguir agarrados hasta que el pulpo se detiene y las lonas vuelven a caer.
+
+El equipo supera esta ráfaga del entrenamiento.
+
+## [53-038 · El aterrizaje de Tentacol](../capitulos/53.md) · 01:02:05.079
+
+Tipo: `hecho_confirmado`.
+
+Tentacol cae sobre Eldrath, que protesta bajo su peso. Se disculpa por haber aplastado a quien llama futuro súbdito de su dios. El elfo rechaza el título.
+
+La pretensión de Tentacol no constituye juramento o vasallaje del elfo.
+
+## [53-039 · Tryel aprueba el ejercicio y Chopito acaba mareado](../capitulos/53.md) · 01:02:42.359
+
+Tipo: `hecho_confirmado`.
+
+Tryel los aplaude y explica que lo que deben hacer ante el aleteo es aferrarse a algo para no caer. Chopito termina vomitando tinta junto a un poste. Aún quedan dos pruebas y la final.
+
+La valoración corresponde a la prueba practicada con las lonas.
+
+## [53-042 · El primer lanzamiento se queda vacío](../capitulos/53.md) · 01:07:55.240
+
+Tipo: `hecho_confirmado`.
+
+Tessa prepara su látigo para retirar a la oveja y Eldrath quiere quitarle a Chopito el apetito con veneno y moco pegajoso. Tryel ve venir a su hermano y se gira, pero una mano de mago levanta a Chopito en el instante en que ella va a arrojarlo. La elfa reconoce que pensaba apuntar a otra oveja. El pulpo le pide que también ellos se coordinen.
+
+La transcripción identifica varias maniobras propuestas, entre ellas alterar el sabor de la oveja, sin identificar de forma inequívoca al lanzador de la mano de mago.
+
+## [53-043 · El grupo oye la voz de Eldrath](../capitulos/53.md) · 01:10:50.400
+
+Tipo: `hecho_confirmado`.
+
+Eldrath establece comunicación mental con los otros tres participantes. Les pide que se coordinen y propone ocultar la oveja que vayan a atacar. Alguien del grupo se ofrece a encargarse de que Tryel no haga el lanzamiento.
+
+La dirección fija en tres el número de interlocutores en esta ocasión.
+
+## [53-044 · La ronda de la araña](../capitulos/53.md) · 01:12:40.320
+
+Tipo: `hecho_confirmado`.
+
+Un aviso de que lleva una araña encima deja quieta a Tryel con Chopito. Le quitan al pulpo antes de que pueda arrojarlo. Al cabo de un minuto Tryel tacha el recurso de trampa y Chopito alega que, sin lanzamiento, la ronda ni siquiera ha empezado.
+
+No se describe que haya una araña real.
+
+## [53-045 · Tinta y humo para seguir al pulpo invisible](../capitulos/53.md) · 01:13:37.719
+
+Tipo: `hecho_confirmado`.
+
+Chopito se vuelve invisible para el último intento. Tessa quiere disparar a su bolsa de pólvora en el aire para que el humo revele la estela. Oghma prepara un chorro de tinta y Tentacol se queda listo para apartar a una oveja si percibe a su maestro cerca.
+
+Son los recursos que cada cual se prepara a utilizar. El humo no les garantiza localizar al pulpo.
+
+## [53-046 · Tryel ve dentro de la oscuridad de su hermano](../capitulos/53.md) · 01:16:10.159
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lanza un globo de oscuridad a su hermana. Tryel ve en la oscuridad mágica y conserva a Chopito entre las manos. Sus adversarios dejan de ver a ambos. Oghma lanza la tinta a ciegas y Tessa prepara el humo mientras Tentacol intenta proteger a la oveja.
+
+La invisibilidad de Chopito y el globo de oscuridad son dos efectos distintos.
+
+## [53-047 · El pulpo aterriza en la cara de Eldrath](../capitulos/53.md) · 01:17:00.120
+
+Tipo: `hecho_confirmado`.
+
+Chopito cruza la oscuridad salpicado de tinta y se estampa en la cara de Eldrath. Él mismo le había propuesto a Tryel este castigo por sus trampas. Eldrath trata de desprenderse de sus tentáculos y Tessa se cae de la risa. Tryel señala los planes de los otros tres para recordarle a su hermano por qué había que coordinarse. Se despide de la oveja a la que llama Naór.
+
+El blanco efectivo es Eldrath. Tryel pasa a la penúltima prueba sin que se relate la muerte de una oveja.
+
+## [53-048 · La prueba de perder al dragón de vista](../capitulos/53.md) · 01:19:20.159
+
+Tipo: `declaracion_personaje`.
+
+Tryel les cubre los ojos y los conduce de la mano. Explica que un dragón en vuelo puede hallarse fuera de su campo visual. Chopito recuerda a un dragón oloroso que los observaba cuando ellos no podían verlo y afirma que no podía entrar en la ciudad.
+
+El recuerdo es de Chopito. Su comentario no demuestra cómo opera la protección de la ciudad ni muestra al dragón en esta prueba.
+
+## [53-050 · Una avanzada y una retaguardia entre paredes](../capitulos/53.md) · 01:21:42.840
+
+Tipo: `hecho_confirmado`.
+
+Eldrath se comunica con el grupo. Consideran seguir una pared con un tentáculo y avisarse de los giros. Pide a Tessa que vaya en cabeza y se reserva la retaguardia por si Tryel interviene. Tentacol usa prestidigitación para hacer sonar las paredes. Él y Eldrath consiguen guiar los primeros pasos del grupo.
+
+Oghma declara confianza en la espada y su patrón. La dirección atribuye este avance al oído de Eldrath y Tentacol.
+
+## [53-051 · Tryel hace callar el laberinto](../capitulos/53.md) · 01:24:22.360
+
+Tipo: `hecho_confirmado`.
+
+Al ver que avanzan, Tryel saca un papel y lanza silencio. Tentacol golpea sin obtener un eco audible y todos dejan de oír incluso sus pasos. Eldrath todavía logra preguntar en sus cabezas si les sucede lo mismo. Tentacol intenta conectar con su maestro y recibe una sucesión de maullidos.
+
+El silencio afecta al sonido. El diálogo mental de Eldrath sigue funcionando en la escena.
+
+## [53-052 · Una mirada al norte y una cuerda a tientas](../capitulos/53.md) · 01:25:27.760
+
+Tipo: `hecho_confirmado`.
+
+Oghma sube su eco a una pared, se intercambia con él para mirar con disimulo y distingue la salida hacia el norte. Se plantea seguir la pared en dirección contraria al olor del humo de la fogata. Tessa busca a sus compañeros al tacto para pasarles su cuerda. Todos empiezan a notarla entre las manos.
+
+El norte orienta en el laberinto del ejercicio. Los subtítulos no identifican por nombre a quien propone orientarse por el humo.
+
+## [53-053 · De espaldas al olor de la fogata](../capitulos/53.md) · 01:27:25.480
+
+Tipo: `hecho_confirmado`.
+
+A través del enlace mental Eldrath propone buscar el norte en sentido contrario al olor. Tentacol se ata la cuerda y extiende otro tentáculo detrás de sí para alcanzar a quien pueda seguirlo.
+
+Tentacol trata de encontrar a alguien a sus espaldas. No se dice que lo consiga.
+
+## [53-054 · El eco y la cuerda llevan al grupo al norte](../capitulos/53.md) · 01:28:13.199
+
+Tipo: `hecho_confirmado`.
+
+Oghma levanta el eco y lo manda hacia la salida. Los compañeros siguen el rastro que lleva Eldrath con la cuerda y perciben el paso del eco sobre ellos. Salen del humo por el norte y vuelven a ver.
+
+El humo oculta lo que los rodea; los personajes perciben movimiento por encima.
+
+## [53-056 · La aldea ayuda a preparar el ring](../capitulos/53.md) · 01:30:56.400
+
+Tipo: `declaracion_personaje`.
+
+Tryel dice que los aldeanos la ayudaron a preparar el cercado y a capturar al dinosaurio. Quería que el grupo practicara cómo esquivar una cola grande y cómo protegerse unos a otros. Había pedido a Tentacol que los impregnase de olor a hierba.
+
+Tryel cuenta lo que encargó sobre el olor; no se describe aquí que Tentacol lo aplique.
+
+## [53-062 · El frío de un tentáculo alcanza a la bestia](../capitulos/53.md) · 01:42:02.840
+
+Tipo: `hecho_confirmado`.
+
+Tentacol se envuelve en las sombras de Moil e invoca un tentáculo que hiere con frío a un wyvern. El movimiento de la bestia se reduce y la oscuridad impide distinguir la silueta de Tentacol.
+
+La oscuridad oculta la silueta, pero aún se advierte que hay algo en ese lugar.
+
+## [53-063 · La cola rompe la concentración de Tentacol](../capitulos/53.md) · 01:43:35.119
+
+Tipo: `hecho_confirmado`.
+
+El segundo wyvern corre con las alas levantadas y falla el primer ataque en la oscuridad. Se gira, clava su cola envenenada a Tentacol y lo hace perder la concentración que mantenía las sombras.
+
+El tentáculo y el conjuro de sombras tienen distinta duración.
+
+## [53-065 · El eco golpea y Oghma aparta a Tesara](../capitulos/53.md) · 01:46:17.840
+
+Tipo: `hecho_confirmado`.
+
+Oghma acerca el eco para asestar una serie de golpes de espada. Después desplaza mediante telequinesis a Tesara, ya debilitada, y busca dejarla detrás del tentáculo.
+
+El desplazamiento no pone a Tesara fuera del alcance del wyvern en su siguiente carrera.
+
+## [53-068 · Tentacol derriba a uno y cae al retirarse](../capitulos/53.md) · 01:51:48.000
+
+Tipo: `hecho_confirmado`.
+
+Tentacol maldice a uno de los wyverns y lo alcanza dos veces con sus descargas. El primer impacto lo desplaza; el segundo lo echa al suelo. Cuando Tentacol intenta retirarse, un mordisco lo deja también fuera de combate. Su tentáculo permanece mientras él carece de acciones.
+
+La permanencia del tentáculo se aclara en la mesa.
+
+## [53-070 · Tryel y el nuevo eco contienen la última carga](../capitulos/53.md) · 01:56:12.719
+
+Tipo: `hecho_confirmado`.
+
+Oghma invoca un eco con aspecto de mediana y falla al intentar golpear con él. Tryel lanza una serie de ataques y patadas. La bestia intenta morder a la figura que tiene al lado y corre hacia Oghma. Algo la pincha en mitad de la carrera; los viajeros quedan libres para socorrer a sus compañeros.
+
+La caída del ruido de la lucha está clara, pero la frase del último golpe queda incompleta en los subtítulos. No se asigna su autoría.
+
+## [53-071 · Palabras de curación para Tentacol y Tesara](../capitulos/53.md) · 02:00:47.199
+
+Tipo: `hecho_confirmado`.
+
+Tryel ve a Eldrath y a Oghma acudir a los heridos. Con palabras de curación levanta a Tentacol y a Tesara. Tesara tose y escupe sangre. Oghma le da una poción y le agradece que recibiera en su lugar el aguijonazo.
+
+Recuperan el sentido; a Tesara aún le duelen y arden las heridas.
+
+## [53-072 · Tryel discute con Eldrath sobre el resultado](../capitulos/53.md) · 02:02:41.239
+
+Tipo: `declaracion_personaje`.
+
+Tryel opina que los heridos se expusieron por no combatir en grupo. Oghma responde que todos la defendieron. Se reprochan las posiciones que escogieron y Tryel le explica a Eldrath que la idea era llegar al encuentro con el dragón teniendo un plan.
+
+El desacuerdo es entre los participantes; que Oghma saliera ilesa no implica que todos se protegieran bien.
+
+## [53-075 · Chopito pone su propia nota en acuano](../capitulos/53.md) · 02:06:45.880
+
+Tipo: `declaracion_personaje`.
+
+Chopito da un cinco sobre diez y le reprocha a Tentacol no haber esquivado el coletazo. Recuerda que le habían pedido trabajar en equipo y señala a Eldrath, a quien dice haber dejado tinta al besarlo. Tryel asiente sin entender el discurso y ayuda a Tentacol a levantarse.
+
+El juicio está en acuano. La dirección especifica que Tryel no comprende las palabras.
+
+## [53-077 · Tentacol pide llegar al agua](../capitulos/53.md) · 02:09:36.679
+
+Tipo: `hecho_confirmado`.
+
+Tentacol dice que necesita volver a Perlasal porque se está secando. Oghma le ofrece un chorrito de agua con magia y él insiste en que, como mínimo, necesita sumergirse cuanto antes en el lago de Iktan.
+
+En esta jornada Tentacol llega al lago de Iktan. No se representa el regreso a Perlasal.
+
+## [53-079 · Un apoyo hasta el lago](../capitulos/53.md) · 02:11:40.760
+
+Tipo: `hecho_confirmado`.
+
+Tentacol se dirige al lago y Oghma envía a su eco para que le sirva de apoyo. Ella se queda cerca de la ventana, mirándolo, mientras Tryel se sienta a explicarle cómo montó las vallas. El eco ayuda a Tentacol a entrar en el agua.
+
+El eco acompaña físicamente a Tentacol mientras Oghma permanece junto a la ventana.

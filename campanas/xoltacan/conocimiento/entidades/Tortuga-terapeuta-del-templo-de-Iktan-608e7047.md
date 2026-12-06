@@ -12,7 +12,7 @@ Base para revisar equivalencia: [48-018](../capitulos/48.md), [48-019](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Respirar antes de salir
 

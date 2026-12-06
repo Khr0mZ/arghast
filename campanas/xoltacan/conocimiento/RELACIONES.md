@@ -1,5 +1,17 @@
 # Relaciones documentadas
 
+## Ilikar y Zelatros se devuelven un rescate
+
+Ilikar recibe con la lanza al desconocido de escamas azules que surge de la maleza. Eldrath tiene que explicarle que es un dracónido antes de que baje el arma. En el estanque, cuando a Zelatros apenas le asoma la cola de alosaurio por la boca de una planta, Ilikar mete el arma entre sus fauces para abrirlas. Poco después es el goliat quien desaparece bajo las raíces. El alosaurio muerde el apéndice y tira de las piernas de Ilikar hasta sacarlo. [El encuentro en el camino](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=2423s) · [Ilikar abre las fauces](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=5289s) · [Zelatros devuelve el favor](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=6537s).
+
+En Iktan, Eldrath recomienda a Zelatros por lo que sabe de plantas. Walulu le tiende la mano y lo lleva a conocer a Froger. El alquimista quiere que demuestre sus conocimientos ante un mostrador lleno de especímenes. En septiembre menciona a un nuevo ayudante dracónido azul al contar por qué cuesta encontrar unos viales en su tienda. [La presentación](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=9220s) · [El ayudante de la tienda](https://discord.com/channels/946724148628041748/1504602363728756846/1552614597712678965).
+
+## Tessa se interpone por Oghma
+
+La primera vez que se sientan juntas, Oghma lleva una cerveza y Tessa tiene la mesa tan llena de papeles que la toma por la tabernera. Horas después, al ver que un wyvern apunta a Oghma con la cola, Tessa se cruza en su camino. Oghma le da una poción en cuanto Tryel consigue que recobre el sentido. A Tryel, que les reprocha su poca coordinación, le recuerda que Tessa acaba de salvarle la vida. También es Oghma quien pide a Eldrath que reconozca las horas de trabajo que ha dedicado su hermana al entrenamiento. [La conversación y el combate](capitulos/53.md).
+
+El 3 de septiembre Oghma vuelve a buscar a Tessa al templo de Walulu. Al encontrarla dormida, le habla al oído y deja una nota ofreciéndole ayuda. El despertar de Tessa llega el 10 de septiembre, tras una pesadilla. Cuando vuelve a hablar con Eldrath el 23, caminan juntos hacia el templo y él le pregunta cómo sigue desde que la atendió Walulu. [La visita y la nota](rol_escrito/escenas/x-1545189463263551569.md) · [La pesadilla de Tessa](rol_escrito/escenas/x-1547451605174063194.md) · [El paseo con Eldrath](rol_escrito/escenas/x-1552369078063202355.md).
+
 ## Del entrenamiento junto al lago a la pesca
 
 Naór pasa de buscarle desayuno a Ilikar a conseguirle el remedio de Walulu. Al encontrarse con los plasmoides no logra terminar la frase con que iba a presentarlo. En el combate vuelve a las piedras con las que practicaron y, después, juega a prolongar los cuidados del goliat aunque Glob ya le ha cerrado las heridas. Ilikar acaba dando a Glob la fruta que Naór quería compartir con él. La conversación continúa en el rol escrito, cuando es Ilikar quien invita a Naór a pescar. [El entrenamiento anterior](rol_escrito/escenas/x-1531236090323669164.md) · [Estampida](capitulos/52.md) · [La pesca posterior](rol_escrito/escenas/x-1537586608071770186.md).

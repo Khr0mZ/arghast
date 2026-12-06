@@ -8,11 +8,11 @@ Pinky/Pinki son variantes editoriales de la druida. No fusionar con su nieta ni 
 
 Etiquetas agrupadas: Pinky; Pinky (grafía provisional); Pinky / Pinki (grafía provisional).
 
-Base para revisar equivalencia: [08-026](../capitulos/08.md), [12-019](../capitulos/12.md), [26-014](../capitulos/26.md), [42-022](../capitulos/42.md), [42-031](../capitulos/42.md), [42-032](../capitulos/42.md), [42-040](../capitulos/42.md), [42-042](../capitulos/42.md), [42-047](../capitulos/42.md), [42-055](../capitulos/42.md), [42-057](../capitulos/42.md), [42-062](../capitulos/42.md), [42-072](../capitulos/42.md).
+Base para revisar equivalencia: [08-026](../capitulos/08.md), [12-019](../capitulos/12.md), [26-014](../capitulos/26.md), [42-022](../capitulos/42.md), [42-031](../capitulos/42.md), [42-032](../capitulos/42.md), [42-040](../capitulos/42.md), [42-042](../capitulos/42.md), [42-047](../capitulos/42.md), [42-055](../capitulos/42.md), [42-057](../capitulos/42.md), [42-062](../capitulos/42.md), [42-072](../capitulos/42.md), [53-041](../capitulos/53.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Plantas, negocios y chocolate
 
@@ -731,3 +731,11 @@ Tipo: `hecho_confirmado`.
 Ante la mirada de los otros tres reyes, Taylor desenfunda una pistola, la coloca en la frente de Bonnie y dispara. La sesión termina en ese momento. En la despedida, el director pide decir adiós a Bonnie, Nox y Pinky y avisa de que la siguiente partida sucederá antes de estos hechos.
 
 La despedida enmarca estas pérdidas, pero el disparo no va seguido de una comprobación médica o escena del cuerpo y Nox no fue encontrado. El aviso temporal no autoriza incorporar conocimientos posteriores a capítulos anteriores.
+
+## [53-041 · Una oveja llamada Pinky](../capitulos/53.md) · 01:06:50.880
+
+Tipo: `hecho_confirmado`.
+
+Tryel explica que un dragón inteligente puede atacar a los allegados para dañar a sus adversarios. Da permiso a Chopito para comer una oveja y el pulpo, en el papel del dragón, alarga los tentáculos hacia la designada con el nombre de Pinky.
+
+Pinky es a quien representa el animal. No se documenta un ataque a la druida.

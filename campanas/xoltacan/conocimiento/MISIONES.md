@@ -270,3 +270,11 @@ Historial de objetivos, resultados y consecuencias por episodio; las fichas post
 - Cap. 52: Encontrar una alternativa a la resina del Gran Árbol Anciano. Glob consigue que el herbívoro le ofrezca saliva. Los plasmoides la llevan a Iktan y Walulu la recoge para preparar un antiveneno. El ensayo del remedio queda pendiente. ([ficha](capitulos/52.md)).
 - Cap. 52: Salir de la estampida. El grupo resiste la carrera de la manada, derriba al tiranosaurio no muerto y se abre paso entre los zombis que llevaba dentro. ([ficha](capitulos/52.md)).
 - Cap. 52: Acoger a los recién llegados. Walulu le encarga a Naór que se ocupe de quienes llegan a Iktan. La chamana recibe a Glob y Lime en el templo. ([ficha](capitulos/52.md)).
+- Cap. 53: Encontrar a Tryel y Chopito. Los dos ausentes han preparado juntos una pista en la linde de Iktan. ([ficha](capitulos/53.md)).
+- Cap. 53: Ensayar maniobras ante el dragón. El grupo se enfrenta a aliento simulado, barridos de cola, aleteo, objetivos vulnerables y un laberinto. La prueba final se interrumpe por la llegada de dos wyverns. ([ficha](capitulos/53.md)).
+- Cap. 53: Proteger a los compañeros y llevar a los heridos a Iktan. Tryel interviene tras la pelea y Eldrath conduce a Tesara al templo. Walulu la examina al término de la partida. ([ficha](capitulos/53.md)).
+- Cap. 53: Investigar el frasco de la cueva. Eldrath pide al alquimista pociones contra ese veneno; su preparación no se representa en esta sesión. ([ficha](capitulos/53.md)).
+- Cap. 54: Ayudar a Walulu a estabilizar a Tesara tras las picaduras de los wyverns. El grupo busca flores en las ruinas de un manantial. Zelatros consigue entregar muestras a Walulu. ([ficha](capitulos/54.md)).
+- Cap. 54: Buscar un ingrediente para las pociones de resistencia al veneno del dragón. Walulu confía en que los pétalos también sirvan para ese encargo. ([ficha](capitulos/54.md)).
+- Cap. 54: Rescatar a los compañeros que han caído en las bocas de las plantas. Ilikar libera a Zelatros y el druida, convertido en alosaurio, acude después al rescate del goliat. ([ficha](capitulos/54.md)).
+- Cap. 54: Aprender a preparar los remedios. Walulu presenta a Zelatros a Froger y el alquimista le encarga clasificar plantas para poner a prueba sus conocimientos. ([ficha](capitulos/54.md)).

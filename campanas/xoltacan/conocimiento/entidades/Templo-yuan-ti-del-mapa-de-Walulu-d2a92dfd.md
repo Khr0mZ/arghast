@@ -8,11 +8,11 @@ Nombre editorial descriptivo. No se fusiona con templos previos por iconografía
 
 Etiquetas agrupadas: Templo yuan-ti del mapa de Walulu.
 
-Base para revisar equivalencia: [49-017](../capitulos/49.md), [49-020](../capitulos/49.md), [49-025](../capitulos/49.md), [49-027](../capitulos/49.md), [49-028](../capitulos/49.md), [49-029](../capitulos/49.md), [49-030](../capitulos/49.md), [49-031](../capitulos/49.md), [49-032](../capitulos/49.md), [49-033](../capitulos/49.md), [49-034](../capitulos/49.md), [49-035](../capitulos/49.md), [49-036](../capitulos/49.md), [49-037](../capitulos/49.md), [49-040](../capitulos/49.md), [49-041](../capitulos/49.md), [49-042](../capitulos/49.md), [49-055](../capitulos/49.md), [49-061](../capitulos/49.md), [49-065](../capitulos/49.md), [49-066](../capitulos/49.md), [49-067](../capitulos/49.md), [49-069](../capitulos/49.md), [49-070](../capitulos/49.md), [49-071](../capitulos/49.md), [49-072](../capitulos/49.md), [49-073](../capitulos/49.md), [49-075](../capitulos/49.md), [49-077](../capitulos/49.md), [49-078](../capitulos/49.md), [49-081](../capitulos/49.md), [49-082](../capitulos/49.md), [49-084](../capitulos/49.md), [49-086](../capitulos/49.md), [49-087](../capitulos/49.md), [49-089](../capitulos/49.md), [49-102](../capitulos/49.md), [49-110](../capitulos/49.md), [49-113](../capitulos/49.md).
+Base para revisar equivalencia: [49-017](../capitulos/49.md), [49-020](../capitulos/49.md), [49-025](../capitulos/49.md), [49-027](../capitulos/49.md), [49-028](../capitulos/49.md), [49-029](../capitulos/49.md), [49-030](../capitulos/49.md), [49-031](../capitulos/49.md), [49-032](../capitulos/49.md), [49-033](../capitulos/49.md), [49-034](../capitulos/49.md), [49-035](../capitulos/49.md), [49-036](../capitulos/49.md), [49-037](../capitulos/49.md), [49-040](../capitulos/49.md), [49-041](../capitulos/49.md), [49-042](../capitulos/49.md), [49-055](../capitulos/49.md), [49-061](../capitulos/49.md), [49-065](../capitulos/49.md), [49-066](../capitulos/49.md), [49-067](../capitulos/49.md), [49-069](../capitulos/49.md), [49-070](../capitulos/49.md), [49-071](../capitulos/49.md), [49-072](../capitulos/49.md), [49-073](../capitulos/49.md), [49-075](../capitulos/49.md), [49-077](../capitulos/49.md), [49-078](../capitulos/49.md), [49-081](../capitulos/49.md), [49-082](../capitulos/49.md), [49-084](../capitulos/49.md), [49-086](../capitulos/49.md), [49-087](../capitulos/49.md), [49-089](../capitulos/49.md), [49-102](../capitulos/49.md), [49-110](../capitulos/49.md), [49-113](../capitulos/49.md), [54-001](../capitulos/54.md).
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Una entrada ganada al abandono
 
@@ -587,3 +587,11 @@ Tipo: `hecho_confirmado`.
 Los compañeros discuten todavía sobre la posibilidad de que se levanten más muertos, pero finalmente abandonan el templo yuan-ti perdido entre la jungla. La inscripción queda en manos de Patata y se dirigen hacia Iktan para descansar.
 
 Se narra la salida y el rumbo a Iktan, no una llegada, una hora de descanso completada o una entrega a Walulu. No se destruye el templo ni se garantiza que no haya más criaturas.
+
+## [54-001 · Eleanor intenta conocer la organización de Iktan](../capitulos/54.md) · 00:00:18.000
+
+Tipo: `declaracion_personaje`.
+
+Tras la visita al templo con Molly, Eleanor dedica sus días a averiguar quién dirige Iktan y a conocer a sus habitantes y comerciantes.
+
+Describe una indagación en curso, sin presentar una lista de autoridades.

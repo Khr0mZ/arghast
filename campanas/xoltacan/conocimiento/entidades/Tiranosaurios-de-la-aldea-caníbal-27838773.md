@@ -12,7 +12,7 @@ Base para revisar equivalencia: [46-032](../capitulos/46.md), [46-033](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Dos depredadores atraídos hacia los viajeros
 

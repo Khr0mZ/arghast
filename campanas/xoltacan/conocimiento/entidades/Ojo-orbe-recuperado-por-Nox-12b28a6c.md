@@ -12,7 +12,7 @@ Base para revisar equivalencia: [28-013](../capitulos/28.md), [28-019](../capitu
 
 ## Origen y recorrido
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Un ojo arrancado durante la huida
 

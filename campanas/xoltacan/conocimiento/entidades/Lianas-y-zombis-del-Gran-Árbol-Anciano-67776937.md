@@ -12,7 +12,7 @@ Base para revisar equivalencia: [50-046](../capitulos/50.md), [50-048](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Lo que queda tras romper el saco
 

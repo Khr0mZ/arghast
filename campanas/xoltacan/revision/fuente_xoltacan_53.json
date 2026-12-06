@@ -1,0 +1,176 @@
+{
+  "capitulo": 53,
+  "id": "U-Hk0phydCw",
+  "title": "D&D Aventuras en Xoltacan - Capítulo 53 - Entrenamiento contra Dragones",
+  "duration": 8081,
+  "channel": "Lichpol",
+  "channel_id": "UCWJ11LdxIuDJpbknXpSPgeg",
+  "webpage_url": "https://www.youtube.com/watch?v=U-Hk0phydCw",
+  "upload_date": "20261206",
+  "recuperado_el": "2026-12-06",
+  "herramienta": "yt-dlp",
+  "version": "2026.08.19",
+  "originales": {
+    "campanas/xoltacan/fuentes/53 - U-Hk0phydCw.es-orig.txt": {
+      "bytes": 145235,
+      "sha256": "f130a0f1f7ecbc91b59f54b933b2ea72b1970f418bc21adc03adb88237b9704d"
+    },
+    "campanas/xoltacan/fuentes/53 - U-Hk0phydCw.es-orig.vtt": {
+      "bytes": 965473,
+      "sha256": "c4fa9b20ffda497036ea8438744770171b3c0808f47c21fc042fb93a2fd79a62"
+    },
+    "campanas/xoltacan/fuentes/53 - U-Hk0phydCw.es.txt": {
+      "bytes": 145235,
+      "sha256": "f130a0f1f7ecbc91b59f54b933b2ea72b1970f418bc21adc03adb88237b9704d"
+    },
+    "campanas/xoltacan/fuentes/53 - U-Hk0phydCw.es.vtt": {
+      "bytes": 965473,
+      "sha256": "c4fa9b20ffda497036ea8438744770171b3c0808f47c21fc042fb93a2fd79a62"
+    },
+    "campanas/xoltacan/fuentes/53 - U-Hk0phydCw.info.json": {
+      "bytes": 553786,
+      "sha256": "d0d6675846bf07535ffe9bfd32b9862196647ab920c5e05af85ff24fa763a8d3"
+    }
+  },
+  "lectura_integral": true,
+  "bloques": [
+    {
+      "bloque": 1,
+      "primera_linea": 1,
+      "ultima_linea": 1062,
+      "primer_segmento": "c000001",
+      "ultimo_segmento": "c002123",
+      "inicio": "00:00:00.240",
+      "fin": "00:45:01.430",
+      "segmentos": 1062,
+      "palabras": 6201,
+      "lectura_completa": true,
+      "evidencias": [
+        "53-001",
+        "53-026"
+      ],
+      "citas_cotejadas": 26,
+      "etapas": 6,
+      "ejemplo_de_cita": {
+        "evidencia": "53-001",
+        "linea": 11,
+        "cue": "c000021",
+        "inicio": "00:00:30.240",
+        "fin": "00:00:32.549",
+        "texto": "pasa dando vueltas por Iktan,"
+      }
+    },
+    {
+      "bloque": 2,
+      "primera_linea": 1063,
+      "ultima_linea": 2123,
+      "primer_segmento": "c002125",
+      "ultimo_segmento": "c004247",
+      "inicio": "00:45:01.440",
+      "fin": "01:27:25.470",
+      "segmentos": 1061,
+      "palabras": 6244,
+      "lectura_completa": true,
+      "evidencias": [
+        "53-027",
+        "53-052"
+      ],
+      "citas_cotejadas": 26,
+      "etapas": 6,
+      "ejemplo_de_cita": {
+        "evidencia": "53-027",
+        "linea": 1084,
+        "cue": "c002167",
+        "inicio": "00:45:54.400",
+        "fin": "00:45:56.670",
+        "texto": "pone con prestigitación unas gafas de"
+      }
+    },
+    {
+      "bloque": 3,
+      "primera_linea": 2124,
+      "ultima_linea": 3184,
+      "primer_segmento": "c004249",
+      "ultimo_segmento": "c006369",
+      "inicio": "01:27:25.480",
+      "fin": "02:14:42.360",
+      "segmentos": 1061,
+      "palabras": 6175,
+      "lectura_completa": true,
+      "evidencias": [
+        "53-053",
+        "53-080"
+      ],
+      "citas_cotejadas": 28,
+      "etapas": 6,
+      "ejemplo_de_cita": {
+        "evidencia": "53-053",
+        "linea": 2129,
+        "cue": "c004259",
+        "inicio": "01:27:37.000",
+        "fin": "01:27:39.189",
+        "texto": "olor parece que viene de la fogata. Voy"
+      }
+    }
+  ],
+  "total_segmentos": 3184,
+  "audio_cotejado": false,
+  "integracion": {
+    "etapas": 18,
+    "evidencias": 80,
+    "fichas_nuevas": 3,
+    "preguntas_previas_cotejadas": 322,
+    "actualizaciones": [
+      "P39-004",
+      "P46-004",
+      "P47-008",
+      "P47-010",
+      "P48-001",
+      "P48-005",
+      "P50-004",
+      "P52-004"
+    ],
+    "preguntas_nuevas": 2,
+    "preguntas_totales": 324,
+    "fichas_con_referencias_del_capitulo": 30,
+    "etapas_nuevas_en_historias_de_entidades": 26
+  },
+  "rol": {
+    "aviso_twitch": "https://discord.com/channels/946724148628041748/946724149131378707/1537882794368180227",
+    "inicio_referencia_utc": "2026-08-14T17:54:11+00:00",
+    "fin_estimado_utc": "2026-08-14T20:08:52+00:00",
+    "escenas": 328,
+    "mensajes_unicos": 6723,
+    "antes": [
+      1,
+      22,
+      13
+    ],
+    "despues": [
+      20,
+      4,
+      6,
+      28,
+      30
+    ],
+    "escena_pesca_antes": "x-1537586608071770186",
+    "escena_pesca_despues": "x-1537935049100632125",
+    "version_comparada": "c2cb26f39929624355475d7af97b775a4ec5086b",
+    "sha256_fuentes_completas": "846426ae91d77be078c90c68fba0860cc5b44034068b049ff3daf02ca656854e",
+    "metodo": "Huella conjunta de todos los mensajes completos, ordenados por ID numérico y serializados con claves ordenadas en JSON UTF-8 sin escapes ASCII ni espacios y LF final por mensaje. Coincide con la edición del capítulo 52. Los límites de sesión usan el aviso y la duración del vídeo."
+  },
+  "verificacion_local": {
+    "fecha": "2026-12-06",
+    "capitulos_revisados": 53,
+    "evidencias_en_archivo": 2058,
+    "entidades_visibles": 261,
+    "preguntas_cotejadas": 324,
+    "originales_vtt_y_txt_integros": 212,
+    "originales_comprobados_con_zip_inicial": 156,
+    "pruebas_unitarias": 103,
+    "comprobaciones_interfaz": 331,
+    "comprobaciones_rol": 183,
+    "contrato_edicion_verificado": true,
+    "vista_previa_verificada": true
+  }
+}

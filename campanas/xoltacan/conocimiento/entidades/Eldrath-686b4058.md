@@ -8,11 +8,11 @@ Yelber el Magnífico es un alias adoptado por Eldrat, no otro personaje. Nombre 
 
 Etiquetas agrupadas: Alias Yelber el Magnífico usado por Eldrat; Eldrat (elfo hermano, grafía provisional); Eldrat.
 
-Base para revisar equivalencia: [14-001](../capitulos/14.md), [31-007](../capitulos/31.md), [47-067](../capitulos/47.md), [47-069](../capitulos/47.md), [47-072](../capitulos/47.md), [47-073](../capitulos/47.md), [47-076](../capitulos/47.md), [47-080](../capitulos/47.md), [47-082](../capitulos/47.md), [47-083](../capitulos/47.md), [47-086](../capitulos/47.md), [48-002](../capitulos/48.md), [48-007](../capitulos/48.md), [48-012](../capitulos/48.md), [48-013](../capitulos/48.md), [48-014](../capitulos/48.md), [48-015](../capitulos/48.md), [48-024](../capitulos/48.md), [48-025](../capitulos/48.md), [48-026](../capitulos/48.md), [48-028](../capitulos/48.md), [48-029](../capitulos/48.md), [48-030](../capitulos/48.md), [48-031](../capitulos/48.md), [48-032](../capitulos/48.md), [48-037](../capitulos/48.md), [48-038](../capitulos/48.md), [48-039](../capitulos/48.md), [48-041](../capitulos/48.md), [48-043](../capitulos/48.md), [48-044](../capitulos/48.md), [48-049](../capitulos/48.md), [48-050](../capitulos/48.md), [48-053](../capitulos/48.md), [48-058](../capitulos/48.md), [48-062](../capitulos/48.md), [48-068](../capitulos/48.md), [48-070](../capitulos/48.md), [48-071](../capitulos/48.md), [48-074](../capitulos/48.md), [48-075](../capitulos/48.md), [48-076](../capitulos/48.md), [48-077](../capitulos/48.md), [48-078](../capitulos/48.md), [48-079](../capitulos/48.md), [48-086](../capitulos/48.md), [48-102](../capitulos/48.md), [48-109](../capitulos/48.md), [48-115](../capitulos/48.md), [48-116](../capitulos/48.md), [48-121](../capitulos/48.md), [48-120](../capitulos/48.md), [48-122](../capitulos/48.md), [48-123](../capitulos/48.md), [48-124](../capitulos/48.md), [48-125](../capitulos/48.md), [48-126](../capitulos/48.md), [48-128](../capitulos/48.md), [50-009](../capitulos/50.md), [50-020](../capitulos/50.md), [50-071](../capitulos/50.md), [50-079](../capitulos/50.md).
+Base para revisar equivalencia: [14-001](../capitulos/14.md), [31-007](../capitulos/31.md), [47-067](../capitulos/47.md), [47-069](../capitulos/47.md), [47-072](../capitulos/47.md), [47-073](../capitulos/47.md), [47-076](../capitulos/47.md), [47-080](../capitulos/47.md), [47-082](../capitulos/47.md), [47-083](../capitulos/47.md), [47-086](../capitulos/47.md), [48-002](../capitulos/48.md), [48-007](../capitulos/48.md), [48-012](../capitulos/48.md), [48-013](../capitulos/48.md), [48-014](../capitulos/48.md), [48-015](../capitulos/48.md), [48-024](../capitulos/48.md), [48-025](../capitulos/48.md), [48-026](../capitulos/48.md), [48-028](../capitulos/48.md), [48-029](../capitulos/48.md), [48-030](../capitulos/48.md), [48-031](../capitulos/48.md), [48-032](../capitulos/48.md), [48-037](../capitulos/48.md), [48-038](../capitulos/48.md), [48-039](../capitulos/48.md), [48-041](../capitulos/48.md), [48-043](../capitulos/48.md), [48-044](../capitulos/48.md), [48-049](../capitulos/48.md), [48-050](../capitulos/48.md), [48-053](../capitulos/48.md), [48-058](../capitulos/48.md), [48-062](../capitulos/48.md), [48-068](../capitulos/48.md), [48-070](../capitulos/48.md), [48-071](../capitulos/48.md), [48-074](../capitulos/48.md), [48-075](../capitulos/48.md), [48-076](../capitulos/48.md), [48-077](../capitulos/48.md), [48-078](../capitulos/48.md), [48-079](../capitulos/48.md), [48-086](../capitulos/48.md), [48-102](../capitulos/48.md), [48-109](../capitulos/48.md), [48-115](../capitulos/48.md), [48-116](../capitulos/48.md), [48-121](../capitulos/48.md), [48-120](../capitulos/48.md), [48-122](../capitulos/48.md), [48-123](../capitulos/48.md), [48-124](../capitulos/48.md), [48-125](../capitulos/48.md), [48-126](../capitulos/48.md), [48-128](../capitulos/48.md), [50-009](../capitulos/50.md), [50-020](../capitulos/50.md), [50-071](../capitulos/50.md), [50-079](../capitulos/50.md), [53-003](../capitulos/53.md), [53-017](../capitulos/53.md), [53-043](../capitulos/53.md), [53-055](../capitulos/53.md), [53-069](../capitulos/53.md), [53-080](../capitulos/53.md), [54-002](../capitulos/54.md), [54-003](../capitulos/54.md), [54-006](../capitulos/54.md), [54-008](../capitulos/54.md), [54-013](../capitulos/54.md), [54-017](../capitulos/54.md), [54-023](../capitulos/54.md), [54-029](../capitulos/54.md), [54-035](../capitulos/54.md), [54-042](../capitulos/54.md), [54-046](../capitulos/54.md), [54-055](../capitulos/54.md), [54-063](../capitulos/54.md), [54-076](../capitulos/54.md), [54-078](../capitulos/54.md), [54-081](../capitulos/54.md), [54-090](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Dos hermanos acostumbrados a sobrevivir juntos
 
@@ -91,6 +91,36 @@ Fuentes: [48-102 · Eldrath dispara con sus dagas y se reposiciona](../capitulos
 Recibe el aviso de Naór sobre la magia tenue e intenta encontrar inscripciones dracónicas, sin éxito. No logra explicar por completo el rastro que desaparece. Sí recoge veneno de una poza en su cantimplora y propone usarlo para futuras pociones contra el dragón verde. Comparte la idea con Tesara y sale de la cueva con los compañeros, sin haber fabricado o probado todavía un remedio.
 
 Fuentes: [48-120 · Naór deja la investigación para recoger a Leo](../capitulos/48.md) · 03:08:22.880 · [48-122 · La sala no contiene las inscripciones que buscan](../capitulos/48.md) · 03:10:26.080 · [48-123 · Tesara detecta el mismo rastro en toda la cámara](../capitulos/48.md) · 03:11:50.560 · [48-124 · El director separa el rastro mágico de las pozas](../capitulos/48.md) · 03:14:10.600 · [48-125 · Eldrath llena su cantimplora de veneno](../capitulos/48.md) · 03:18:45.600 · [48-126 · Tesara recoge una segunda muestra de las pozas](../capitulos/48.md) · 03:19:49.239 · [48-128 · Los compañeros abandonan la cueva heridos](../capitulos/48.md) · 03:21:47.680.
+
+### Un encargo antes de buscar a Tryel
+
+Eldrath entrega al alquimista el veneno que recogió en la cueva y le pide que prepare una defensa contra él. Esa tarde lleva horas sin ver a su hermana. A la búsqueda se suman Tessa, Oghma y Tentacol. En el suelo desnudo, Eldrath reconoce las huellas de las botas de Tryel. La encuentra con un corte en la cara y con Chopito en la cabeza. Han preparado un campo para entrenar a los compañeros.
+
+Fuentes: [53-003 · La muestra de la cueva llega al alquimista](../capitulos/53.md) · 00:02:06.840 · [53-010 · Desde la mañana sin noticias de Tryel](../capitulos/53.md) · 00:10:23.399 · [53-012 · Tessa recoge sus notas y sale con Eldrath](../capitulos/53.md) · 00:14:12.519 · [53-014 · Un patrón al que le faltan súbditos](../capitulos/53.md) · 00:18:08.760 · [53-016 · Huellas de ida y vuelta](../capitulos/53.md) · 00:23:03.600 · [53-017 · Tryel sale de la maleza con Chopito en la cabeza](../capitulos/53.md) · 00:25:25.799 · [53-018 · Los dos desaparecidos invitan al grupo a probar su obra](../capitulos/53.md) · 00:27:15.640.
+
+### Una voz que atraviesa el silencio
+
+Las ocurrencias de Eldrath tienen suerte desigual. Tapona el embudo de tinta, pero los polvos que guarda para Chopito acaban sobre Tessa y sobre él. Cuando envuelve a Tryel en oscuridad, es su propio grupo el que se queda a ciegas. En el laberinto encuentra una manera de ayudar a todos. Sigue hablando en sus cabezas aun después de que Tryel les quite el oído y usa el olor de la fogata para orientarse. A su hermana le sigue pareciendo que podría colaborar más.
+
+Fuentes: [53-024 · Eldrath tapona el embudo](../capitulos/53.md) · 00:38:57.400 · [53-033 · Los polvos acaban sobre quienes los lanzan](../capitulos/53.md) · 00:53:55.480 · [53-043 · El grupo oye la voz de Eldrath](../capitulos/53.md) · 01:10:50.400 · [53-046 · Tryel ve dentro de la oscuridad de su hermano](../capitulos/53.md) · 01:16:10.159 · [53-051 · Tryel hace callar el laberinto](../capitulos/53.md) · 01:24:22.360 · [53-053 · De espaldas al olor de la fogata](../capitulos/53.md) · 01:27:25.480 · [53-054 · El eco y la cuerda llevan al grupo al norte](../capitulos/53.md) · 01:28:13.199 · [53-055 · Tryel le pide más colaboración a su hermano](../capitulos/53.md) · 01:29:33.719.
+
+### Del ruedo al templo
+
+Eldrath propone repartir los blancos y lanza sus dagas contra el wyvern que tiene al alcance. Cuando la cola atraviesa a Tessa, se arrodilla para contener la sangre. El primer intento falla. Después de que Tryel devuelva el sentido a los heridos, consigue frenar la hemorragia el tiempo suficiente para llevar a la exploradora hasta Walulu. Al hablar con Oghma reconoce lo mucho que su hermana trabajó en aquel campo.
+
+Fuentes: [53-059 · Eldrath reparte los blancos desde el enlace mental](../capitulos/53.md) · 01:35:11.760 · [53-064 · Eldrath concentra sus dagas en el wyvern herido](../capitulos/53.md) · 01:44:36.320 · [53-067 · El segundo aguijonazo derriba a Tesara](../capitulos/53.md) · 01:50:33.560 · [53-069 · El wyvern deshace el eco y Eldrath intenta socorrer a Tesara](../capitulos/53.md) · 01:53:49.119 · [53-071 · Palabras de curación para Tentacol y Tesara](../capitulos/53.md) · 02:00:47.199 · [53-073 · Eldrath contiene la hemorragia de Tesara](../capitulos/53.md) · 02:04:27.920 · [53-074 · Oghma defiende el trabajo de Tryel](../capitulos/53.md) · 02:05:42.639 · [53-078 · Los viajeros toman caminos distintos en Iktan](../capitulos/53.md) · 02:10:35.679 · [53-080 · Walulu examina las heridas del aguijón](../capitulos/53.md) · 02:13:06.079.
+
+### Volver al campo y salir por Tesara
+
+Eldrath siguió junto a Tesara mientras Walulu practicaba el ritual, y se preocupa por el dolor que ha visto en su cuerpo. Al reencontrarse con Tryel la felicita por el entrenamiento y la ayuda a mejorarlo. Ensayan con sus armas en el terreno arrasado de Iktan. Más tarde, al saber que la chamana necesita pétalos, reúne a su hermana, al goliat y a la paladina. En la jungla ofrece al herborista Zelatros compartir con él lo que recojan.
+
+Fuentes: [54-002 · Eldrath recuerda el ritual de Walulu](../capitulos/54.md) · 00:01:12.479 · [54-003 · Los hermanos vuelven a trabajar juntos en el campo](../capitulos/54.md) · 00:02:05.399 · [54-006 · Las espadas de Tryel y el colgante de Eldrath](../capitulos/54.md) · 00:04:18.919 · [54-008 · Eldrath gana el duelo e Ilikar paga](../capitulos/54.md) · 00:08:08.800 · [54-013 · Walulu trata a Tesara con magia feérica](../capitulos/54.md) · 00:16:25.959 · [54-017 · Ilikar se apunta a la expedición](../capitulos/54.md) · 00:20:25.919 · [54-023 · Eleanor acepta salir con los viajeros](../capitulos/54.md) · 00:28:56.240 · [54-029 · Zelatros estudia la diversidad de la selva](../capitulos/54.md) · 00:44:36.280.
+
+### Mantener unida la partida
+
+Siguiendo las pisadas de Ilikar localiza el hoyo donde está atrapado. A la entrada de las ruinas pide a sus compañeros que vigilen dónde pisan. Sus dagas ayudan primero a Eleanor y después derriban a la planta que sujeta a Zelatros. Reserva para Ilikar el remate de la segunda. Ya en Iktan propone dividir la cosecha entre las pociones del dragón y el tratamiento de Tesara, y escucha a Walulu cuando le explica que su compañera todavía necesita cuidados.
+
+Fuentes: [54-035 · Eldrath encuentra a Ilikar encajado en un hoyo](../capitulos/54.md) · 00:53:30.119 · [54-042 · La advertencia de Eldrath](../capitulos/54.md) · 01:03:05.319 · [54-046 · Las dagas de Eldrath y el relevo de Ilikar](../capitulos/54.md) · 01:12:03.600 · [54-055 · Eldrath abate la planta que retiene al druida](../capitulos/54.md) · 01:34:05.400 · [54-063 · La daga deja la presa al alcance de Ilikar](../capitulos/54.md) · 01:53:48.360 · [54-076 · Eldrath pide flores para Walulu y para las pociones](../capitulos/54.md) · 02:19:54.000 · [54-078 · Zelatros entrega la muestra en el templo](../capitulos/54.md) · 02:24:00.560 · [54-081 · Tesara aún no se estabiliza](../capitulos/54.md) · 02:27:48.439.
 
 ## Registros y evidencias
 
@@ -1565,3 +1595,811 @@ Tipo: `explicacion_director`.
 En la vuelta a Iktan no perciben que el dragón verde los aceche, aunque Tryel los acompaña. El director recuerda que en encuentros previos demostró sigilo y la capacidad de hacerse invisible. El grupo llega a la ciudad sin sufrir un ataque. Tryel explica que Eldrath guarda su dinero porque suele perderlo.
 
 No sentir al dragón no demuestra su ausencia ni el fin del ultimátum. Lo que hace con el dinero depende del testimonio de Tryel.
+
+## [53-003 · La muestra de la cueva llega al alquimista](../capitulos/53.md) · 00:02:06.840
+
+Tipo: `declaracion_personaje`.
+
+Eldrath ha dejado al alquimista su propio frasco de la expedición a la cueva. Le ha pedido que investigue el contenido para elaborar pociones contra ese veneno concreto, y mientras espera piensa en cómo prepararse contra el dragón.
+
+Eldrath da cuenta del encargo. El alquimista aún está investigando.
+
+## [53-010 · Desde la mañana sin noticias de Tryel](../capitulos/53.md) · 00:10:23.399
+
+Tipo: `hecho_confirmado`.
+
+Ya avanzada la tarde, Eldrath lleva horas sin ver a Tryel. Entra de golpe en la taberna y pregunta a Tessa por su hermana. Recuerda que en una desaparición anterior se marchó sola a la cueva del dragón.
+
+El recuerdo hace temer al elfo otro percance, pero aún ignora adónde ha ido Tryel.
+
+## [53-011 · Oghma se ofrece a ayudar a su nueva amiga](../capitulos/53.md) · 00:12:33.800
+
+Tipo: `declaracion_personaje`.
+
+Oghma le dice a Eldrath que dejaron a su hermana sana y salva y que le enseñaron a disfrazarse. Se ofrece a buscarla, llama a Tryel su nueva mejor amiga y presenta a Tessa como la segunda.
+
+Eldrath discute la utilidad de un disfraz contra los dragones. La amistad es tal como la formula Oghma.
+
+## [53-012 · Tessa recoge sus notas y sale con Eldrath](../capitulos/53.md) · 00:14:12.519
+
+Tipo: `hecho_confirmado`.
+
+Al preguntar por la conexión entre los hermanos, Eldrath explica que no está enlazado de continuo con Tryel. Tessa le recuerda que sus papeles les han permitido averiguar cosas del dragón. Al fin recoge las notas, deja dos cobres y sale con Oghma y el elfo.
+
+La capacidad que menciona Eldrath no funciona aquí como localizador.
+
+## [53-013 · Tentacol sale sin órdenes de Chopito](../capitulos/53.md) · 00:16:32.560
+
+Tipo: `hecho_confirmado`.
+
+Chopito lleva horas desaparecido y no ha dejado una nota. Tentacol imagina que su maestro le encomendaría ganar súbditos y se acerca al grupo al reconocer a Oghma y Tessa.
+
+La instrucción procede de una conversación imaginaria de Tentacol.
+
+## [53-014 · Un patrón al que le faltan súbditos](../capitulos/53.md) · 00:18:08.760
+
+Tipo: `declaracion_personaje`.
+
+Tentacol, que dice vivir cerca de Perlasal, acepta ayudar a Eldrath y presenta a Chopito como su patrón y una futura deidad submarina. Tessa le susurra al elfo que sospecha de una secta. Eldrath sigue la corriente a Tentacol y apela al interés que tendría para el pulpo recobrar a Tryel.
+
+La supuesta deidad es una aspiración de Tentacol. El comentario sobre la secta es privado entre Tessa y Eldrath.
+
+## [53-015 · Un vecino dirige a Eldrath a la zona destrozada](../capitulos/53.md) · 00:21:39.520
+
+Tipo: `declaracion_personaje`.
+
+Un vecino reconoce a Tryel por la descripción de Eldrath. Recuerda que le ayudó con unas cajas y cree haberla visto ese mismo día con Jennifer, hija de Antonia, en la zona destrozada. Advierte que hace horas de ello.
+
+La compañía de Jennifer se menciona con vacilación. No se encuentra ni se interroga a ninguna de las dos mujeres nombradas.
+
+## [53-016 · Huellas de ida y vuelta](../capitulos/53.md) · 00:23:03.600
+
+Tipo: `hecho_confirmado`.
+
+Eldrath busca las botas de su hermana en la tierra sin vegetación de las ruinas. Reconoce pisadas marcadas tanto hacia el norte como hacia el sur, se las enseña a sus compañeros y opta por seguir hacia el norte.
+
+El sentido de las pisadas permite reconstruir idas y vueltas, sin revelar aún su propósito.
+
+## [53-017 · Tryel sale de la maleza con Chopito en la cabeza](../capitulos/53.md) · 00:25:25.799
+
+Tipo: `hecho_confirmado`.
+
+Al norte aparece Tryel con Chopito pegado a la cabeza. Oghma achucha al pulpo, que recibe sus caricias hablando en aquan. Eldrath ve a su hermana despeinada, con las manos sucias y un corte en la cara.
+
+La broma de que el pulpo le come la mente no describe un efecto observado.
+
+## [53-018 · Los dos desaparecidos invitan al grupo a probar su obra](../capitulos/53.md) · 00:27:15.640
+
+Tipo: `declaracion_personaje`.
+
+Tryel explica que ha preparado algo con ayuda de Chopito y los invita a participar. El pulpo lo presenta ante Tentacol como una de las pruebas necesarias para obtener sus poderes.
+
+Chopito formula su propia explicación sobre los poderes de su discípula.
+
+## [53-019 · Un ring en la linde de Iktan](../capitulos/53.md) · 00:28:50.640
+
+Tipo: `hecho_confirmado`.
+
+Dentro de los límites de Iktan, Tryel lleva al grupo ante unas empalizadas rudimentarias que cercan un campo. Hay un tope de cajas y barriles en un extremo. La elfa dice que ella y Chopito lo han preparado para enseñarles a luchar contra los dragones.
+
+El grupo va a ensayar en el ring; no se ha acordado atraer allí al dragón.
+
+## [53-020 · Cada cual ocupa su puesto](../capitulos/53.md) · 00:30:34.799
+
+Tipo: `hecho_confirmado`.
+
+Oghma deja el carro libre para Chopito y Tryel se coloca detrás del pulpo. Pide a los viajeros que pasen al otro lado de la valla, se distribuyan por el campo y se dispongan a evitar el aliento del dragón.
+
+Tryel está explicando el ejercicio que van a representar.
+
+## [53-021 · El embudo de Chopito alcanza a Oghma](../capitulos/53.md) · 00:32:49.000
+
+Tipo: `hecho_confirmado`.
+
+Tryel cuenta hasta cinco y pone un embudo delante de Chopito para que barra el campo de lado a lado con tinta. Tentacol, Eldrath y Tessa la evitan. A Oghma la mancha y recurre a la prestidigitación para limpiarse.
+
+El chorro horizontal imita el aliento de un dragón.
+
+## [53-022 · Si uno falla, fallan todos](../capitulos/53.md) · 00:35:04.160
+
+Tipo: `declaracion_personaje`.
+
+Tryel exige que los participantes se ayuden y dispone que el fallo de uno contará contra todo el grupo. Tessa se queda con Oghma y se prepara para moverse más deprisa. Tentacol intenta calcular por dónde pasará la tinta y Eldrath saca una varita.
+
+Es la nueva regla del entrenamiento.
+
+## [53-024 · Eldrath tapona el embudo](../capitulos/53.md) · 00:38:57.400
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lanza una sustancia pegajosa mientras funciona el aspersor. Queda atascada en el embudo, que se hincha y revienta. La tinta cae sobre Tentacol, Eldrath la esquiva y el estallido impide que el chorro alcance a los demás. Tryel le reprocha a su hermano que haya roto el aparato.
+
+Hay confusión con las etiquetas del blanco durante la tirada. El resultado que describe el director es el tapón y la explosión.
+
+## [53-025 · La última descarga cae como lluvia](../capitulos/53.md) · 00:40:43.880
+
+Tipo: `hecho_confirmado`.
+
+Tentacol propone lanzar la tinta al aire con un artefacto de prestidigitación y se prepara un paraguas. En la nueva descarga se cubre, Eldrath esquiva la lluvia y Tessa ayuda a apartar a Oghma. Todos logran librarse. Tryel celebra la colaboración y se la pide expresamente a su hermano.
+
+El resultado comprueba la coordinación en el ensayo, aún sin enfrentamiento real con el dragón.
+
+## [53-026 · La árbitra anuncia la prueba del coletazo](../capitulos/53.md) · 00:43:06.480
+
+Tipo: `hecho_confirmado`.
+
+Tryel responde que su puesto es el de árbitra y conduce al grupo a un recinto circular con cajas en el borde, un mástil y una gran bola. Coloca a Chopito en el centro y explica que el segundo ejercicio consiste en evitar el golpe de la cola de un dragón.
+
+La explicación describe el peligro que imita la segunda prueba.
+
+## [53-029 · Agacharse, resbalar o quedarse junto al borde](../capitulos/53.md) · 00:47:28.960
+
+Tipo: `hecho_confirmado`.
+
+Tessa se agacha en la trayectoria de la cuerda. Eldrath saca aceite de su equipo de bromas para deslizarse. Tentacol se va al exterior del ruedo, esperando que la cuerda se enrolle en el mástil y pierda alcance.
+
+El director aclara que salir de los límites descalifica. La previsión sobre cómo se enrollará la cuerda es de Tentacol.
+
+## [53-030 · La primera pasada se salva por poco](../capitulos/53.md) · 00:49:07.280
+
+Tipo: `hecho_confirmado`.
+
+Oghma interviene para debilitar el esfuerzo de Chopito y se aparta en el último instante. Los cuatro esquivan la bola, que llega a rozar a Tentacol en el límite del terreno.
+
+La acción de Oghma merma la fuerza del barrido. Los subtítulos no dan nombre inequívoco a la habilidad.
+
+## [53-032 · Eldrath y Tessa pactan ayudarse](../capitulos/53.md) · 00:51:46.480
+
+Tipo: `hecho_confirmado`.
+
+Eldrath quiere echar polvos pica pica a Chopito para entorpecer sus tentáculos. A cambio pide a Tessa que le ayude a esquivar el barrido. Ella prepara el látigo para tirarlo del pie cuando llegue la cuerda.
+
+El modo elegido por Tessa para ayudarlo sorprende a Eldrath.
+
+## [53-033 · Los polvos acaban sobre quienes los lanzan](../capitulos/53.md) · 00:53:55.480
+
+Tipo: `hecho_confirmado`.
+
+Eldrath y Tessa se estorban y acaban cubiertos de los polvos destinados a Chopito. La cuerda los golpea y ambos caen. Oghma la mueve con telequinesis y la bola pasa de largo a su lado. Tentacol se había tendido en el suelo y el barrido alcanza también su posición.
+
+El narrador establece que solo Oghma evita la caída. En el giro final, el subtítulo vuelve a decir «tesa» tras describir a Tentacol tendido.
+
+## [53-034 · Un fallo en la libreta de Tryel](../capitulos/53.md) · 00:55:35.799
+
+Tipo: `hecho_confirmado`.
+
+Mientras Tessa y Eldrath discuten sobre el látigo, los polvos y la puntería, Tryel anota que el grupo ha fallado la prueba del coletazo. Les recuerdan que las pruebas exigen colaborar y los conducen al siguiente recinto.
+
+La primera vuelta se había superado. Tryel califica la prueba después de la segunda.
+
+## [53-036 · La cadena de la kusarigama sirve de amarre](../capitulos/53.md) · 00:59:46.680
+
+Tipo: `hecho_confirmado`.
+
+Los participantes buscan cómo sujetarse. Eldrath rodea una roca con la cadena de su kusarigama y se ata a ella, Tentacol se abraza al elfo y Oghma elige otra piedra.
+
+El primer comentario también propone ocultarse detrás de una roca, sin nombrar a quien habla.
+
+## [53-037 · Un pergamino refuerza el vendaval](../capitulos/53.md) · 01:00:27.640
+
+Tipo: `hecho_confirmado`.
+
+Las telas empiezan a moverse cuando gira Chopito. Tryel saca otro pergamino y recita un empujón de viento. Los pies de Eldrath se levantan y a Oghma casi le despegan los talones del suelo. Todos consiguen seguir agarrados hasta que el pulpo se detiene y las lonas vuelven a caer.
+
+El equipo supera esta ráfaga del entrenamiento.
+
+## [53-038 · El aterrizaje de Tentacol](../capitulos/53.md) · 01:02:05.079
+
+Tipo: `hecho_confirmado`.
+
+Tentacol cae sobre Eldrath, que protesta bajo su peso. Se disculpa por haber aplastado a quien llama futuro súbdito de su dios. El elfo rechaza el título.
+
+La pretensión de Tentacol no constituye juramento o vasallaje del elfo.
+
+## [53-039 · Tryel aprueba el ejercicio y Chopito acaba mareado](../capitulos/53.md) · 01:02:42.359
+
+Tipo: `hecho_confirmado`.
+
+Tryel los aplaude y explica que lo que deben hacer ante el aleteo es aferrarse a algo para no caer. Chopito termina vomitando tinta junto a un poste. Aún quedan dos pruebas y la final.
+
+La valoración corresponde a la prueba practicada con las lonas.
+
+## [53-042 · El primer lanzamiento se queda vacío](../capitulos/53.md) · 01:07:55.240
+
+Tipo: `hecho_confirmado`.
+
+Tessa prepara su látigo para retirar a la oveja y Eldrath quiere quitarle a Chopito el apetito con veneno y moco pegajoso. Tryel ve venir a su hermano y se gira, pero una mano de mago levanta a Chopito en el instante en que ella va a arrojarlo. La elfa reconoce que pensaba apuntar a otra oveja. El pulpo le pide que también ellos se coordinen.
+
+La transcripción identifica varias maniobras propuestas, entre ellas alterar el sabor de la oveja, sin identificar de forma inequívoca al lanzador de la mano de mago.
+
+## [53-043 · El grupo oye la voz de Eldrath](../capitulos/53.md) · 01:10:50.400
+
+Tipo: `hecho_confirmado`.
+
+Eldrath establece comunicación mental con los otros tres participantes. Les pide que se coordinen y propone ocultar la oveja que vayan a atacar. Alguien del grupo se ofrece a encargarse de que Tryel no haga el lanzamiento.
+
+La dirección fija en tres el número de interlocutores en esta ocasión.
+
+## [53-044 · La ronda de la araña](../capitulos/53.md) · 01:12:40.320
+
+Tipo: `hecho_confirmado`.
+
+Un aviso de que lleva una araña encima deja quieta a Tryel con Chopito. Le quitan al pulpo antes de que pueda arrojarlo. Al cabo de un minuto Tryel tacha el recurso de trampa y Chopito alega que, sin lanzamiento, la ronda ni siquiera ha empezado.
+
+No se describe que haya una araña real.
+
+## [53-045 · Tinta y humo para seguir al pulpo invisible](../capitulos/53.md) · 01:13:37.719
+
+Tipo: `hecho_confirmado`.
+
+Chopito se vuelve invisible para el último intento. Tessa quiere disparar a su bolsa de pólvora en el aire para que el humo revele la estela. Oghma prepara un chorro de tinta y Tentacol se queda listo para apartar a una oveja si percibe a su maestro cerca.
+
+Son los recursos que cada cual se prepara a utilizar. El humo no les garantiza localizar al pulpo.
+
+## [53-046 · Tryel ve dentro de la oscuridad de su hermano](../capitulos/53.md) · 01:16:10.159
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lanza un globo de oscuridad a su hermana. Tryel ve en la oscuridad mágica y conserva a Chopito entre las manos. Sus adversarios dejan de ver a ambos. Oghma lanza la tinta a ciegas y Tessa prepara el humo mientras Tentacol intenta proteger a la oveja.
+
+La invisibilidad de Chopito y el globo de oscuridad son dos efectos distintos.
+
+## [53-047 · El pulpo aterriza en la cara de Eldrath](../capitulos/53.md) · 01:17:00.120
+
+Tipo: `hecho_confirmado`.
+
+Chopito cruza la oscuridad salpicado de tinta y se estampa en la cara de Eldrath. Él mismo le había propuesto a Tryel este castigo por sus trampas. Eldrath trata de desprenderse de sus tentáculos y Tessa se cae de la risa. Tryel señala los planes de los otros tres para recordarle a su hermano por qué había que coordinarse. Se despide de la oveja a la que llama Naór.
+
+El blanco efectivo es Eldrath. Tryel pasa a la penúltima prueba sin que se relate la muerte de una oveja.
+
+## [53-048 · La prueba de perder al dragón de vista](../capitulos/53.md) · 01:19:20.159
+
+Tipo: `declaracion_personaje`.
+
+Tryel les cubre los ojos y los conduce de la mano. Explica que un dragón en vuelo puede hallarse fuera de su campo visual. Chopito recuerda a un dragón oloroso que los observaba cuando ellos no podían verlo y afirma que no podía entrar en la ciudad.
+
+El recuerdo es de Chopito. Su comentario no demuestra cómo opera la protección de la ciudad ni muestra al dragón en esta prueba.
+
+## [53-050 · Una avanzada y una retaguardia entre paredes](../capitulos/53.md) · 01:21:42.840
+
+Tipo: `hecho_confirmado`.
+
+Eldrath se comunica con el grupo. Consideran seguir una pared con un tentáculo y avisarse de los giros. Pide a Tessa que vaya en cabeza y se reserva la retaguardia por si Tryel interviene. Tentacol usa prestidigitación para hacer sonar las paredes. Él y Eldrath consiguen guiar los primeros pasos del grupo.
+
+Oghma declara confianza en la espada y su patrón. La dirección atribuye este avance al oído de Eldrath y Tentacol.
+
+## [53-051 · Tryel hace callar el laberinto](../capitulos/53.md) · 01:24:22.360
+
+Tipo: `hecho_confirmado`.
+
+Al ver que avanzan, Tryel saca un papel y lanza silencio. Tentacol golpea sin obtener un eco audible y todos dejan de oír incluso sus pasos. Eldrath todavía logra preguntar en sus cabezas si les sucede lo mismo. Tentacol intenta conectar con su maestro y recibe una sucesión de maullidos.
+
+El silencio afecta al sonido. El diálogo mental de Eldrath sigue funcionando en la escena.
+
+## [53-052 · Una mirada al norte y una cuerda a tientas](../capitulos/53.md) · 01:25:27.760
+
+Tipo: `hecho_confirmado`.
+
+Oghma sube su eco a una pared, se intercambia con él para mirar con disimulo y distingue la salida hacia el norte. Se plantea seguir la pared en dirección contraria al olor del humo de la fogata. Tessa busca a sus compañeros al tacto para pasarles su cuerda. Todos empiezan a notarla entre las manos.
+
+El norte orienta en el laberinto del ejercicio. Los subtítulos no identifican por nombre a quien propone orientarse por el humo.
+
+## [53-053 · De espaldas al olor de la fogata](../capitulos/53.md) · 01:27:25.480
+
+Tipo: `hecho_confirmado`.
+
+A través del enlace mental Eldrath propone buscar el norte en sentido contrario al olor. Tentacol se ata la cuerda y extiende otro tentáculo detrás de sí para alcanzar a quien pueda seguirlo.
+
+Tentacol trata de encontrar a alguien a sus espaldas. No se dice que lo consiga.
+
+## [53-054 · El eco y la cuerda llevan al grupo al norte](../capitulos/53.md) · 01:28:13.199
+
+Tipo: `hecho_confirmado`.
+
+Oghma levanta el eco y lo manda hacia la salida. Los compañeros siguen el rastro que lleva Eldrath con la cuerda y perciben el paso del eco sobre ellos. Salen del humo por el norte y vuelven a ver.
+
+El humo oculta lo que los rodea; los personajes perciben movimiento por encima.
+
+## [53-055 · Tryel le pide más colaboración a su hermano](../capitulos/53.md) · 01:29:33.719
+
+Tipo: `declaracion_personaje`.
+
+Eldrath defiende haberles dado una manera de pensar el plan sin hablar. Tryel admite que han salido del humo, pero cree que todavía necesitan entrenamiento para combatir sin ver al adversario. A su hermano le reprocha que colabore poco y conduce al grupo a una última prueba que exige armas.
+
+Es la valoración de Tryel sobre la actuación del grupo.
+
+## [53-059 · Eldrath reparte los blancos desde el enlace mental](../capitulos/53.md) · 01:35:11.760
+
+Tipo: `hecho_confirmado`.
+
+El elfo propone atacar al wyvern posado y dejar el que vuela a quienes tengan alcance. Rectifica cuando recuerda que sus dagas son psíquicas y descarta untarlas de veneno. La distancia también frustra el intento de apuntar a las alas del que vuela; se vuelve hacia el otro y se esconde junto a las rocas.
+
+Se descartan el veneno de las dagas y el ataque al ala elevada antes de resolverlos.
+
+## [53-064 · Eldrath concentra sus dagas en el wyvern herido](../capitulos/53.md) · 01:44:36.320
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lanza una daga al wyvern que tiene cerca, recibe un mordisco al moverse y consigue alejarse tras reducir el daño. Desde allí vuelve a apuntar al mismo adversario para quitárselo de encima a sus compañeros.
+
+El elfo explica el objetivo de su maniobra. La presa sigue peleando.
+
+## [53-067 · El segundo aguijonazo derriba a Tesara](../capitulos/53.md) · 01:50:33.560
+
+Tipo: `hecho_confirmado`.
+
+El wyvern sale tras Tesara. A la vista de Eldrath y Oghma, le hunde la punta de la cola en el pecho, la levanta un poco y la arroja al suelo. El animal se vuelve a continuación hacia el elfo.
+
+Tesara queda inconsciente. Las bromas de la mesa sobre otra muerte no constituyen su desenlace.
+
+## [53-069 · El wyvern deshace el eco y Eldrath intenta socorrer a Tesara](../capitulos/53.md) · 01:53:49.119
+
+Tipo: `hecho_confirmado`.
+
+Un mordisco basta para hacer desaparecer al eco que el wyvern tiene delante. La bestia vuelve al ataque. Eldrath se acerca a Tesara y presiona la herida donde le entró el aguijón, pero falla al intentar estabilizarla y se aparta.
+
+Presionar la herida en ese momento no consigue estabilizarla.
+
+## [53-071 · Palabras de curación para Tentacol y Tesara](../capitulos/53.md) · 02:00:47.199
+
+Tipo: `hecho_confirmado`.
+
+Tryel ve a Eldrath y a Oghma acudir a los heridos. Con palabras de curación levanta a Tentacol y a Tesara. Tesara tose y escupe sangre. Oghma le da una poción y le agradece que recibiera en su lugar el aguijonazo.
+
+Recuperan el sentido; a Tesara aún le duelen y arden las heridas.
+
+## [53-072 · Tryel discute con Eldrath sobre el resultado](../capitulos/53.md) · 02:02:41.239
+
+Tipo: `declaracion_personaje`.
+
+Tryel opina que los heridos se expusieron por no combatir en grupo. Oghma responde que todos la defendieron. Se reprochan las posiciones que escogieron y Tryel le explica a Eldrath que la idea era llegar al encuentro con el dragón teniendo un plan.
+
+El desacuerdo es entre los participantes; que Oghma saliera ilesa no implica que todos se protegieran bien.
+
+## [53-073 · Eldrath contiene la hemorragia de Tesara](../capitulos/53.md) · 02:04:27.920
+
+Tipo: `hecho_confirmado`.
+
+Tesara se retuerce con las manos en el pecho y el costado. Eldrath intenta ayudarla a incorporarse y presiona la herida. Aunque le duele más, momentáneamente deja de salir sangre. Decide llevarla a ver a Walulu.
+
+Al llegar al templo Tesara aún sangra un poco y tiene un intenso ardor.
+
+## [53-074 · Oghma defiende el trabajo de Tryel](../capitulos/53.md) · 02:05:42.639
+
+Tipo: `declaracion_personaje`.
+
+Oghma sujeta del brazo a Eldrath para recordarle el esfuerzo que su hermana dedicó a montar las vallas y a conseguir la bola y el dinosaurio. Le recrimina que no lo valore y le pide que la deje gastar su dinero. Él admite que Tryel lo hizo muy bien y que no esperaba tanta preparación, aunque ahora quiere atender a los heridos.
+
+Eldrath dice que hablará con su hermana. No se muestra un acuerdo sobre el uso de su dinero.
+
+## [53-075 · Chopito pone su propia nota en acuano](../capitulos/53.md) · 02:06:45.880
+
+Tipo: `declaracion_personaje`.
+
+Chopito da un cinco sobre diez y le reprocha a Tentacol no haber esquivado el coletazo. Recuerda que le habían pedido trabajar en equipo y señala a Eldrath, a quien dice haber dejado tinta al besarlo. Tryel asiente sin entender el discurso y ayuda a Tentacol a levantarse.
+
+El juicio está en acuano. La dirección especifica que Tryel no comprende las palabras.
+
+## [53-076 · La heroína de Oghma](../capitulos/53.md) · 02:08:29.040
+
+Tipo: `declaracion_personaje`.
+
+Tryel concluye que aún no están preparados para combatir con un dragón y observa que Oghma es quien mejor ha salido parada. Oghma recuerda que Tesara la salvó y la llama su heroína. Tryel teme que se muera y Oghma confía en la poción que le ha dado.
+
+El pronóstico optimista de Oghma precede al examen de Walulu.
+
+## [53-078 · Los viajeros toman caminos distintos en Iktan](../capitulos/53.md) · 02:10:35.679
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lleva a Tesara al templo de Walulu. Tryel invita a beber a Oghma. Cuando se plantea la posibilidad de cobrar una recompensa, la organizadora contesta que ha preparado ella el ejercicio y que su recompensa es aprender. Entra hablando en la taberna.
+
+No se entrega una recompensa material por el entrenamiento.
+
+## [53-080 · Walulu examina las heridas del aguijón](../capitulos/53.md) · 02:13:06.079
+
+Tipo: `hecho_confirmado`.
+
+Ya en el templo con Eldrath, Tesara se encoge, tiembla y sigue sangrando un poco. Le arden el pecho y el costado. Walulu la ayuda a sentarse y examina las heridas donde el aguijón ha introducido veneno. Con los heridos bajo techo acaba el entrenamiento; el enfrentamiento con el gran dragón verde continúa por delante.
+
+El vídeo termina durante el examen. El tratamiento posterior se cuenta en el rol escrito.
+
+## [54-002 · Eldrath recuerda el ritual de Walulu](../capitulos/54.md) · 00:01:12.479
+
+Tipo: `declaracion_personaje`.
+
+Eldrath cuenta que se quedó con Tesara tras los aguijonazos y que vio el ritual que Walulu le practicó. Le impresionó el dolor que parecía causarle.
+
+Es el recuerdo del elfo sobre lo que vio tras el combate.
+
+## [54-003 · Los hermanos vuelven a trabajar juntos en el campo](../capitulos/54.md) · 00:02:05.399
+
+Tipo: `declaracion_personaje`.
+
+Eldrath cuenta que felicitó a Tryel por organizar las pruebas y que ahora la ayuda a mejorarlas y a acondicionar el campo.
+
+La preparación continúa. Aquí no se combate con el dragón.
+
+## [54-006 · Las espadas de Tryel y el colgante de Eldrath](../capitulos/54.md) · 00:04:18.919
+
+Tipo: `hecho_confirmado`.
+
+Eldrath esquiva el primer ataque de Tryel e intenta contener el segundo con la daga. Cuando uno de sus colgantes lo envuelve en oscuridad, lo tira a un lado para quitarse la esfera de encima.
+
+El pasaje no identifica qué colgante lleva ni le adjudica un poder habitual.
+
+## [54-007 · Una apuesta de cinco monedas](../capitulos/54.md) · 00:06:12.880
+
+Tipo: `hecho_confirmado`.
+
+Al oír el choque de las espadas, Ilikar se acerca a mirar y encuentra a un guardia que tampoco sabe quién ganará. Acuerdan una apuesta de cinco monedas de oro.
+
+Los pronombres de la negociación oscilan. El pago posterior muestra quién pierde.
+
+## [54-008 · Eldrath gana el duelo e Ilikar paga](../capitulos/54.md) · 00:08:08.800
+
+Tipo: `hecho_confirmado`.
+
+Tryel pierde pie. Eldrath la inmoviliza con la daga al cuello sin herirla y después le da la mano para levantarla. Ilikar entrega las cinco monedas al guardia y el elfo recupera el collar.
+
+Es una práctica de los hermanos.
+
+## [54-009 · Ilikar dice que ha muerto dos veces](../capitulos/54.md) · 00:09:35.440
+
+Tipo: `declaracion_personaje`.
+
+Ilikar dice que ha muerto por segunda vez desde la última vez que vio a Eldrath. Tryel lo huele y reconoce olor a pescado y a mar. Bromean sobre qué clase de criatura es.
+
+Las bromas y el olor no establecen que sea un muerto viviente ni un hombre pez.
+
+## [54-010 · Ilikar distingue a Archi de Sir Poncelot](../capitulos/54.md) · 00:11:20.040
+
+Tipo: `declaracion_personaje`.
+
+Después de recordar sus batallas y a los dos plasmoides que conoció, Ilikar distingue al gnomo de patas metálicas que según él quiso descuartizarlo del caballero que viaja con un gato. A este último lo identifica como Sir Poncelot y lo elogia como piloto y conquistador.
+
+Los títulos que adjudica al caballero y los números de sus hazañas son afirmaciones de Ilikar.
+
+## [54-011 · El veneno de la guarida y la defensa contra el dragón](../capitulos/54.md) · 00:13:22.199
+
+Tipo: `declaracion_personaje`.
+
+Ilikar busca a Glob porque quiere saber más de dragones. Eldrath le cuenta que la expedición a la cueva abandonada obtuvo veneno con el propósito de preparar pociones contra él. En la conversación recuerdan a Tesara, la leona y Coyote.
+
+La conversación actualiza a Ilikar sobre una expedición en la que no estuvo.
+
+## [54-013 · Walulu trata a Tesara con magia feérica](../capitulos/54.md) · 00:16:25.959
+
+Tipo: `declaracion_personaje`.
+
+Eldrath pregunta por Tesara y recuerda las raíces. Walulu le explica que intenta estabilizar el veneno con magia feérica. Necesita pétalos de una flor y cree que podrían venir bien también para las pociones contra el dragón.
+
+Es una propuesta terapéutica. Se distinguen el envenenamiento por los wyverns y el preparado contra el dragón.
+
+## [54-014 · Un manantial entre las ruinas](../capitulos/54.md) · 00:17:13.199
+
+Tipo: `declaracion_personaje`.
+
+Walulu indica unas ruinas un poco al norte, cerca del pantano. La civilización que vivía allí tenía un gran manantial considerado bendito. Según su relato, tras los desastres los cuerpos de la tribu acabaron en él y aparecieron plantas extrañas.
+
+Walulu transmite la tradición sobre el agua y la procedencia de las plantas.
+
+## [54-015 · Las plantas que cambian a sus vecinas](../capitulos/54.md) · 00:18:05.360
+
+Tipo: `declaracion_personaje`.
+
+Walulu advierte que las plantas del manantial producen mutaciones en otras plantas de alrededor. Menciona las que se alimentan de cadáveres y alude al árbol envenenado que recuerda haber relacionado con Naór.
+
+La alusión no identifica ambos parajes ni establece el origen de la infestación del árbol.
+
+## [54-016 · Tres colores junto al estanque](../capitulos/54.md) · 00:18:59.480
+
+Tipo: `declaracion_personaje`.
+
+Walulu describe una flor de muchos pétalos morados, amarillos y rojizos. Suele crecer junto al estanque de las ruinas. Eldrath decide reunir compañeros y la chamana les recomienda prudencia para el camino.
+
+No se menciona un nombre botánico.
+
+## [54-017 · Ilikar se apunta a la expedición](../capitulos/54.md) · 00:20:25.919
+
+Tipo: `hecho_confirmado`.
+
+Eldrath pide a Ilikar que vaya con él al frente de la expedición. Al oír que hay plantas que comen cuerpos, el goliat se ofrece a ser el cuerpo que coma plantas. Tryel los acompaña y el grupo se detiene a prepararse antes de partir.
+
+La salida se completa después de reclutar a Eleanor.
+
+## [54-019 · Un chuletón antes de salir](../capitulos/54.md) · 00:23:04.720
+
+Tipo: `hecho_confirmado`.
+
+Ilikar junta dos taburetes y pide comida y cerveza para afrontar el viaje. Eldrath pide fruta y la tabernera les sirve.
+
+La discusión sobre la comida continuará en el camino.
+
+## [54-020 · Tryel come la fruta de su hermano](../capitulos/54.md) · 00:24:00.279
+
+Tipo: `hecho_confirmado`.
+
+Mientras Ilikar advierte a Eldrath que la fruta podría hacerlo brillar otra vez, Tryel se la lleva y la come. El director le concede resistencia a un tipo de daño aleatorio.
+
+El tipo de daño no se especifica.
+
+## [54-021 · El pedazo que comparte Tryel](../capitulos/54.md) · 00:25:49.720
+
+Tipo: `hecho_confirmado`.
+
+Tryel da a Eldrath un trozo de la fruta. Él lo come por el otro lado y se siente más ligero. El director le concede caída lenta y la capacidad de planear. Ilikar se queda con el chuletón.
+
+El efecto adjudicado a Eldrath es distinto del de Tryel.
+
+## [54-022 · La libreta de Ilikar no identifica la flor](../capitulos/54.md) · 00:26:38.640
+
+Tipo: `hecho_confirmado`.
+
+Ilikar presta su libreta a Eldrath. Junto a los dibujos de criaturas hay bocetos de plantas a lápiz, como dos margaritas distinguidas por su tamaño. Ninguno permite a Eldrath reconocer la flor encargada por Walulu.
+
+Las cifras junto a las criaturas parecen una cuenta. Su significado no se confirma para todas.
+
+## [54-023 · Eleanor acepta salir con los viajeros](../capitulos/54.md) · 00:28:56.240
+
+Tipo: `hecho_confirmado`.
+
+Ilikar guarda la libreta y paga. Antes de partir, los viajeros invitan a Eleanor a la búsqueda de las flores. Ella acepta porque quiere explorar y distraerse. Los cuatro salen hacia la jungla.
+
+Zelatros se les une después, ya en la jungla.
+
+## [54-025 · Escamas azules entre flores azules](../capitulos/54.md) · 00:32:18.840
+
+Tipo: `hecho_confirmado`.
+
+Al oír voces de personas, Zelatros se esconde. Camufla las partes azules de su cuerpo entre flores de ese color y alcanza a ver al grupo mientras trata de orientarse hacia el lago.
+
+Los viajeros todavía no advierten su presencia.
+
+## [54-026 · Descanso con el estómago lleno](../capitulos/54.md) · 00:34:43.399
+
+Tipo: `hecho_confirmado`.
+
+Ilikar reconoce que el chuletón le ha sentado mal con la marcha. El grupo se detiene a descansar y el goliat, sentado junto a Tryel, saca pan y fiambre para compartir. Zelatros los observa desde su escondite.
+
+La causa del malestar es la que explica Ilikar.
+
+## [54-027 · Los viajeros discrepan sobre la dirección](../capitulos/54.md) · 00:37:29.280
+
+Tipo: `declaracion_personaje`.
+
+En la discusión durante el descanso se habla de ir al sur, aunque Walulu había situado las ruinas al norte. Ilikar esperaba tener el destino más cerca y los viajeros no acuerdan una distancia.
+
+La conversación no corrige inequívocamente las indicaciones originales ni permite fijar unas coordenadas.
+
+## [54-028 · Un viajero con pétalos en la mochila](../capitulos/54.md) · 00:40:23.680
+
+Tipo: `hecho_confirmado`.
+
+Zelatros se incorpora de improviso al oír hablar de las flores. Ilikar se pone delante de Eldrath con la lanza. Aparece un dracónido azul de harapos, lanza y mochila de la que sobresalen pétalos. Eldrath responde a la sospecha de que sea hijo del dragón e Ilikar deja la lanza en el suelo.
+
+La conjetura de Ilikar sobre el parentesco no identifica a la familia de Zelatros.
+
+## [54-029 · Zelatros estudia la diversidad de la selva](../capitulos/54.md) · 00:44:36.280
+
+Tipo: `declaracion_personaje`.
+
+Zelatros dice que estudia la diversidad del lugar y está intentando poner nombre a las flores. Eldrath le ofrece compartir las que buscan si consiguen suficientes. El goliat enseña el cuaderno y Zelatros reconoce que los dibujos no le sirven para identificarlas.
+
+El druida dice tener anotadas la mayoría de las flores que conoce en la zona.
+
+## [54-030 · Zelatros acepta ir sin cobrar](../capitulos/54.md) · 00:47:00.400
+
+Tipo: `hecho_confirmado`.
+
+Al ver que los viajeros ya están por marcharse, Zelatros aclara que nunca se ha negado a ayudarlos. Explica que no necesita un pago. Lo invitan a seguir con ellos.
+
+El acuerdo permite buscar las flores juntos.
+
+## [54-033 · El límite del conocimiento de Zelatros](../capitulos/54.md) · 00:50:10.680
+
+Tipo: `declaracion_personaje`.
+
+Eldrath detalla que las flores crecen en un lago, rodeadas de plantas que parecen mutadas y que comen cuerpos. Zelatros admite que no sabría identificarlas y que nunca las ha visto alimentarse así.
+
+Es el límite declarado de su experiencia antes de llegar al estanque.
+
+## [54-034 · El grupo pierde de vista a Ilikar](../capitulos/54.md) · 00:51:30.079
+
+Tipo: `hecho_confirmado`.
+
+La expedición se mete entre enredaderas, barro y mosquitos. Sufren daño. Cuando Tryel se gira para decirle al goliat que cree que se han perdido, descubre que Ilikar ya no está detrás.
+
+Las enredaderas del camino aún no se identifican con las plantas que les describió Walulu.
+
+## [54-035 · Eldrath encuentra a Ilikar encajado en un hoyo](../capitulos/54.md) · 00:53:30.119
+
+Tipo: `hecho_confirmado`.
+
+Las huellas se desvían del camino del grupo. Ilikar está atrapado con los brazos en alto dentro de un hoyo estrecho. El director aclara que el conjuro para localizar animales y plantas no lo encontraría. Eldrath llega siguiendo su rastro y sus gritos y va a buscar a los demás.
+
+Eldrath lo encuentra por el barro y el ruido. La salida del goliat queda para el tramo siguiente.
+
+## [54-036 · Eleanor saca a Ilikar del hoyo](../capitulos/54.md) · 00:55:31.760
+
+Tipo: `hecho_confirmado`.
+
+Al oír que Ilikar está atrapado, Eleanor se tiende al borde del hoyo. El goliat le coge la mano y ella tira hasta sacarlo. Agradecido, Ilikar elogia a las mujeres del lugar y Eleanor le recuerda que también viene de lejos.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-038 · Tryel regresa con un tronco](../capitulos/54.md) · 00:59:11.240
+
+Tipo: `hecho_confirmado`.
+
+Eldrath busca las huellas embarradas de su hermana. Tryel sale de los matorrales sonriendo, con un tronco y anuncia que ha encontrado a Ilikar. Al verlo llegar con sus compañeros, tira el tronco.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-039 · Eldrath se pone en marcha](../capitulos/54.md) · 01:00:22.520
+
+Tipo: `declaracion_personaje`.
+
+Al oír que los demás lo llaman líder, Eldrath contesta que se ha limitado a pedir que se concentren. Les advierte que dejará atrás a quien se retrase y sigue andando.
+
+Es su manera de terminar la discusión. No se celebra una elección de mando.
+
+## [54-040 · Un estanque brillante entre las ruinas](../capitulos/54.md) · 01:01:03.280
+
+Tipo: `explicacion_director`.
+
+El director da por transcurridos varios días de marcha hasta las ruinas indicadas por Walulu. Entre esculturas, columnas y muros cubiertos de vegetación se ve un estanque de brillo tenue. El agua se ha ennegrecido y tiene tonos marrones y rojizos que el director atribuye a sangre y al paso del tiempo.
+
+El combate con un lich y la civilización auxiliada se mencionan en el salto de tiempo como aventuras que la mesa no juega.
+
+## [54-042 · La advertencia de Eldrath](../capitulos/54.md) · 01:03:05.319
+
+Tipo: `declaracion_personaje`.
+
+Eldrath les recuerda que hay plantas mutantes que se alimentan de cadáveres y les pide que eviten el agua. Cuando manda a Eleanor e Ilikar a la cabeza, el goliat avanza dispuesto a pisar las raíces con la punta de la lanza encendida. Eldrath cubre a sus compañeros desde atrás.
+
+Son precauciones y órdenes antes del ataque. No se identifican aquí las propiedades del agua.
+
+## [54-044 · Eleanor queda ciega y presa del moho](../capitulos/54.md) · 01:07:54.760
+
+Tipo: `hecho_confirmado`.
+
+Eleanor mete el pie en una parte húmeda del suelo. La masa la atrapa y le cubre el cuerpo hasta cegarla. Eldrath ve lo que ha ocurrido desde la retaguardia.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-045 · Las raíces enganchan a Zelatros](../capitulos/54.md) · 01:09:44.319
+
+Tipo: `hecho_confirmado`.
+
+Mientras trabaja junto a la flor, Zelatros recibe un golpe por sorpresa. Unas raíces le sujetan los pies y la cintura y lo arrastran hacia una planta enorme que abre una boca en su centro. Eldrath alcanza a ver la emboscada.
+
+Zelatros puede seguir viendo. La boca pertenece a la planta que lo sujeta, sin que aquí se establezca que toda flor de la orilla sea un depredador.
+
+## [54-046 · Las dagas de Eldrath y el relevo de Ilikar](../capitulos/54.md) · 01:12:03.600
+
+Tipo: `hecho_confirmado`.
+
+Eldrath arroja dos dagas contra la masa que tiene a Eleanor y una de ellas impacta. Le pide a Tryel que apoye al dracónido. Ilikar entra en furia, golpea al primer adversario con fuego y corre a auxiliar a Zelatros, confiando a Eleanor y Tryel el enemigo que deja atrás.
+
+El director distingue al primer adversario, vulnerable al fuego, de la planta que recibe el segundo golpe.
+
+## [54-051 · Tryel auxilia a Eldrath desde la invisibilidad](../capitulos/54.md) · 01:24:17.760
+
+Tipo: `hecho_confirmado`.
+
+Ilikar descarga su arma contra la planta e intenta rematar la serie con el otro extremo. La masa que ya no ve a Tryel se vuelve hacia Eldrath. El elfo amortigua uno de sus golpes y ve saltar trozos de moho del enemigo cuando su hermana lo ataca sin hacerse visible.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-055 · Eldrath abate la planta que retiene al druida](../capitulos/54.md) · 01:34:05.400
+
+Tipo: `hecho_confirmado`.
+
+Eleanor carga contra la masa verde con un golpe divino. Eldrath se separa de su propio adversario, toma distancia y ataca a la planta que mantiene sujeto a Zelatros. La planta muere y deja libre al dracónido. A Ilikar todavía lo sujeta la otra.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-056 · Ilikar se abre paso por el agua](../capitulos/54.md) · 01:37:26.239
+
+Tipo: `hecho_confirmado`.
+
+Mientras se queja de que Eldrath haya dado el último golpe, Ilikar corta con la lanza la raíz que le aprieta la pierna. Se interna en el estanque con el agua hasta las rodillas e intenta golpear a la otra planta con la culata. El ataque falla.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-058 · El combate prosigue junto a la piedra](../capitulos/54.md) · 01:43:34.520
+
+Tipo: `hecho_confirmado`.
+
+Eleanor descarga otro golpe divino contra el adversario que queda abajo. Eldrath se oculta detrás de una piedra, se aprovecha de que la criatura ya está herida y acierta su ataque desde el escondite.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-063 · La daga deja la presa al alcance de Ilikar](../capitulos/54.md) · 01:53:48.360
+
+Tipo: `hecho_confirmado`.
+
+Una daga psíquica de Eldrath abre un corte a la criatura. Ilikar acaba de ser expulsado de su interior y oye que el elfo le ha dejado el golpe a punto.
+
+
+
+## [54-072 · El polen desata el baile](../capitulos/54.md) · 02:09:57.280
+
+Tipo: `hecho_confirmado`.
+
+Al arrancar un pétalo, el polen se extiende y provoca una necesidad irresistible de bailar. Tryel ha quedado a distancia en la primera nube. El director relaciona el efecto con una carta jugada en la mesa.
+
+La carta de la danza de Otto pertenece a la mesa. El polen es la causa que experimentan los personajes.
+
+## [54-073 · Tos al cabo de uno o dos minutos](../capitulos/54.md) · 02:11:42.920
+
+Tipo: `hecho_confirmado`.
+
+Eleanor intenta un baile mecánico, Ilikar gira dentro del agua y Zelatros baila a gusto con las flores. Pasados uno o dos minutos, los compañeros empiezan a toser y recobran el control de sus movimientos.
+
+
+
+## [54-074 · Tryel recoge plantas y obliga a otro baile](../capitulos/54.md) · 02:14:21.480
+
+Tipo: `hecho_confirmado`.
+
+Tryel arranca plantas, libera más polen y termina guardando flores en su mochila. Ilikar se lleva a Eldrath a bailar de la mano y, cuando el elfo le pide que lo suelte, lo deja caer al agua.
+
+
+
+## [54-076 · Eldrath pide flores para Walulu y para las pociones](../capitulos/54.md) · 02:19:54.000
+
+Tipo: `declaracion_personaje`.
+
+El grupo regresa a Iktan. Eldrath pide parte de las flores a quienes las han recogido y propone destinar la mitad a las pociones contra el dragón y la otra mitad a Walulu.
+
+La mitad es el reparto que propone, no una cantidad contada o entregada en ese momento.
+
+## [54-078 · Zelatros entrega la muestra en el templo](../capitulos/54.md) · 02:24:00.560
+
+Tipo: `hecho_confirmado`.
+
+Eldrath, Eleanor y Zelatros llegan al templo de Walulu. El elfo busca en vano las flores en sus bolsillos. Zelatros saca de su mochila las muestras reunidas y se las entrega a la chamana.
+
+
+
+## [54-079 · Walulu explica para qué quiere las flores](../capitulos/54.md) · 02:25:04.640
+
+Tipo: `declaracion_personaje`.
+
+Según Walulu, las flores se han alimentado de cuerpos y del estanque, y parecen servir para neutralizar ciertos venenos. Quiere probarlas para ayudar a Tesara y también emplearlas en las pociones destinadas al dragón.
+
+Se documenta la intención de Walulu. Aquí nadie bebe una poción de resistencia ni se administra delante de los viajeros un preparado a Tesara.
+
+## [54-080 · Un escudo y un herborista para enfrentar al dragón](../capitulos/54.md) · 02:25:46.920
+
+Tipo: `declaracion_personaje`.
+
+Eldrath cuenta que el dragón verde ha atacado a viajeros en el exterior y que se están preparando para matarlo. Zelatros se ofrece a ayudar y Eleanor brinda su escudo. Eldrath la querría en primera línea y dice a Walulu que el druida conoce las plantas.
+
+La invitación y el ofrecimiento no establecen que los dos participen después en la batalla.
+
+## [54-081 · Tesara aún no se estabiliza](../capitulos/54.md) · 02:27:48.439
+
+Tipo: `declaracion_personaje`.
+
+Walulu explica que el veneno de Tesara no parece empeorar, aunque tampoco se ha estabilizado. Espera mejorar su estado con las plantas. A la pregunta por el dolor bajo la piel responde que es el cuerpo el que sufre y que su mente está protegida.
+
+Es el estado descrito en agosto. El despertar posterior de Tesara tiene su propia fuente escrita.
+
+## [54-082 · Un regalo sin perdón inmediato](../capitulos/54.md) · 02:29:14.120
+
+Tipo: `hecho_confirmado`.
+
+Eldrath protesta por los insultos que ha recibido durante el viaje y mira a Eleanor. Acepta una moneda de plata y se guarda otro regalo, pero dice que regalarle algo no basta para que la perdone.
+
+La transcripción no permite identificar con seguridad el segundo objeto.
+
+## [54-090 · El baño de Eldrath y los desenlaces pendientes](../capitulos/54.md) · 02:41:22.560
+
+Tipo: `explicacion_director`.
+
+Eldrath va al lago de Iktan a lavarse. En el cierre, Zelatros sigue a prueba con Walulu y Froger, Eleanor permanece en el cofre extraplanar y Tryel e Ilikar acaban de beber la infusión que Walulu considera peligrosa.
+
+La visión de conjunto es del director. Eldrath llega al lago. Su intención de esconderse de su hermana no se juega.

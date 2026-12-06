@@ -8,11 +8,11 @@ Casa Roosevelt y reino Aragón describen procedencia y filiación, no dos person
 
 Etiquetas agrupadas: Eleanor de Aragón / Roosevelt (grafía e identidad nominal por aclarar).
 
-Base para revisar equivalencia: [32-002](../capitulos/32.md), [33-003](../capitulos/33.md), [36-003](../capitulos/36.md), [43-002](../capitulos/43.md), [43-009](../capitulos/43.md), [43-014](../capitulos/43.md), [43-015](../capitulos/43.md), [43-016](../capitulos/43.md), [43-017](../capitulos/43.md), [43-019](../capitulos/43.md), [43-021](../capitulos/43.md), [43-026](../capitulos/43.md), [43-029](../capitulos/43.md), [43-035](../capitulos/43.md), [43-036](../capitulos/43.md), [43-039](../capitulos/43.md), [43-040](../capitulos/43.md), [43-042](../capitulos/43.md), [43-043](../capitulos/43.md), [43-048](../capitulos/43.md), [43-049](../capitulos/43.md), [43-053](../capitulos/43.md), [43-055](../capitulos/43.md), [43-056](../capitulos/43.md), [43-060](../capitulos/43.md), [46-001](../capitulos/46.md), [46-004](../capitulos/46.md), [46-010](../capitulos/46.md), [46-014](../capitulos/46.md), [46-018](../capitulos/46.md), [46-019](../capitulos/46.md), [46-021](../capitulos/46.md), [46-022](../capitulos/46.md), [46-027](../capitulos/46.md), [46-032](../capitulos/46.md), [46-038](../capitulos/46.md), [46-043](../capitulos/46.md), [46-044](../capitulos/46.md), [46-047](../capitulos/46.md), [46-050](../capitulos/46.md), [46-053](../capitulos/46.md), [46-058](../capitulos/46.md), [46-065](../capitulos/46.md), [49-001](../capitulos/49.md), [49-002](../capitulos/49.md), [49-010](../capitulos/49.md), [49-014](../capitulos/49.md), [49-015](../capitulos/49.md), [49-018](../capitulos/49.md), [49-027](../capitulos/49.md), [49-022](../capitulos/49.md), [49-025](../capitulos/49.md), [49-031](../capitulos/49.md), [49-035](../capitulos/49.md), [49-036](../capitulos/49.md), [49-037](../capitulos/49.md), [49-042](../capitulos/49.md), [49-046](../capitulos/49.md), [49-048](../capitulos/49.md), [49-049](../capitulos/49.md), [49-050](../capitulos/49.md), [49-056](../capitulos/49.md), [49-062](../capitulos/49.md), [49-066](../capitulos/49.md), [49-068](../capitulos/49.md), [49-076](../capitulos/49.md), [49-087](../capitulos/49.md), [49-089](../capitulos/49.md), [49-090](../capitulos/49.md), [49-094](../capitulos/49.md), [49-097](../capitulos/49.md), [49-098](../capitulos/49.md), [49-102](../capitulos/49.md), [49-103](../capitulos/49.md), [49-107](../capitulos/49.md), [49-113](../capitulos/49.md).
+Base para revisar equivalencia: [32-002](../capitulos/32.md), [33-003](../capitulos/33.md), [36-003](../capitulos/36.md), [43-002](../capitulos/43.md), [43-009](../capitulos/43.md), [43-014](../capitulos/43.md), [43-015](../capitulos/43.md), [43-016](../capitulos/43.md), [43-017](../capitulos/43.md), [43-019](../capitulos/43.md), [43-021](../capitulos/43.md), [43-026](../capitulos/43.md), [43-029](../capitulos/43.md), [43-035](../capitulos/43.md), [43-036](../capitulos/43.md), [43-039](../capitulos/43.md), [43-040](../capitulos/43.md), [43-042](../capitulos/43.md), [43-043](../capitulos/43.md), [43-048](../capitulos/43.md), [43-049](../capitulos/43.md), [43-053](../capitulos/43.md), [43-055](../capitulos/43.md), [43-056](../capitulos/43.md), [43-060](../capitulos/43.md), [46-001](../capitulos/46.md), [46-004](../capitulos/46.md), [46-010](../capitulos/46.md), [46-014](../capitulos/46.md), [46-018](../capitulos/46.md), [46-019](../capitulos/46.md), [46-021](../capitulos/46.md), [46-022](../capitulos/46.md), [46-027](../capitulos/46.md), [46-032](../capitulos/46.md), [46-038](../capitulos/46.md), [46-043](../capitulos/46.md), [46-044](../capitulos/46.md), [46-047](../capitulos/46.md), [46-050](../capitulos/46.md), [46-053](../capitulos/46.md), [46-058](../capitulos/46.md), [46-065](../capitulos/46.md), [49-001](../capitulos/49.md), [49-002](../capitulos/49.md), [49-010](../capitulos/49.md), [49-014](../capitulos/49.md), [49-015](../capitulos/49.md), [49-018](../capitulos/49.md), [49-027](../capitulos/49.md), [49-022](../capitulos/49.md), [49-025](../capitulos/49.md), [49-031](../capitulos/49.md), [49-035](../capitulos/49.md), [49-036](../capitulos/49.md), [49-037](../capitulos/49.md), [49-042](../capitulos/49.md), [49-046](../capitulos/49.md), [49-048](../capitulos/49.md), [49-049](../capitulos/49.md), [49-050](../capitulos/49.md), [49-056](../capitulos/49.md), [49-062](../capitulos/49.md), [49-066](../capitulos/49.md), [49-068](../capitulos/49.md), [49-076](../capitulos/49.md), [49-087](../capitulos/49.md), [49-089](../capitulos/49.md), [49-090](../capitulos/49.md), [49-094](../capitulos/49.md), [49-097](../capitulos/49.md), [49-098](../capitulos/49.md), [49-102](../capitulos/49.md), [49-103](../capitulos/49.md), [49-107](../capitulos/49.md), [49-113](../capitulos/49.md), [54-001](../capitulos/54.md), [54-023](../capitulos/54.md), [54-031](../capitulos/54.md), [54-036](../capitulos/54.md), [54-044](../capitulos/54.md), [54-050](../capitulos/54.md), [54-060](../capitulos/54.md), [54-067](../capitulos/54.md), [54-075](../capitulos/54.md), [54-078](../capitulos/54.md), [54-080](../capitulos/54.md), [54-088](../capitulos/54.md), [54-089](../capitulos/54.md), [54-090](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Una recién llegada en plena guerra
 
@@ -97,6 +97,18 @@ Fuentes: [49-076 · Kilzer desconfía de la bendición solar y consulta la ruta]
 Eleanor asegura el golpe que quiebra la cabeza de la abominación. Después quiere apartarse deprisa con Erandy por temor al veneno, pero Molly le recuerda que su escudera no es una niña y ahora está menos herida que ella. El consejo de aceptar sus cuidados interrumpe la marcha. Eleanor no comparte el cambio de letras que reciben Patata y Erandy, aunque presencia la lectura y sale con ellos hacia Iktan.
 
 Fuentes: [49-102 · Eleanor derriba a la abominación](../capitulos/49.md) · 02:19:45.240 · [49-103 · Molly cuestiona que Eleanor siga tratando a Erandy como una niña](../capitulos/49.md) · 02:20:27.680 · [49-107 · Erandy recibe calma y una comprensión solo suya](../capitulos/49.md) · 02:26:04.319 · [49-113 · Los papeles salen del templo en manos de Patata](../capitulos/49.md) · 02:31:18.160.
+
+### Del hoyo de Ilikar a la orilla del estanque
+
+Eleanor intenta conocer a la gente que sostiene Iktan y acepta la expedición para salir a explorar. Una fruta la vuelve supersticiosa y toma el tropiezo del goliat por un mal augurio. Cuando Ilikar queda encajado en un hoyo, se tiende al borde y lo saca con una mano. En las ruinas es la caballera quien queda atrapada. Apoya el escudo contra las hojas, se abre paso por su cuenta y continúa peleando con las masas de moho.
+
+Fuentes: [54-001 · Eleanor intenta conocer la organización de Iktan](../capitulos/54.md) · 00:00:18.000 · [54-023 · Eleanor acepta salir con los viajeros](../capitulos/54.md) · 00:28:56.240 · [54-031 · La paladina supersticiosa y el goliat torpe](../capitulos/54.md) · 00:48:32.520 · [54-036 · Eleanor saca a Ilikar del hoyo](../capitulos/54.md) · 00:55:31.760 · [54-044 · Eleanor queda ciega y presa del moho](../capitulos/54.md) · 01:07:54.760 · [54-050 · Eleanor rompe las hojas con su escudo](../capitulos/54.md) · 01:21:19.440 · [54-060 · Una voz y una curación para Eleanor](../capitulos/54.md) · 01:47:34.639 · [54-067 · Eleanor se cura al terminar la pelea](../capitulos/54.md) · 02:00:26.159.
+
+### La muestra y el cofre
+
+Eleanor se cubre la cara con un paño mojado para llevarse su propia flor. En Iktan ofrece a Eldrath el escudo para la futura lucha con el dragón. Sale a buscar a su escudera y sorprende a Archi incomodando a Molly. Cuando interviene y llama enano al inventor, él la hace desaparecer en un cofre mágico. La expedición concluye con la caballera en otro plano.
+
+Fuentes: [54-075 · El paño mojado de Eleanor](../capitulos/54.md) · 02:17:33.359 · [54-078 · Zelatros entrega la muestra en el templo](../capitulos/54.md) · 02:24:00.560 · [54-080 · Un escudo y un herborista para enfrentar al dragón](../capitulos/54.md) · 02:25:46.920 · [54-088 · Eleanor busca a Erandy en la taberna](../capitulos/54.md) · 02:37:45.359 · [54-089 · Archi encierra a Eleanor en un cofre de otro plano](../capitulos/54.md) · 02:39:08.840 · [54-090 · El baño de Eldrath y los desenlaces pendientes](../capitulos/54.md) · 02:41:22.560.
 
 ## Registros y evidencias
 
@@ -1379,3 +1391,243 @@ Tipo: `explicacion_director`.
 Al recapitular la investigación del templo, el director recuerda que Poncelot extrajo de la profecía la pista de los dos Ojos. Molly recordaba haber visto uno en manos de Nox. Para seguir esa pista la expedición necesita recuperar el Zampaolas.
 
 El viaje al templo y la interpretación posterior se recapitulan juntos. Poncelot contribuyó a la interpretación; este pasaje no lo sitúa entre los expedicionarios del templo.
+
+## [54-001 · Eleanor intenta conocer la organización de Iktan](../capitulos/54.md) · 00:00:18.000
+
+Tipo: `declaracion_personaje`.
+
+Tras la visita al templo con Molly, Eleanor dedica sus días a averiguar quién dirige Iktan y a conocer a sus habitantes y comerciantes.
+
+Describe una indagación en curso, sin presentar una lista de autoridades.
+
+## [54-023 · Eleanor acepta salir con los viajeros](../capitulos/54.md) · 00:28:56.240
+
+Tipo: `hecho_confirmado`.
+
+Ilikar guarda la libreta y paga. Antes de partir, los viajeros invitan a Eleanor a la búsqueda de las flores. Ella acepta porque quiere explorar y distraerse. Los cuatro salen hacia la jungla.
+
+Zelatros se les une después, ya en la jungla.
+
+## [54-025 · Escamas azules entre flores azules](../capitulos/54.md) · 00:32:18.840
+
+Tipo: `hecho_confirmado`.
+
+Al oír voces de personas, Zelatros se esconde. Camufla las partes azules de su cuerpo entre flores de ese color y alcanza a ver al grupo mientras trata de orientarse hacia el lago.
+
+Los viajeros todavía no advierten su presencia.
+
+## [54-026 · Descanso con el estómago lleno](../capitulos/54.md) · 00:34:43.399
+
+Tipo: `hecho_confirmado`.
+
+Ilikar reconoce que el chuletón le ha sentado mal con la marcha. El grupo se detiene a descansar y el goliat, sentado junto a Tryel, saca pan y fiambre para compartir. Zelatros los observa desde su escondite.
+
+La causa del malestar es la que explica Ilikar.
+
+## [54-028 · Un viajero con pétalos en la mochila](../capitulos/54.md) · 00:40:23.680
+
+Tipo: `hecho_confirmado`.
+
+Zelatros se incorpora de improviso al oír hablar de las flores. Ilikar se pone delante de Eldrath con la lanza. Aparece un dracónido azul de harapos, lanza y mochila de la que sobresalen pétalos. Eldrath responde a la sospecha de que sea hijo del dragón e Ilikar deja la lanza en el suelo.
+
+La conjetura de Ilikar sobre el parentesco no identifica a la familia de Zelatros.
+
+## [54-030 · Zelatros acepta ir sin cobrar](../capitulos/54.md) · 00:47:00.400
+
+Tipo: `hecho_confirmado`.
+
+Al ver que los viajeros ya están por marcharse, Zelatros aclara que nunca se ha negado a ayudarlos. Explica que no necesita un pago. Lo invitan a seguir con ellos.
+
+El acuerdo permite buscar las flores juntos.
+
+## [54-031 · La paladina supersticiosa y el goliat torpe](../capitulos/54.md) · 00:48:32.520
+
+Tipo: `hecho_confirmado`.
+
+Zelatros rechaza la fruta que le ofrece Tryel. Eleanor se come una y se vuelve supersticiosa. Otra vuelve torpe a Ilikar, que pisa sin querer la cola de Zelatros. Eleanor atribuye el incidente a la mala suerte de haber pisado una raíz.
+
+La mala suerte es la interpretación de Eleanor. Los efectos de juego se adjudican en la mesa.
+
+## [54-034 · El grupo pierde de vista a Ilikar](../capitulos/54.md) · 00:51:30.079
+
+Tipo: `hecho_confirmado`.
+
+La expedición se mete entre enredaderas, barro y mosquitos. Sufren daño. Cuando Tryel se gira para decirle al goliat que cree que se han perdido, descubre que Ilikar ya no está detrás.
+
+Las enredaderas del camino aún no se identifican con las plantas que les describió Walulu.
+
+## [54-036 · Eleanor saca a Ilikar del hoyo](../capitulos/54.md) · 00:55:31.760
+
+Tipo: `hecho_confirmado`.
+
+Al oír que Ilikar está atrapado, Eleanor se tiende al borde del hoyo. El goliat le coge la mano y ella tira hasta sacarlo. Agradecido, Ilikar elogia a las mujeres del lugar y Eleanor le recuerda que también viene de lejos.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-037 · Los cuatro dinosaurios que recuerda Eleanor](../capitulos/54.md) · 00:57:40.839
+
+Tipo: `declaracion_personaje`.
+
+Eleanor cuenta que ha matado cuatro dinosaurios grandes. Atribuye uno al cañón, otro a su espada y los otros dos a la ayuda de Zoltan. Ilikar, que solo cuenta uno en su haber, confunde a Zoltan con el maestro Tortas hasta que ella menciona los rayos.
+
+Las bajas y sus circunstancias son un recuerdo contado en el camino. Zoltan y Tortas solo aparecen en la conversación.
+
+## [54-039 · Eldrath se pone en marcha](../capitulos/54.md) · 01:00:22.520
+
+Tipo: `declaracion_personaje`.
+
+Al oír que los demás lo llaman líder, Eldrath contesta que se ha limitado a pedir que se concentren. Les advierte que dejará atrás a quien se retrase y sigue andando.
+
+Es su manera de terminar la discusión. No se celebra una elección de mando.
+
+## [54-042 · La advertencia de Eldrath](../capitulos/54.md) · 01:03:05.319
+
+Tipo: `declaracion_personaje`.
+
+Eldrath les recuerda que hay plantas mutantes que se alimentan de cadáveres y les pide que eviten el agua. Cuando manda a Eleanor e Ilikar a la cabeza, el goliat avanza dispuesto a pisar las raíces con la punta de la lanza encendida. Eldrath cubre a sus compañeros desde atrás.
+
+Son precauciones y órdenes antes del ataque. No se identifican aquí las propiedades del agua.
+
+## [54-044 · Eleanor queda ciega y presa del moho](../capitulos/54.md) · 01:07:54.760
+
+Tipo: `hecho_confirmado`.
+
+Eleanor mete el pie en una parte húmeda del suelo. La masa la atrapa y le cubre el cuerpo hasta cegarla. Eldrath ve lo que ha ocurrido desde la retaguardia.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-046 · Las dagas de Eldrath y el relevo de Ilikar](../capitulos/54.md) · 01:12:03.600
+
+Tipo: `hecho_confirmado`.
+
+Eldrath arroja dos dagas contra la masa que tiene a Eleanor y una de ellas impacta. Le pide a Tryel que apoye al dracónido. Ilikar entra en furia, golpea al primer adversario con fuego y corre a auxiliar a Zelatros, confiando a Eleanor y Tryel el enemigo que deja atrás.
+
+El director distingue al primer adversario, vulnerable al fuego, de la planta que recibe el segundo golpe.
+
+## [54-050 · Eleanor rompe las hojas con su escudo](../capitulos/54.md) · 01:21:19.440
+
+Tipo: `hecho_confirmado`.
+
+A ciegas, Eleanor se apoya en el escudo y abre una brecha en las hojas hasta salir. Se lanza escudo de fe. Cuando la mole le acierta el primero de sus dos golpes, la paladina pierde la concentración en el conjuro.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-055 · Eldrath abate la planta que retiene al druida](../capitulos/54.md) · 01:34:05.400
+
+Tipo: `hecho_confirmado`.
+
+Eleanor carga contra la masa verde con un golpe divino. Eldrath se separa de su propio adversario, toma distancia y ataca a la planta que mantiene sujeto a Zelatros. La planta muere y deja libre al dracónido. A Ilikar todavía lo sujeta la otra.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-057 · La ayuda invisible llega hasta Eleanor](../capitulos/54.md) · 01:39:12.719
+
+Tipo: `hecho_confirmado`.
+
+Las dos masas llegan a rodear a la caballera. Tryel la socorre sin abandonar la invisibilidad, añade una patada a sus ataques y derriba a uno de los enemigos. El director recuerda que la criatura grande puede percibir a Tryel aun cuando sus compañeros no la ven.
+
+La percepción a ciegas se atribuye al enemigo que tiene atrapado a Ilikar. No implica que todos los combatientes puedan ver a Tryel.
+
+## [54-058 · El combate prosigue junto a la piedra](../capitulos/54.md) · 01:43:34.520
+
+Tipo: `hecho_confirmado`.
+
+Eleanor descarga otro golpe divino contra el adversario que queda abajo. Eldrath se oculta detrás de una piedra, se aprovecha de que la criatura ya está herida y acierta su ataque desde el escondite.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-060 · Una voz y una curación para Eleanor](../capitulos/54.md) · 01:47:34.639
+
+Tipo: `hecho_confirmado`.
+
+Eleanor aguanta los golpes de la masa. Oye una voz que le pregunta si puede resistir y siente una curación. Tryel, todavía invisible, ataca al mismo enemigo y anima a su compañera.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-066 · El cuchillo de hielo alcanza también a Eleanor](../capitulos/54.md) · 01:57:21.480
+
+Tipo: `hecho_confirmado`.
+
+Zelatros recobra su forma habitual para alcanzar con un cuchillo de hielo a la masa que sigue junto a Eleanor. El arma estalla junto a Eleanor y el druida le ofrece curarla.
+
+El área del hechizo incluye a la paladina. Su disculpa y la respuesta de Eleanor confirman el daño a la compañera.
+
+## [54-067 · Eleanor se cura al terminar la pelea](../capitulos/54.md) · 02:00:26.159
+
+Tipo: `hecho_confirmado`.
+
+Eleanor acierta con su ataque y gasta un castigo de segundo nivel. Cuando acaba el combate se quita un guante y emplea su reserva de curación. Zelatros se disculpa por el daño del hechizo.
+
+El impacto del ataque se narra. El texto no detalla el último aliento de esta criatura.
+
+## [54-073 · Tos al cabo de uno o dos minutos](../capitulos/54.md) · 02:11:42.920
+
+Tipo: `hecho_confirmado`.
+
+Eleanor intenta un baile mecánico, Ilikar gira dentro del agua y Zelatros baila a gusto con las flores. Pasados uno o dos minutos, los compañeros empiezan a toser y recobran el control de sus movimientos.
+
+
+
+## [54-075 · El paño mojado de Eleanor](../capitulos/54.md) · 02:17:33.359
+
+Tipo: `hecho_confirmado`.
+
+Eleanor se cubre la cara con un paño mojado para llevarse otra flor que quiere estudiar. La maniobra desencadena otro baile y la paladina consigue su muestra. El grupo se dispone a marcharse.
+
+La partida no muestra un estudio posterior de la muestra de Eleanor.
+
+## [54-078 · Zelatros entrega la muestra en el templo](../capitulos/54.md) · 02:24:00.560
+
+Tipo: `hecho_confirmado`.
+
+Eldrath, Eleanor y Zelatros llegan al templo de Walulu. El elfo busca en vano las flores en sus bolsillos. Zelatros saca de su mochila las muestras reunidas y se las entrega a la chamana.
+
+
+
+## [54-079 · Walulu explica para qué quiere las flores](../capitulos/54.md) · 02:25:04.640
+
+Tipo: `declaracion_personaje`.
+
+Según Walulu, las flores se han alimentado de cuerpos y del estanque, y parecen servir para neutralizar ciertos venenos. Quiere probarlas para ayudar a Tesara y también emplearlas en las pociones destinadas al dragón.
+
+Se documenta la intención de Walulu. Aquí nadie bebe una poción de resistencia ni se administra delante de los viajeros un preparado a Tesara.
+
+## [54-080 · Un escudo y un herborista para enfrentar al dragón](../capitulos/54.md) · 02:25:46.920
+
+Tipo: `declaracion_personaje`.
+
+Eldrath cuenta que el dragón verde ha atacado a viajeros en el exterior y que se están preparando para matarlo. Zelatros se ofrece a ayudar y Eleanor brinda su escudo. Eldrath la querría en primera línea y dice a Walulu que el druida conoce las plantas.
+
+La invitación y el ofrecimiento no establecen que los dos participen después en la batalla.
+
+## [54-082 · Un regalo sin perdón inmediato](../capitulos/54.md) · 02:29:14.120
+
+Tipo: `hecho_confirmado`.
+
+Eldrath protesta por los insultos que ha recibido durante el viaje y mira a Eleanor. Acepta una moneda de plata y se guarda otro regalo, pero dice que regalarle algo no basta para que la perdone.
+
+La transcripción no permite identificar con seguridad el segundo objeto.
+
+## [54-088 · Eleanor busca a Erandy en la taberna](../capitulos/54.md) · 02:37:45.359
+
+Tipo: `hecho_confirmado`.
+
+En busca de Erandy, Eleanor se encuentra a Ilikar y Tryel bebiendo. Ve al gnomo de patas mecánicas que trata de cortejar a Molly. Ella aparta a Archi, que le insiste con bebida y flores e intenta llevarse un cabello.
+
+Eleanor no encuentra allí a Erandy. El intento de tomar un pelo no confirma que lo consiga.
+
+## [54-089 · Archi encierra a Eleanor en un cofre de otro plano](../capitulos/54.md) · 02:39:08.840
+
+Tipo: `hecho_confirmado`.
+
+Eleanor intenta sujetar a Archi para que deje respirar a Molly. Él le pide que se marche. Después de que lo llame enano, hace aparecer un gran cofre mágico que se traga a la paladina y desaparece a otro plano. Archi continúa su cortejo.
+
+Alguien promete sacarla después, pero el capítulo termina con Eleanor dentro. El intercambio de la mesa sobre otra campaña no atribuye allí la escena.
+
+## [54-090 · El baño de Eldrath y los desenlaces pendientes](../capitulos/54.md) · 02:41:22.560
+
+Tipo: `explicacion_director`.
+
+Eldrath va al lago de Iktan a lavarse. En el cierre, Zelatros sigue a prueba con Walulu y Froger, Eleanor permanece en el cofre extraplanar y Tryel e Ilikar acaban de beber la infusión que Walulu considera peligrosa.
+
+La visión de conjunto es del director. Eldrath llega al lago. Su intención de esconderse de su hermana no se juega.

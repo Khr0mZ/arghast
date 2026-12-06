@@ -8,11 +8,11 @@ Nombre editorial descriptivo. Tryel aporta el enlace con la cueva de su envenena
 
 Etiquetas agrupadas: Cueva envenenada explorada por el grupo.
 
-Base para revisar equivalencia: [48-014](../capitulos/48.md), [48-015](../capitulos/48.md), [48-036](../capitulos/48.md), [48-037](../capitulos/48.md), [48-040](../capitulos/48.md), [48-041](../capitulos/48.md), [48-042](../capitulos/48.md), [48-043](../capitulos/48.md), [48-044](../capitulos/48.md), [48-045](../capitulos/48.md), [48-046](../capitulos/48.md), [48-047](../capitulos/48.md), [48-048](../capitulos/48.md), [48-049](../capitulos/48.md), [48-050](../capitulos/48.md), [48-051](../capitulos/48.md), [48-052](../capitulos/48.md), [48-053](../capitulos/48.md), [48-054](../capitulos/48.md), [48-056](../capitulos/48.md), [48-057](../capitulos/48.md), [48-060](../capitulos/48.md), [48-070](../capitulos/48.md), [48-072](../capitulos/48.md), [48-074](../capitulos/48.md), [48-075](../capitulos/48.md), [48-076](../capitulos/48.md), [48-077](../capitulos/48.md), [48-078](../capitulos/48.md), [48-081](../capitulos/48.md), [48-082](../capitulos/48.md), [48-083](../capitulos/48.md), [48-084](../capitulos/48.md), [48-086](../capitulos/48.md), [48-087](../capitulos/48.md), [48-090](../capitulos/48.md), [48-092](../capitulos/48.md), [48-094](../capitulos/48.md), [48-096](../capitulos/48.md), [48-099](../capitulos/48.md), [48-104](../capitulos/48.md), [48-106](../capitulos/48.md), [48-112](../capitulos/48.md), [48-113](../capitulos/48.md), [48-114](../capitulos/48.md), [48-115](../capitulos/48.md), [48-117](../capitulos/48.md), [48-119](../capitulos/48.md), [48-122](../capitulos/48.md), [48-123](../capitulos/48.md), [48-124](../capitulos/48.md), [48-125](../capitulos/48.md), [48-126](../capitulos/48.md), [48-127](../capitulos/48.md), [48-128](../capitulos/48.md).
+Base para revisar equivalencia: [48-014](../capitulos/48.md), [48-015](../capitulos/48.md), [48-036](../capitulos/48.md), [48-037](../capitulos/48.md), [48-040](../capitulos/48.md), [48-041](../capitulos/48.md), [48-042](../capitulos/48.md), [48-043](../capitulos/48.md), [48-044](../capitulos/48.md), [48-045](../capitulos/48.md), [48-046](../capitulos/48.md), [48-047](../capitulos/48.md), [48-048](../capitulos/48.md), [48-049](../capitulos/48.md), [48-050](../capitulos/48.md), [48-051](../capitulos/48.md), [48-052](../capitulos/48.md), [48-053](../capitulos/48.md), [48-054](../capitulos/48.md), [48-056](../capitulos/48.md), [48-057](../capitulos/48.md), [48-060](../capitulos/48.md), [48-070](../capitulos/48.md), [48-072](../capitulos/48.md), [48-074](../capitulos/48.md), [48-075](../capitulos/48.md), [48-076](../capitulos/48.md), [48-077](../capitulos/48.md), [48-078](../capitulos/48.md), [48-081](../capitulos/48.md), [48-082](../capitulos/48.md), [48-083](../capitulos/48.md), [48-084](../capitulos/48.md), [48-086](../capitulos/48.md), [48-087](../capitulos/48.md), [48-090](../capitulos/48.md), [48-092](../capitulos/48.md), [48-094](../capitulos/48.md), [48-096](../capitulos/48.md), [48-099](../capitulos/48.md), [48-104](../capitulos/48.md), [48-106](../capitulos/48.md), [48-112](../capitulos/48.md), [48-113](../capitulos/48.md), [48-114](../capitulos/48.md), [48-115](../capitulos/48.md), [48-117](../capitulos/48.md), [48-119](../capitulos/48.md), [48-122](../capitulos/48.md), [48-123](../capitulos/48.md), [48-124](../capitulos/48.md), [48-125](../capitulos/48.md), [48-126](../capitulos/48.md), [48-127](../capitulos/48.md), [48-128](../capitulos/48.md), [53-003](../capitulos/53.md).
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Las pistas conducen a una entrada oculta
 
@@ -55,6 +55,12 @@ Fuentes: [48-087 · Un gran esqueleto junto al tesoro](../capitulos/48.md) · 02
 La serpiente y los esqueletos son vencidos. El examen de las paredes no revela inscripciones, pero Naór y Tesara perciben una magia antigua que se apaga por toda la cámara. El director distingue ese rastro de las pozas y lo utiliza para orientar la deducción sobre la ausencia del dragón. Eldrath y Tesara recogen veneno mientras Coyote obtiene otra muestra de la serpiente; los viajeros salen debilitados sin descontaminar el lugar o documentar una ocupación posterior.
 
 Fuentes: [48-112 · El disparo derriba a la serpiente, pero resiste](../capitulos/48.md) · 02:56:49.040 · [48-113 · Naór remata a la serpiente y disimula el golpe](../capitulos/48.md) · 02:58:36.560 · [48-114 · Naór encadena ataques contra los esqueletos](../capitulos/48.md) · 02:59:42.479 · [48-115 · Eldrath arrebata a Tryel el último remate](../capitulos/48.md) · 03:01:42.279 · [48-117 · Tesara no encuentra marcas en la serpiente derrotada](../capitulos/48.md) · 03:05:05.319 · [48-119 · Naór percibe una magia antigua que se apaga](../capitulos/48.md) · 03:07:19.800 · [48-122 · La sala no contiene las inscripciones que buscan](../capitulos/48.md) · 03:10:26.080 · [48-123 · Tesara detecta el mismo rastro en toda la cámara](../capitulos/48.md) · 03:11:50.560 · [48-124 · El director separa el rastro mágico de las pozas](../capitulos/48.md) · 03:14:10.600 · [48-125 · Eldrath llena su cantimplora de veneno](../capitulos/48.md) · 03:18:45.600 · [48-126 · Tesara recoge una segunda muestra de las pozas](../capitulos/48.md) · 03:19:49.239 · [48-127 · Coyote obtiene veneno del colmillo restante](../capitulos/48.md) · 03:20:48.760 · [48-128 · Los compañeros abandonan la cueva heridos](../capitulos/48.md) · 03:21:47.680.
+
+### La investigación continúa en Iktan
+
+Eldrath guarda un propósito para el veneno que recogió al salir de la cueva. En Iktan entrega su frasco al alquimista y le pide que investigue cómo preparar pociones que los protejan de ese veneno. Con la muestra en otras manos, el elfo puede ocuparse de los preparativos contra el dragón.
+
+Fuentes: [53-003 · La muestra de la cueva llega al alquimista](../capitulos/53.md) · 00:02:06.840.
 
 ## Registros y evidencias
 
@@ -505,3 +511,11 @@ Tipo: `hecho_confirmado`.
 Después de recoger las muestras los compañeros acuerdan marcharse cuanto antes: reconocen que están debilitados y alguno se encuentra mal. Inician el camino de vuelta mientras la narración regresa a Iktan.
 
 Emprender el regreso no demuestra que todo el grupo haya llegado ya a la ciudad, descansado o neutralizado el veneno.
+
+## [53-003 · La muestra de la cueva llega al alquimista](../capitulos/53.md) · 00:02:06.840
+
+Tipo: `declaracion_personaje`.
+
+Eldrath ha dejado al alquimista su propio frasco de la expedición a la cueva. Le ha pedido que investigue el contenido para elaborar pociones contra ese veneno concreto, y mientras espera piensa en cómo prepararse contra el dragón.
+
+Eldrath da cuenta del encargo. El alquimista aún está investigando.

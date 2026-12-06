@@ -1,5 +1,13 @@
 # Lugares y regiones de Xoltacan
 
+## Las ruinas del estanque de las flores
+
+Walulu sitúa las ruinas al norte de Iktan, cerca del pantano. Cuenta que hubo allí un manantial al que se atribuían propiedades benditas y que, tras una catástrofe, muchos cuerpos acabaron en el agua. Quedan columnas caídas, esculturas y restos de muros entre la vegetación. Bajo la superficie rojiza y oscura del estanque aún se distingue un resplandor. Los pétalos morados, amarillos y rojizos que busca Eldrath crecen en la orilla. De cerca, Zelatros ve que las venas de los pétalos laten. Entre las amenazas del lugar hay plantas con raíces largas y una boca central, y masas de moho que consiguen envolver por completo a Eleanor. [Las indicaciones de Walulu](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=1033s) · [La llegada a las ruinas](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=3663s) · [Las flores vistas de cerca](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=3887s).
+
+## El campo de prácticas en la linde de Iktan
+
+Eldrath encuentra huellas de las botas de Tryel en el terreno removido de la ciudad y escoge las que llevan al norte. En la linde, Tryel y Chopito han dispuesto varios recintos. Junto al primer cercado se alzan cajas y barriles. En el siguiente, una bola cuelga de un poste. Más allá hay lonas tensadas como velas, piedras donde amarrarse y pasto para las ovejas. Dentro del laberinto, Oghma divisa desde el muro una salida al norte. Tryel lleva luego a los viajeros al sur, al ruedo donde iba a soltar el estegosaurio. Cuando Tessa busca un lugar para la emboscada semanas después, Walulu la invita a recordar qué aprendieron en aquel terreno. [El recorrido del capítulo 53](capitulos/53.md) · [La respuesta de Walulu](https://discord.com/channels/946724148628041748/1504602363728756846/1553491709592076389).
+
 ## El estanque de los cuellos largos
 
 Naór sigue un cuello que sobresale del arbolado hasta un estanque frecuentado por varias especies. Glob pide saliva a uno de los grandes herbívoros mientras sus compañeros se distribuyen por la orilla. El sonido que precede a la estampida llega del noreste. El estanque se reconoce por este encuentro; la expedición no da coordenadas para volver. [Expedición al estanque](capitulos/52.md).

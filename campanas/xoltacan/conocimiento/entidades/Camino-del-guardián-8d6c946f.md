@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-027](../capitulos/51.md), [51-028](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Un pasillo que devuelve al comienzo
 

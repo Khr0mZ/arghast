@@ -12,7 +12,7 @@ Base para revisar equivalencia: [45-002](../capitulos/45.md), [45-003](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Las dos horas anteriores al viaje
 

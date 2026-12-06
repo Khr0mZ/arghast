@@ -8,11 +8,11 @@ Se distingue del líquido negro de la base y de la savia curativa que le brota a
 
 Etiquetas agrupadas: Resina del Gran Árbol Anciano; Savia del árbol ancestral.
 
-Base para revisar equivalencia: [50-014](../capitulos/50.md), [50-072](../capitulos/50.md), [50-074](../capitulos/50.md), [50-075](../capitulos/50.md), [50-076](../capitulos/50.md), [50-077](../capitulos/50.md), [50-078](../capitulos/50.md), [50-080](../capitulos/50.md), [50-082](../capitulos/50.md), [50-083](../capitulos/50.md).
+Base para revisar equivalencia: [50-014](../capitulos/50.md), [50-072](../capitulos/50.md), [50-074](../capitulos/50.md), [50-075](../capitulos/50.md), [50-076](../capitulos/50.md), [50-077](../capitulos/50.md), [50-078](../capitulos/50.md), [50-080](../capitulos/50.md), [50-082](../capitulos/50.md), [50-083](../capitulos/50.md), [53-008](../capitulos/53.md).
 
 ## Origen y recorrido
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### De la copa al altar
 
@@ -25,6 +25,12 @@ Fuentes: [50-014 · El encargo es conseguir resina para ayudar a Cuicapalli](../
 Walulu necesitaba la resina para contrarrestar el veneno de los yuan-ti. Cuando Naór conoce la pérdida del árbol, le encarga conseguir saliva de un cuello largo. Los viajeros consiguen el sustituto y lo entregan en el templo. Sigue sin verse qué resultado darán las preparaciones.
 
 Fuentes: [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680 · [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240 · [52-010 · El encargo de conseguir saliva de un cuello largo](../capitulos/52.md) · 00:14:34.720 · [52-074 · Walulu acepta la baba en sus tarros](../capitulos/52.md) · 02:07:32.360.
+
+### La hazaña que recuerda Oghma
+
+Al presentarse a Tessa, Oghma escoge la expedición en busca de savia para explicar por qué la tienen por heroína. De su explicación quedan el líquido que fueron a recoger y su relación con los muertos. Tessa, que ha pasado esos días en la biblioteca de Walulu, escucha la historia y se ofrece a pagar la ronda.
+
+Fuentes: [53-008 · Una investigadora y una heroína de la savia](../capitulos/53.md) · 00:08:33.159.
 
 ## Registros y evidencias
 
@@ -123,3 +129,11 @@ Tipo: `declaracion_personaje`.
 Naór teme que el árbol sostuviera el ritual protector de Iktan. Walulu la tranquiliza en ese punto: necesitaban la resina para intentar contrarrestar el veneno de los yuan-ti. Le han llegado noticias de que también han atacado Cuicapalli. Perder el árbol complica la preparación del remedio.
 
 El ataque a Cuicapalli llega por noticias recibidas por Walulu.
+
+## [53-008 · Una investigadora y una heroína de la savia](../capitulos/53.md) · 00:08:33.159
+
+Tipo: `declaracion_personaje`.
+
+Tessa se identifica como miembro de la defensa de Iktan y explica que busca información sobre la amenaza en la biblioteca del santuario de Walulu. Oghma se proclama heroína por la salida en busca de savia y Tessa se ofrece a pagar la ronda.
+
+Oghma se atribuye renombre; Tessa acaba de conocerla.

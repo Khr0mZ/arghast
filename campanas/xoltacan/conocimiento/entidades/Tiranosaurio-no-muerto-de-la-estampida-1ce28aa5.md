@@ -12,7 +12,7 @@ Base para revisar equivalencia: [52-044](../capitulos/52.md), [52-052](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### La irrupción del depredador
 

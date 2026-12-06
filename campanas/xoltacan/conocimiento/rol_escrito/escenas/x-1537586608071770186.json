@@ -5,8 +5,8 @@
   "hilo_id": "1524091803647741996",
   "hilo_nombre": "Jungla - En alguna parte de Xoltacán",
   "titulo": "Naór e Ilikar comparten historias junto al lago",
-  "resumen": "Hablan del futuro de Thuun-Khaz y de la misión diplomática de la princesa antes de bañarse juntos.",
-  "relato": "Tras la curación de Walulu, Ilikar invita a Naór a pescar cerca del bosque verde. Compra cerveza mientras ella se cambia de ropa para la salida. El goliat cuenta que unos humanos le enseñaron a navegar a cambio de reparar casas, y atribuye parte de sus cicatrices a una sierpe marina. El ojo ciego procede, según él, de un encuentro infantil con los dueños del valle blanco.\n\nNaór relata que es la mayor de tres hermanos y que sus padres dirigieron su formación guerrera en Aztlán. Ilikar habla de la escasez del norte y de los dragones blancos de sus montañas. Ha salido a buscar un futuro hogar para su tribu antes de que falten recursos y su hermano Ilikan tenga que dirigirla en crisis. Es un temor y propósito, sin profecía demostrada.\n\nLa princesa propone plantearlo al concilio cuando resuelvan la amenaza yuan-ti. Lo empuja al lago y salta tras él, tratando de superar el miedo al agua. Ambos bromean y siguen conversando a flote.\n\nNaór explica que se ofreció a reunir a los líderes en Tutukan y que Perlasal pone obstáculos. Le preocupa un emisario de Aztlán que lleva semanas de retraso. No quiere sustituir pronto a su padre. Cuando empieza a acercarse a Ilikar, recuerda en privado que llega tarde a recoger a Leo. Su nerviosismo deja la escena abierta hacia la siguiente unidad.",
+  "resumen": "Ilikar cuenta cómo se hizo sus cicatrices y qué futuro busca para su tribu. En el lago, Naór le habla de su formación y del concilio.",
+  "relato": "Tras la curación de Walulu, Ilikar invita a Naór a pescar cerca del bosque verde. Compra cerveza mientras ella se cambia de ropa para la salida. El goliat cuenta que unos humanos le enseñaron a navegar a cambio de reparar casas, y atribuye parte de sus cicatrices a una sierpe marina. El ojo ciego procede, según él, de un encuentro infantil con los dueños del valle blanco.\n\nNaór relata que es la mayor de tres hermanos y que sus padres dirigieron su formación guerrera en Aztlán. Ilikar habla de la escasez del norte y de los dragones blancos de sus montañas. Ha salido a buscar un futuro hogar para su tribu antes de que falten recursos y su hermano Ilikan tenga que dirigirla en crisis. Es un temor y propósito, sin profecía demostrada.\n\nLa princesa propone plantearlo al concilio cuando resuelvan la amenaza yuan-ti. Lo empuja al lago y salta tras él, tratando de superar el miedo al agua. Ambos bromean y siguen conversando a flote.\n\nNaór le cuenta cómo se ofreció para reunir a los líderes en Tutucan. Ilikar le pregunta a cuántos ha convencido y vuelve por un instante a imaginar un hogar para Thuun-Khaz, en un sitio más frío que aquella jungla.",
   "participantes": [
     "Naór",
     "Ilikar"
@@ -31,37 +31,26 @@
       "mensaje_id": "1537629874867667055",
       "afirmacion": "Naór cuenta su misión de reunir líderes en Tutukan.",
       "tipo": "dialogo"
-    },
-    {
-      "mensaje_id": "1537935049100632125",
-      "afirmacion": "Expresa preocupación por el emisario de Aztlán y las trabas de Perlasal.",
-      "tipo": "dialogo"
-    },
-    {
-      "mensaje_id": "1537943035885650090",
-      "afirmacion": "Recuerda que debe recoger a Leo, sin decírselo aún al goliat.",
-      "tipo": "pensamiento"
     }
   ],
   "notas": [
     "Retrato de Naór inspeccionado.",
     "La ayuda a la tribu es propuesta futura, sin autorización de asentamiento.",
-    "Las historias previas se atribuyen a sus narradores.",
-    "El motivo del nerviosismo es un pensamiento privado y no un nuevo ataque de miedo al agua."
+    "Las historias previas se atribuyen a sus narradores."
   ],
   "estado": "continuacion",
   "revisada": true,
   "inicio_utc": "2026-08-13T22:20:14.342000+00:00",
-  "fin_utc": "2026-08-14T21:59:49.084000+00:00",
+  "fin_utc": "2026-08-14T01:36:08.137000+00:00",
   "fecha_local": "2026-08-14",
   "intervalo": {
     "anterior": 52,
     "siguiente": 53,
     "anterior_catalogado": true,
-    "siguiente_catalogado": false,
+    "siguiente_catalogado": true,
     "anterior_fuente": "https://discord.com/channels/946724148628041748/946724149131378707/1537533079118155877",
     "siguiente_fuente": "https://discord.com/channels/946724148628041748/946724149131378707/1537882794368180227",
-    "ambito": "despues_del_catalogo",
+    "ambito": "entre_capitulos",
     "criterio": "horario_y_duracion_con_retrasos",
     "confianza": "cronologica",
     "referencias": [
@@ -79,14 +68,14 @@
         "capitulo": 53,
         "fecha": "2026-08-14",
         "inicio_referencia_utc": "2026-08-14T17:54:11+00:00",
-        "fin_estimado_utc": null,
-        "duracion_video_segundos": null,
-        "tipo_referencia": "tarjeta_twitch_sin_video",
-        "catalogado": false,
+        "fin_estimado_utc": "2026-08-14T20:08:52+00:00",
+        "duracion_video_segundos": 8081,
+        "tipo_referencia": "tarjeta_twitch",
+        "catalogado": true,
         "fuente": "https://discord.com/channels/946724148628041748/946724149131378707/1537882794368180227"
       }
     ],
-    "nota": "Ordenación por las fechas de los mensajes y los directos de Twitch. El final se estima sumando la duración del vídeo a la hora de referencia del aviso o calendario. El rol anterior a ese final estimado se sitúa antes de la sesión, admitiendo retrasos; el posterior, después. No acredita las horas reales de juego. Un directo sin hora o duración suficiente solo permite orientar por el día; el rol de ese día se conserva antes."
+    "nota": "Ordenación por las fechas de los mensajes y los directos de Twitch. El final se estima sumando la duración del vídeo a la hora de referencia del aviso o calendario. El rol anterior a ese final estimado se sitúa antes de la sesión, admitiendo retrasos; el posterior, después. No acredita las horas reales de juego."
   },
   "fuentes": [
     {
@@ -383,58 +372,6 @@
       "referencia": "1537629874867667055",
       "url_discord": "https://discord.com/channels/946724148628041748/1524091803647741996/1537635907060891790",
       "texto_sha256": "6e757bacabf016647ff81197572fd93b028b1bcd2b6a1e43b3420dbe4d5d7ca6",
-      "adjuntos": []
-    },
-    {
-      "id": "1537935049100632125",
-      "fecha_utc": "2026-08-14T21:24:49.157000+00:00",
-      "fecha_local": "2026-08-14",
-      "editado_utc": null,
-      "texto": "Naor :\n**sostuvo su mirada con una sonrisa tranquila, sin apartar los ojos de los de Ilikar.**\n\nLa misión va progresando, pero los de Perlasal, como siempre, ponen impedimentos... Aunque ando preocupada. Hace ya semanas que debería haber llegado un emisario de Aztlán para notificarme cuántos líderes han sido avisados.\n\n**Hace una pequeña pausa, antes de sonreír con seguridad.**\n\nY por tu tribu no te preocupes. Yo no quiero ser líder todavía. Espero que mi padre reine durante muchos años más. Pero cuando acabemos con todo este asunto de los yuan-ti, seguro que estarán dispuestos a escuchar tu voz en el consejo.\n\n**Naor ladea ligeramente la cabeza, con una sonrisa cada vez más convencida.**\n\nY si no quieren escucharla... se la haremos escuchar.",
-      "mensaje_sha256": "f68b2efa709f9309841d0da28cc3f4d6d86c5078afdb0aad40e57e4c66db4bf5",
-      "tipo_discord": 19,
-      "referencia": "1537635907060891790",
-      "url_discord": "https://discord.com/channels/946724148628041748/1524091803647741996/1537935049100632125",
-      "texto_sha256": "52b5d2288c3c7e4007e2c9d0fa73e1ee8d371940575a0d797801315c6fcdc8a7",
-      "adjuntos": []
-    },
-    {
-      "id": "1537942071497850961",
-      "fecha_utc": "2026-08-14T21:52:43.427000+00:00",
-      "fecha_local": "2026-08-14",
-      "editado_utc": null,
-      "texto": "**El último hilo de sol se derramó sobre el agua como un elixir antes de ahogarse en el horizonte. Con él, la luz abandonó el lago, la superficie quedó sumida en un denso azul...**\n\nEs raro que todo el mundo quiera ayudar a Ilikar, aunque Ilikar no puede devolver un gran favor así... Pero gracias por tus palabras.\n\n**El silencio asoló aquellas aguas durante unos segundos que parecieron ser eternos**\n\n... ... ...",
-      "mensaje_sha256": "a0b311c50fd056725f668e938a0dd1d79579ca617824210191694485c2cea460",
-      "tipo_discord": 19,
-      "referencia": "1537935049100632125",
-      "url_discord": "https://discord.com/channels/946724148628041748/1524091803647741996/1537942071497850961",
-      "texto_sha256": "a85fca998d4e0fe32d644dc00d731abcc8666a190903d63e8f913a3b9f1f96c7",
-      "adjuntos": []
-    },
-    {
-      "id": "1537943035885650090",
-      "fecha_utc": "2026-08-14T21:56:33.355000+00:00",
-      "fecha_local": "2026-08-14",
-      "editado_utc": null,
-      "texto": "Naór : sabes que ? \n**se acerca algo más a ti ** \nparece que el miedo al agua poco a poco se va superando \n**te sonrie** \n\n*mierda .... El niño... joder llegó tarde a recogerlo del extraescolar  otra vez ...*\n**ves que Naór abre mucho los ojos y se pone nerviosa**",
-      "mensaje_sha256": "26f249d32e80802fbd80898555684d21b14ca41d9790b1cd0424c2d194d926ec",
-      "tipo_discord": 19,
-      "referencia": "1537942071497850961",
-      "url_discord": "https://discord.com/channels/946724148628041748/1524091803647741996/1537943035885650090",
-      "texto_sha256": "e6972b5d0fa3229756b9b579d51d83b76bb621a5dcafeaf49faf408fb251ca79",
-      "adjuntos": []
-    },
-    {
-      "id": "1537943856832848004",
-      "fecha_utc": "2026-08-14T21:59:49.084000+00:00",
-      "fecha_local": "2026-08-14",
-      "editado_utc": null,
-      "texto": "¿Naor? ¿Estas bien?\n\n**Ilikar se acercó a naor, acortando la distancia entre ambos**\n\n¿Te ha vuelto el miedo al agua?\n\n**Las enormes manos del goliath, frías y marcadas, se extendieron despacio hacia la leona.**\n\n¿Necesitas apoyo?",
-      "mensaje_sha256": "80e84d7582b4eaf8cab0f3d421e4395c7014045d23a002771729b622ee66bca4",
-      "tipo_discord": 19,
-      "referencia": "1537943035885650090",
-      "url_discord": "https://discord.com/channels/946724148628041748/1524091803647741996/1537943856832848004",
-      "texto_sha256": "412a3f8b135b53074a88b846e1c5aa03819139395ee6f8a7a63aa22c4b88540f",
       "adjuntos": []
     }
   ]

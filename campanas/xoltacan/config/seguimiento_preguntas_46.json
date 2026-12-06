@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revisado_hasta": 52,
+  "revisado_hasta": 54,
   "preguntas": [
     {
       "id": "P46-001",
@@ -8,7 +8,7 @@
       "indice": 1,
       "pregunta": "¿Quién mató a los ocupantes de la cueva y qué relación tiene Zoltan con esos cadáveres? El aspecto eléctrico y la sospecha de Eleanor no demuestran su autoría (46-019, 46-021, 46-030, 46-049).",
       "estado": "pendiente",
-      "revisado_hasta": 52,
+      "revisado_hasta": 54,
       "respuesta": "Encuentran cuerpos ennegrecidos como por una descarga y a Zoltan vivo y encadenado. Eleanor sospecha de él; sus descargas posteriores muestran capacidades, sin reconstruir las muertes anteriores.",
       "referencias": [
         "46-019",
@@ -24,7 +24,7 @@
       "indice": 2,
       "pregunta": "¿Qué cartel recuerda Zoltan al conocer a Ione y qué causa su dolor? El flash es borroso e ilegible y no fija una recompensa, acusación o vínculo previo concreto (46-024).",
       "estado": "pendiente",
-      "revisado_hasta": 52,
+      "revisado_hasta": 54,
       "respuesta": "El nombre y el aspecto de Ione provocan un pinchazo y una imagen fugaz. Citlali lo sostiene, pero no se explica o lee el cartel. En el rol previo al 48, hablar de barco y naufragio provoca nuevos flashes y dolor. Zoltan confunde a Citlali con otra mujer y pierde el conocimiento, sin identificarla o aclarar el cartel o su relación con Ione.",
       "referencias": [
         "46-023",
@@ -54,7 +54,7 @@
       "indice": 3,
       "pregunta": "¿De dónde proceden la cicatriz y la mancha oscura de Zoltan, y por qué estaba cautivo? Su presentación no reconstruye el origen de las marcas ni la duración y circunstancias del encierro (46-019–46-025, 46-026).",
       "estado": "pendiente",
-      "revisado_hasta": 52,
+      "revisado_hasta": 54,
       "respuesta": "Zoltan está débil, hambriento, marcado y encadenado. Ione rompe el soporte que lo retiene. Él no sabe precisar cuánto tiempo ha pasado allí.",
       "referencias": [
         "46-019",
@@ -72,8 +72,8 @@
       "indice": 4,
       "pregunta": "¿Cuál es el origen de la electricidad de Zoltan y conseguirá controlarla? Descargas de contacto, barrera y rayos son observables; la extracción del colmillo y las chispas de las casas muestran descontrol (46-030, 46-032, 46-034, 46-041, 46-045, 46-049, 46-051).",
       "estado": "pendiente",
-      "revisado_hasta": 52,
-      "respuesta": "La electricidad hiere a compañeras por contacto y lo protege de un coletazo. Zoltan la canaliza en rayos durante la lucha, pero después chamusca el cadáver y prende pequeños fuegos sin querer. Admite que no controla bien el efecto. El rol previo muestra una descarga que quema un árbol y una calma momentánea junto a Citlali. En la huida posterior junto a Naór intenta lanzar rayos y no consigue hacerlo. Son oscilaciones observadas, sin origen o dominio estable explicados.",
+      "revisado_hasta": 54,
+      "respuesta": "La electricidad hiere a compañeras por contacto y lo protege de un coletazo. Zoltan la canaliza en rayos durante la lucha, pero después chamusca el cadáver y prende pequeños fuegos sin querer. Admite que no controla bien el efecto. El rol previo muestra una descarga que quema un árbol y una calma momentánea junto a Citlali. En la huida posterior junto a Naór intenta lanzar rayos y no consigue hacerlo. Son oscilaciones observadas, sin origen o dominio estable explicados. Después del entrenamiento, Archi mide las descargas con su guantelete e instala a Zoltan un dispositivo que reunirá datos durante veinticuatro horas.",
       "referencias": [
         "46-030",
         "46-032",
@@ -99,6 +99,27 @@
           "descripcion": "Zoltan intenta usar sus rayos mientras huye, sin resultado.",
           "url": "https://discord.com/channels/946724148628041748/1524091803647741996/1531079941637013686",
           "texto_sha256": "f6e47e96b3c7efb12fc3879604c4f2905eba51349045873b55e61f7248854b5f"
+        },
+        {
+          "escena": "x-1538492122120855563",
+          "mensaje_id": "1538505760814927902",
+          "descripcion": "El guantelete registra la descarga.",
+          "url": "https://discord.com/channels/946724148628041748/1504602363728756846/1538505760814927902",
+          "texto_sha256": "5ffd3dea48ca9e8843d19d831b79810fe4e556d39033619bc66be1a81149e8c5"
+        },
+        {
+          "escena": "x-1538492122120855563",
+          "mensaje_id": "1538606803213090858",
+          "descripcion": "Archi explica qué medirá el aparato durante veinticuatro horas.",
+          "url": "https://discord.com/channels/946724148628041748/1504602363728756846/1538606803213090858",
+          "texto_sha256": "3f07967595fe6ffe51e3822c0df9caf5827a5e05d6335929a3ac025d4aa7f346"
+        },
+        {
+          "escena": "x-1538492122120855563",
+          "mensaje_id": "1538662045661143223",
+          "descripcion": "Archi instala el dispositivo.",
+          "url": "https://discord.com/channels/946724148628041748/1504602363728756846/1538662045661143223",
+          "texto_sha256": "b227bc999dce018a8e68cee2df5c0680e7b09fdcf2fbe1b5f9cbd52b5086a868"
         }
       ]
     },
@@ -108,7 +129,7 @@
       "indice": 5,
       "pregunta": "¿Qué dicen las inscripciones de la copa hallada por Eleanor y cuál es su procedencia? Se distingue de otra copa anterior y se presenta como tesoro, sin lectura o poder ritual probado (46-027).",
       "estado": "pendiente",
-      "revisado_hasta": 52,
+      "revisado_hasta": 54,
       "respuesta": "La copa de apariencia dorada tiene joyas e inscripciones. El director la distingue de la anterior y la describe como tesoro para vender; no se interpreta su escritura.",
       "referencias": [
         "46-027",
@@ -122,7 +143,7 @@
       "indice": 6,
       "pregunta": "¿Dónde está el novato llamado Jacki y a quién corresponde esa mención? Sus compañeros dicen que faltaba desde la playa, sin confirmar su identidad con Jack o el cautivo de Taylor ni su destino (46-059–46-060).",
       "estado": "pendiente",
-      "revisado_hasta": 52,
+      "revisado_hasta": 54,
       "respuesta": "Ione lo echa de menos al revisar a sus hombres. Los trillizos lo recuerdan ausente al dejar la playa. Las conjeturas de tiburones o muerte no son un desenlace demostrado.",
       "referencias": [
         "46-059",
@@ -136,7 +157,7 @@
       "indice": 7,
       "pregunta": "¿Cómo reunirá Ione los apoyos para recuperar Shiaru y qué encontrará al volver? La venta a Froger aporta veinticuatro monedas, sin reclutamiento o reconquista representados (46-060, 46-063).",
       "estado": "pendiente",
-      "revisado_hasta": 52,
+      "revisado_hasta": 54,
       "respuesta": "Ione anuncia que venderá una joya y buscará gente nueva para su causa. Obtiene veinticuatro monedas, pero todavía no organiza o ejecuta el regreso al puerto. Patata y los antiguos piratas describen la expulsión y la pérdida de sus hogares. En el rol posterior Ilikar pide ayuda a Tortas para su tripulación, sin representar la expedición de Ione.",
       "referencias": [
         "46-060",
@@ -162,7 +183,7 @@
       "indice": 8,
       "pregunta": "¿Se celebrará la reunión de madres con Citlali y cómo continuará la convivencia escolar de Leo y Etley? La invitación de Miausi y la reprimenda no representan la reunión o el regreso del niño (46-054–46-056, 46-064).",
       "estado": "parcial",
-      "revisado_hasta": 52,
+      "revisado_hasta": 54,
       "respuesta": "El epílogo del 48 deja a Leo esperando y a Naór corriendo todavía por la jungla. El rol posterior sí representa la recogida: Naór toma al niño en brazos y lo lleva con Citlali; Leo y Eztli juegan juntos. Las madres acuerdan ayudarse a recogerlos, sin representar una autorización escolar actualizada o la reunión de madres pendiente. Tortas encuentra a Leo de nuevo en clase con la profesora Miausi. El niño le saluda cuando los demás se inclinan. No se identifica a Eztli en la clase ni se representa la reunión de madres. Citlali cuenta que el pollito se ha hecho amigo del conejito y que ella también ha trabado amistad con su madre, a quien intenta ayudar con sus enfados. Lo cuenta al recordar sus días en tierra; no sitúa ese vínculo en una reunión escolar.",
       "referencias": [
         "46-054",

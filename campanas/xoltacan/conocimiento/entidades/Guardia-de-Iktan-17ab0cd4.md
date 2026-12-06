@@ -8,11 +8,11 @@ Función colectiva en testimonio de Walulu; sin nombres individuales, número o 
 
 Etiquetas agrupadas: Guardia de Iktan.
 
-Base para revisar equivalencia: [47-083](../capitulos/47.md), [47-084](../capitulos/47.md), [47-086](../capitulos/47.md), [49-007](../capitulos/49.md), [50-004](../capitulos/50.md), [50-013](../capitulos/50.md).
+Base para revisar equivalencia: [47-083](../capitulos/47.md), [47-084](../capitulos/47.md), [47-086](../capitulos/47.md), [49-007](../capitulos/49.md), [50-004](../capitulos/50.md), [50-013](../capitulos/50.md), [53-004](../capitulos/53.md), [54-007](../capitulos/54.md), [54-008](../capitulos/54.md).
 
 ## Intereses y evolución
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Defensa frente a la hueste y noticias de guaridas
 
@@ -31,6 +31,18 @@ Fuentes: [49-007 · Los guardias dejan entrar a Kilzer en Iktan](../capitulos/49
 Los guardias permiten la entrada a Oghma. Walulu cuenta luego que ha hecho regresar a muchos de los guardias que recorrían el contorno para reforzar la protección de los vecinos.
 
 Fuentes: [50-004 · Los guardias dejan entrar a Oghma](../capitulos/50.md) · 00:03:15.680 · [50-013 · Walulu ha llamado de vuelta a los guardias del contorno](../capitulos/50.md) · 00:18:06.919.
+
+### Provisiones para las rondas
+
+Los soldados y los guardias siguen de ronda mientras los voluntarios trabajan en reforzar los muros de Iktan. Tessa se reparte entre ambas tareas. Echa una mano en las defensas, abastece de vez en cuando a quienes patrullan y aprovecha las horas que le quedan para estudiar con Walulu.
+
+Fuentes: [53-004 · Tessa abastece a las guardias y estudia con Walulu](../capitulos/53.md) · 00:02:45.720.
+
+### Cinco monedas en el duelo
+
+Un guardia se detiene a ver cómo se baten Tryel y Eldrath y acepta la apuesta que le propone Ilikar. El goliat le paga las cinco monedas acordadas cuando Eldrath inmoviliza a su hermana sin herirla.
+
+Fuentes: [54-007 · Una apuesta de cinco monedas](../capitulos/54.md) · 00:06:12.880 · [54-008 · Eldrath gana el duelo e Ilikar paga](../capitulos/54.md) · 00:08:08.800.
 
 ## Registros y evidencias
 
@@ -89,3 +101,27 @@ Tipo: `hecho_confirmado`.
 Al aproximarse a Iktan, Lime y Glob encuentran casas de madera resistente y una vegetación de colores mucho más vivos que en la jungla. Entre la guardia hay lagartos, tabaxis, loxodones y gente conejo. Los guardias hacen una reverencia a Naór y los vecinos saludan a Ilikar y a los recién llegados.
 
 El director compara la entrada con atravesar algo mágico; no establece que los viajeros hayan visto una barrera.
+
+## [53-004 · Tessa abastece a las guardias y estudia con Walulu](../capitulos/53.md) · 00:02:45.720
+
+Tipo: `declaracion_personaje`.
+
+Tessa dice que ha ayudado a los voluntarios ocupados en los muros y llevado provisiones a soldados y guardias de ronda. En el tiempo libre sigue reuniéndose con Walulu para buscar pistas contra el dragón.
+
+No detalla ningún hallazgo nuevo en esas reuniones.
+
+## [54-007 · Una apuesta de cinco monedas](../capitulos/54.md) · 00:06:12.880
+
+Tipo: `hecho_confirmado`.
+
+Al oír el choque de las espadas, Ilikar se acerca a mirar y encuentra a un guardia que tampoco sabe quién ganará. Acuerdan una apuesta de cinco monedas de oro.
+
+Los pronombres de la negociación oscilan. El pago posterior muestra quién pierde.
+
+## [54-008 · Eldrath gana el duelo e Ilikar paga](../capitulos/54.md) · 00:08:08.800
+
+Tipo: `hecho_confirmado`.
+
+Tryel pierde pie. Eldrath la inmoviliza con la daga al cuello sin herirla y después le da la mano para levantarla. Ilikar entrega las cinco monedas al guardia y el elfo recupera el collar.
+
+Es una práctica de los hermanos.

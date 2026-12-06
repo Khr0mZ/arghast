@@ -12,7 +12,7 @@ Base para revisar equivalencia: [49-038](../capitulos/49.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### El habitante que interrumpe las pesquisas
 

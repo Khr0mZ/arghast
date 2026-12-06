@@ -8,11 +8,11 @@ Variantes editoriales del puerto exterior citado como procedencia y destino; no 
 
 Etiquetas agrupadas: Puerto de Espadas; Puerto de las Espadas; Puerto Espadas.
 
-Base para revisar equivalencia: [01-005](../capitulos/01.md), [12-007](../capitulos/12.md), [23-004](../capitulos/23.md), [31-005](../capitulos/31.md), [42-070](../capitulos/42.md).
+Base para revisar equivalencia: [01-005](../capitulos/01.md), [12-007](../capitulos/12.md), [23-004](../capitulos/23.md), [31-005](../capitulos/31.md), [42-070](../capitulos/42.md), [53-007](../capitulos/53.md).
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### El mundo exterior que sigue influyendo
 
@@ -113,3 +113,11 @@ Tipo: `declaracion_personaje`.
 Taylor recuerda que Bonnie faltó a las últimas reuniones. Afirma que capturaron un pequeño barco rumbo a Puerto de Espadas y a un joven al que recuerda como Jackie, quien hablaba de una isla con grandes tesoros y grandes piratas. Bonnie responde que leyó su carta y pregunta si ha venido a lo que debía.
 
 Es relato de Taylor, no captura mostrada. No identifica con certeza al cautivo con Jack, el exmarine del Zampaolas; la duda del propio hablante sobre el nombre se conserva.
+
+## [53-007 · Tesara se presenta a la recién llegada](../capitulos/53.md) · 00:06:20.280
+
+Tipo: `hecho_confirmado`.
+
+La exploradora, que había tomado a la anciana por la tabernera, se presenta como Tesara, Tessa para los amigos. Oghma le da su nombre y pide con un gesto dos copas a Angelique. Tessa dice que viene de Puerto de Espadas y que pasó varias semanas en la jungla antes de llegar allí.
+
+El lugar de origen y el tiempo de viaje proceden de la presentación de Tessa.

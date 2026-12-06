@@ -8,11 +8,11 @@ Ictan e Iktan corresponden al topónimo normalizado en las fichas.
 
 Etiquetas agrupadas: Iktan; Iktan (identificación contextual provisional).
 
-Base para revisar equivalencia: [01-007](../capitulos/01.md), [31-023](../capitulos/31.md), [43-003](../capitulos/43.md), [43-004](../capitulos/43.md), [45-002](../capitulos/45.md), [45-003](../capitulos/45.md), [45-004](../capitulos/45.md), [45-008](../capitulos/45.md), [45-012](../capitulos/45.md), [45-015](../capitulos/45.md), [45-018](../capitulos/45.md), [45-019](../capitulos/45.md), [46-004](../capitulos/46.md), [46-009](../capitulos/46.md), [46-011](../capitulos/46.md), [46-012](../capitulos/46.md), [46-015](../capitulos/46.md), [46-052](../capitulos/46.md), [46-053](../capitulos/46.md), [46-054](../capitulos/46.md), [46-055](../capitulos/46.md), [46-061](../capitulos/46.md), [46-063](../capitulos/46.md), [46-065](../capitulos/46.md), [47-073](../capitulos/47.md), [47-077](../capitulos/47.md), [47-079](../capitulos/47.md), [47-080](../capitulos/47.md), [47-081](../capitulos/47.md), [47-082](../capitulos/47.md), [47-083](../capitulos/47.md), [47-085](../capitulos/47.md), [47-086](../capitulos/47.md), [48-003](../capitulos/48.md), [48-005](../capitulos/48.md), [48-008](../capitulos/48.md), [48-009](../capitulos/48.md), [48-010](../capitulos/48.md), [48-011](../capitulos/48.md), [48-012](../capitulos/48.md), [48-013](../capitulos/48.md), [48-006](../capitulos/48.md), [48-007](../capitulos/48.md), [48-018](../capitulos/48.md), [48-019](../capitulos/48.md), [48-020](../capitulos/48.md), [48-022](../capitulos/48.md), [48-023](../capitulos/48.md), [48-024](../capitulos/48.md), [48-025](../capitulos/48.md), [48-026](../capitulos/48.md), [48-028](../capitulos/48.md), [48-030](../capitulos/48.md), [48-120](../capitulos/48.md), [48-128](../capitulos/48.md), [48-129](../capitulos/48.md), [49-001](../capitulos/49.md), [49-002](../capitulos/49.md), [49-007](../capitulos/49.md), [49-008](../capitulos/49.md), [49-009](../capitulos/49.md), [49-010](../capitulos/49.md), [49-011](../capitulos/49.md), [49-014](../capitulos/49.md), [49-015](../capitulos/49.md), [49-019](../capitulos/49.md), [49-020](../capitulos/49.md), [50-003](../capitulos/50.md), [50-004](../capitulos/50.md), [50-007](../capitulos/50.md), [50-012](../capitulos/50.md), [50-013](../capitulos/50.md), [50-015](../capitulos/50.md), [50-017](../capitulos/50.md), [50-018](../capitulos/50.md), [50-024](../capitulos/50.md), [50-028](../capitulos/50.md), [50-079](../capitulos/50.md), [50-080](../capitulos/50.md), [50-083](../capitulos/50.md), [50-084](../capitulos/50.md), [50-085](../capitulos/50.md), [50-087](../capitulos/50.md), [50-090](../capitulos/50.md), [50-094](../capitulos/50.md), [51-009](../capitulos/51.md), [51-010](../capitulos/51.md).
+Base para revisar equivalencia: [01-007](../capitulos/01.md), [31-023](../capitulos/31.md), [43-003](../capitulos/43.md), [43-004](../capitulos/43.md), [45-002](../capitulos/45.md), [45-003](../capitulos/45.md), [45-004](../capitulos/45.md), [45-008](../capitulos/45.md), [45-012](../capitulos/45.md), [45-015](../capitulos/45.md), [45-018](../capitulos/45.md), [45-019](../capitulos/45.md), [46-004](../capitulos/46.md), [46-009](../capitulos/46.md), [46-011](../capitulos/46.md), [46-012](../capitulos/46.md), [46-015](../capitulos/46.md), [46-052](../capitulos/46.md), [46-053](../capitulos/46.md), [46-054](../capitulos/46.md), [46-055](../capitulos/46.md), [46-061](../capitulos/46.md), [46-063](../capitulos/46.md), [46-065](../capitulos/46.md), [47-073](../capitulos/47.md), [47-077](../capitulos/47.md), [47-079](../capitulos/47.md), [47-080](../capitulos/47.md), [47-081](../capitulos/47.md), [47-082](../capitulos/47.md), [47-083](../capitulos/47.md), [47-085](../capitulos/47.md), [47-086](../capitulos/47.md), [48-003](../capitulos/48.md), [48-005](../capitulos/48.md), [48-008](../capitulos/48.md), [48-009](../capitulos/48.md), [48-010](../capitulos/48.md), [48-011](../capitulos/48.md), [48-012](../capitulos/48.md), [48-013](../capitulos/48.md), [48-006](../capitulos/48.md), [48-007](../capitulos/48.md), [48-018](../capitulos/48.md), [48-019](../capitulos/48.md), [48-020](../capitulos/48.md), [48-022](../capitulos/48.md), [48-023](../capitulos/48.md), [48-024](../capitulos/48.md), [48-025](../capitulos/48.md), [48-026](../capitulos/48.md), [48-028](../capitulos/48.md), [48-030](../capitulos/48.md), [48-120](../capitulos/48.md), [48-128](../capitulos/48.md), [48-129](../capitulos/48.md), [49-001](../capitulos/49.md), [49-002](../capitulos/49.md), [49-007](../capitulos/49.md), [49-008](../capitulos/49.md), [49-009](../capitulos/49.md), [49-010](../capitulos/49.md), [49-011](../capitulos/49.md), [49-014](../capitulos/49.md), [49-015](../capitulos/49.md), [49-019](../capitulos/49.md), [49-020](../capitulos/49.md), [50-003](../capitulos/50.md), [50-004](../capitulos/50.md), [50-007](../capitulos/50.md), [50-012](../capitulos/50.md), [50-013](../capitulos/50.md), [50-015](../capitulos/50.md), [50-017](../capitulos/50.md), [50-018](../capitulos/50.md), [50-024](../capitulos/50.md), [50-028](../capitulos/50.md), [50-079](../capitulos/50.md), [50-080](../capitulos/50.md), [50-083](../capitulos/50.md), [50-084](../capitulos/50.md), [50-085](../capitulos/50.md), [50-087](../capitulos/50.md), [50-090](../capitulos/50.md), [50-094](../capitulos/50.md), [51-009](../capitulos/51.md), [51-010](../capitulos/51.md), [53-001](../capitulos/53.md), [53-004](../capitulos/53.md), [53-019](../capitulos/53.md), [53-078](../capitulos/53.md), [53-079](../capitulos/53.md), [53-080](../capitulos/53.md), [54-001](../capitulos/54.md), [54-005](../capitulos/54.md), [54-006](../capitulos/54.md), [54-023](../capitulos/54.md), [54-078](../capitulos/54.md), [54-084](../capitulos/54.md), [54-085](../capitulos/54.md).
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### La ciudad que no se deja encontrar fácilmente
 
@@ -121,6 +121,18 @@ Fuentes: [51-009 · La búsqueda del barco pasa por Fuerte Aurora e Iktan](../ca
 La guardia reconoce a Naór en el camino de regreso con Ilikar. Glob y Lime atraviesan una ciudad de casas de madera para entrar en la capilla de piedra donde trabaja Walulu. Allí entregan su carga y reciben la bienvenida de la chamana. De la visita sale también un encargo para Naór: ocuparse de las nuevas llegadas.
 
 Fuentes: [52-071 · La guardia abre paso a la princesa](../capitulos/52.md) · 02:00:56.079 · [52-072 · Walulu prepara remedios ante el altar](../capitulos/52.md) · 02:03:10.119 · [52-073 · Las presentaciones de los dos plasmoides](../capitulos/52.md) · 02:05:22.320 · [52-074 · Walulu acepta la baba en sus tarros](../capitulos/52.md) · 02:07:32.360 · [52-075 · Un favor a cambio de acoger a los recién llegados](../capitulos/52.md) · 02:08:19.480.
+
+### Una pista en la linde
+
+La ciudad da cabida al gnomo de la ballena y a los nuevos plasmoides mientras sus habitantes siguen reforzando los muros. Algunos vecinos ayudan a Tryel y Chopito con las vallas y con la captura del estegosaurio. Al campo acuden cuatro compañeros y regresan dos heridos. Desde la ventana de la taberna, Oghma ayuda a Tentacol a entrar en el agua. Eldrath lleva a Tessa al templo de Walulu.
+
+Fuentes: [53-001 · Iktan recibe a los viajeros de otros planos](../capitulos/53.md) · 00:00:00.240 · [53-004 · Tessa abastece a las guardias y estudia con Walulu](../capitulos/53.md) · 00:02:45.720 · [53-019 · Un ring en la linde de Iktan](../capitulos/53.md) · 00:28:50.640 · [53-056 · La aldea ayuda a preparar el ring](../capitulos/53.md) · 01:30:56.400 · [53-078 · Los viajeros toman caminos distintos en Iktan](../capitulos/53.md) · 02:10:35.679 · [53-079 · Un apoyo hasta el lago](../capitulos/53.md) · 02:11:40.760 · [53-080 · Walulu examina las heridas del aguijón](../capitulos/53.md) · 02:13:06.079.
+
+### El suelo arrasado y las plantas de la ciudad
+
+Los hermanos entrenan en una zona estéril cuya destrucción la leyenda atribuye al aliento de un dragón de hace casi doscientos años. La expedición sale desde Iktan hacia las ruinas y trae sus muestras al templo. Por contraste con aquel estanque, el recién llegado Zelatros ve en las calles otras plantas de colores que crecen únicamente en la ciudad, con insectos que llevan el polen de unas a otras.
+
+Fuentes: [54-005 · La leyenda del suelo arrasado](../capitulos/54.md) · 00:03:35.239 · [54-006 · Las espadas de Tryel y el colgante de Eldrath](../capitulos/54.md) · 00:04:18.919 · [54-023 · Eleanor acepta salir con los viajeros](../capitulos/54.md) · 00:28:56.240 · [54-078 · Zelatros entrega la muestra en el templo](../capitulos/54.md) · 02:24:00.560 · [54-084 · La flora que solo ve en Iktan](../capitulos/54.md) · 02:32:11.840.
 
 ## Registros y evidencias
 
@@ -1299,3 +1311,187 @@ Tipo: `hecho_confirmado`.
 Ilikar se hace con la fruta y se la da a Glob para corresponder a un regalo anterior. Glob acepta el trozo, lo absorbe y nota calor mientras se deshace en su cuerpo. Ante las maniobras de Ilikar y Naór, Walulu se lleva la mano a la cara y la sesión cierra en Iktan.
 
 El director describe el efecto inmediato y cierra la sesión. No se da un nombre preciso a la fruta ni se narra la cena.
+
+## [53-001 · Iktan recibe a los viajeros de otros planos](../capitulos/53.md) · 00:00:00.240
+
+Tipo: `explicacion_director`.
+
+El director recuerda la llegada de dos plasmoides y de un gnomo de aspecto robótico con una ballena. El gnomo se pasea por Iktan haciendo preguntas y construyendo aparatos.
+
+La comparación de la ciudad con una base de héroes surge como broma de la mesa.
+
+## [53-002 · Tentacol sopesa el poder del dragón](../capitulos/53.md) · 00:01:03.760
+
+Tipo: `declaracion_personaje`.
+
+Tentacol cuenta que ha estado maquinando con Chopito cómo ganar poder en Iktan y derrotar al dragón. Que la criatura necesite ayuda para entrar en la ciudad le hace dudar del poder que presume tener.
+
+Es la conclusión de Tentacol sobre su adversario.
+
+## [53-004 · Tessa abastece a las guardias y estudia con Walulu](../capitulos/53.md) · 00:02:45.720
+
+Tipo: `declaracion_personaje`.
+
+Tessa dice que ha ayudado a los voluntarios ocupados en los muros y llevado provisiones a soldados y guardias de ronda. En el tiempo libre sigue reuniéndose con Walulu para buscar pistas contra el dragón.
+
+No detalla ningún hallazgo nuevo en esas reuniones.
+
+## [53-005 · Oghma vive a pensión completa](../capitulos/53.md) · 00:03:41.159
+
+Tipo: `declaracion_personaje`.
+
+Madame Oghma cuenta que disfruta de la pensión completa en la taberna, conoce a gente del pueblo y lleva una vida tranquila.
+
+La estancia continúa. Oghma no menciona una recomendación ya entregada al conde.
+
+## [53-008 · Una investigadora y una heroína de la savia](../capitulos/53.md) · 00:08:33.159
+
+Tipo: `declaracion_personaje`.
+
+Tessa se identifica como miembro de la defensa de Iktan y explica que busca información sobre la amenaza en la biblioteca del santuario de Walulu. Oghma se proclama heroína por la salida en busca de savia y Tessa se ofrece a pagar la ronda.
+
+Oghma se atribuye renombre; Tessa acaba de conocerla.
+
+## [53-015 · Un vecino dirige a Eldrath a la zona destrozada](../capitulos/53.md) · 00:21:39.520
+
+Tipo: `declaracion_personaje`.
+
+Un vecino reconoce a Tryel por la descripción de Eldrath. Recuerda que le ayudó con unas cajas y cree haberla visto ese mismo día con Jennifer, hija de Antonia, en la zona destrozada. Advierte que hace horas de ello.
+
+La compañía de Jennifer se menciona con vacilación. No se encuentra ni se interroga a ninguna de las dos mujeres nombradas.
+
+## [53-016 · Huellas de ida y vuelta](../capitulos/53.md) · 00:23:03.600
+
+Tipo: `hecho_confirmado`.
+
+Eldrath busca las botas de su hermana en la tierra sin vegetación de las ruinas. Reconoce pisadas marcadas tanto hacia el norte como hacia el sur, se las enseña a sus compañeros y opta por seguir hacia el norte.
+
+El sentido de las pisadas permite reconstruir idas y vueltas, sin revelar aún su propósito.
+
+## [53-019 · Un ring en la linde de Iktan](../capitulos/53.md) · 00:28:50.640
+
+Tipo: `hecho_confirmado`.
+
+Dentro de los límites de Iktan, Tryel lleva al grupo ante unas empalizadas rudimentarias que cercan un campo. Hay un tope de cajas y barriles en un extremo. La elfa dice que ella y Chopito lo han preparado para enseñarles a luchar contra los dragones.
+
+El grupo va a ensayar en el ring; no se ha acordado atraer allí al dragón.
+
+## [53-048 · La prueba de perder al dragón de vista](../capitulos/53.md) · 01:19:20.159
+
+Tipo: `declaracion_personaje`.
+
+Tryel les cubre los ojos y los conduce de la mano. Explica que un dragón en vuelo puede hallarse fuera de su campo visual. Chopito recuerda a un dragón oloroso que los observaba cuando ellos no podían verlo y afirma que no podía entrar en la ciudad.
+
+El recuerdo es de Chopito. Su comentario no demuestra cómo opera la protección de la ciudad ni muestra al dragón en esta prueba.
+
+## [53-056 · La aldea ayuda a preparar el ring](../capitulos/53.md) · 01:30:56.400
+
+Tipo: `declaracion_personaje`.
+
+Tryel dice que los aldeanos la ayudaron a preparar el cercado y a capturar al dinosaurio. Quería que el grupo practicara cómo esquivar una cola grande y cómo protegerse unos a otros. Había pedido a Tentacol que los impregnase de olor a hierba.
+
+Tryel cuenta lo que encargó sobre el olor; no se describe aquí que Tentacol lo aplique.
+
+## [53-077 · Tentacol pide llegar al agua](../capitulos/53.md) · 02:09:36.679
+
+Tipo: `hecho_confirmado`.
+
+Tentacol dice que necesita volver a Perlasal porque se está secando. Oghma le ofrece un chorrito de agua con magia y él insiste en que, como mínimo, necesita sumergirse cuanto antes en el lago de Iktan.
+
+En esta jornada Tentacol llega al lago de Iktan. No se representa el regreso a Perlasal.
+
+## [53-078 · Los viajeros toman caminos distintos en Iktan](../capitulos/53.md) · 02:10:35.679
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lleva a Tesara al templo de Walulu. Tryel invita a beber a Oghma. Cuando se plantea la posibilidad de cobrar una recompensa, la organizadora contesta que ha preparado ella el ejercicio y que su recompensa es aprender. Entra hablando en la taberna.
+
+No se entrega una recompensa material por el entrenamiento.
+
+## [53-079 · Un apoyo hasta el lago](../capitulos/53.md) · 02:11:40.760
+
+Tipo: `hecho_confirmado`.
+
+Tentacol se dirige al lago y Oghma envía a su eco para que le sirva de apoyo. Ella se queda cerca de la ventana, mirándolo, mientras Tryel se sienta a explicarle cómo montó las vallas. El eco ayuda a Tentacol a entrar en el agua.
+
+El eco acompaña físicamente a Tentacol mientras Oghma permanece junto a la ventana.
+
+## [53-080 · Walulu examina las heridas del aguijón](../capitulos/53.md) · 02:13:06.079
+
+Tipo: `hecho_confirmado`.
+
+Ya en el templo con Eldrath, Tesara se encoge, tiembla y sigue sangrando un poco. Le arden el pecho y el costado. Walulu la ayuda a sentarse y examina las heridas donde el aguijón ha introducido veneno. Con los heridos bajo techo acaba el entrenamiento; el enfrentamiento con el gran dragón verde continúa por delante.
+
+El vídeo termina durante el examen. El tratamiento posterior se cuenta en el rol escrito.
+
+## [54-001 · Eleanor intenta conocer la organización de Iktan](../capitulos/54.md) · 00:00:18.000
+
+Tipo: `declaracion_personaje`.
+
+Tras la visita al templo con Molly, Eleanor dedica sus días a averiguar quién dirige Iktan y a conocer a sus habitantes y comerciantes.
+
+Describe una indagación en curso, sin presentar una lista de autoridades.
+
+## [54-005 · La leyenda del suelo arrasado](../capitulos/54.md) · 00:03:35.239
+
+Tipo: `explicacion_director`.
+
+El director sitúa la escena en la zona devastada de Iktan. La leyenda local atribuye la destrucción de media ciudad al aliento de un dragón hace casi doscientos años y cuenta que desde entonces allí no crece la hierba.
+
+Es una leyenda. El director no identifica al dragón por nombre o color.
+
+## [54-006 · Las espadas de Tryel y el colgante de Eldrath](../capitulos/54.md) · 00:04:18.919
+
+Tipo: `hecho_confirmado`.
+
+Eldrath esquiva el primer ataque de Tryel e intenta contener el segundo con la daga. Cuando uno de sus colgantes lo envuelve en oscuridad, lo tira a un lado para quitarse la esfera de encima.
+
+El pasaje no identifica qué colgante lleva ni le adjudica un poder habitual.
+
+## [54-023 · Eleanor acepta salir con los viajeros](../capitulos/54.md) · 00:28:56.240
+
+Tipo: `hecho_confirmado`.
+
+Ilikar guarda la libreta y paga. Antes de partir, los viajeros invitan a Eleanor a la búsqueda de las flores. Ella acepta porque quiere explorar y distraerse. Los cuatro salen hacia la jungla.
+
+Zelatros se les une después, ya en la jungla.
+
+## [54-076 · Eldrath pide flores para Walulu y para las pociones](../capitulos/54.md) · 02:19:54.000
+
+Tipo: `declaracion_personaje`.
+
+El grupo regresa a Iktan. Eldrath pide parte de las flores a quienes las han recogido y propone destinar la mitad a las pociones contra el dragón y la otra mitad a Walulu.
+
+La mitad es el reparto que propone, no una cantidad contada o entregada en ese momento.
+
+## [54-078 · Zelatros entrega la muestra en el templo](../capitulos/54.md) · 02:24:00.560
+
+Tipo: `hecho_confirmado`.
+
+Eldrath, Eleanor y Zelatros llegan al templo de Walulu. El elfo busca en vano las flores en sus bolsillos. Zelatros saca de su mochila las muestras reunidas y se las entrega a la chamana.
+
+
+
+## [54-080 · Un escudo y un herborista para enfrentar al dragón](../capitulos/54.md) · 02:25:46.920
+
+Tipo: `declaracion_personaje`.
+
+Eldrath cuenta que el dragón verde ha atacado a viajeros en el exterior y que se están preparando para matarlo. Zelatros se ofrece a ayudar y Eleanor brinda su escudo. Eldrath la querría en primera línea y dice a Walulu que el druida conoce las plantas.
+
+La invitación y el ofrecimiento no establecen que los dos participen después en la batalla.
+
+## [54-084 · La flora que solo ve en Iktan](../capitulos/54.md) · 02:32:11.840
+
+Tipo: `explicacion_director`.
+
+De camino con Walulu, Zelatros ve plantas de colores e insectos que transportan polen. El director le explica que esas plantas solo crecen en Iktan y es la primera vez que el druida las ve.
+
+
+
+## [54-085 · Walulu presenta al druida a Froger](../capitulos/54.md) · 02:33:40.800
+
+Tipo: `hecho_confirmado`.
+
+Walulu saluda por su nombre a Froger. El alquimista recibe al druida entre quejas y Walulu lo presenta como alguien que puede ayudar con las pociones. Zelatros reconoce que es la primera vez que explora la ciudad.
+
+Froger describe a una niña pálida y a un niño conejo sin identificarlos por nombre.

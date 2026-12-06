@@ -1,5 +1,13 @@
 # Método de reconstrucción
 
+## Incorporación de Antivenenos
+
+Se leyeron los 3.922 segmentos de los subtítulos españoles originales en tres tramos consecutivos y se cotejaron las citas de las 90 evidencias del relato. El rótulo del vídeo confirma la grafía de Zelatros. El aviso del directo y el título que aparece en pantalla dicen «Antivenenos». La ficha conserva por separado el título de YouTube, «Antivenenoss», y la fecha de publicación del 6 de diciembre. El directo del 20 de agosto sitúa antes de esta sesión los 88 mensajes de rol posteriores al capítulo 53. Entre los directos 54 y 55, la colección conserva cero mensajes. [Procedencia y verificación](../revision/fuente_xoltacan_54.json) · [Fechas, escenas y desenlaces](continuidad_54.md).
+
+## Incorporación de Entrenamiento contra Dragones
+
+La lectura íntegra de los 3.184 segmentos de los subtítulos españoles originales se repartió en tres tramos consecutivos. Se cotejaron las citas y el intervalo de las 80 evidencias con el VTT. El aviso del directo del 14 de agosto y las 2 h 14 min 41 s del vídeo sitúan el corte entre la pregunta de Ilikar y la respuesta de Naór en su salida de pesca. Quedan 36 mensajes entre el 52 y el 53, y 88 desde el 53 hasta el aviso del 54. Se cotejaron por separado la atención a los heridos tras el combate, las visitas de septiembre y el encargo de las pociones de resistencia. [Procedencia y verificación](../revision/fuente_xoltacan_53.json) · [Fuentes de continuidad](continuidad_53.md).
+
 ## Incorporación de Estampida
 
 Se leyeron los 3.128 segmentos de los subtítulos españoles en tres tramos consecutivos. Para las 77 evidencias se comprobó la cita literal y su intervalo. Se cotejaron las preguntas anteriores y se contrastaron las grafías de los nuevos personajes con el rol escrito de Xoltacan. La tarjeta del directo y la duración del vídeo sitúan la respuesta de Coyote al sello de Oghma tras la partida. [Procedencia y verificación](../revision/fuente_xoltacan_52.json) · [Fuentes de continuidad](continuidad_52.md).

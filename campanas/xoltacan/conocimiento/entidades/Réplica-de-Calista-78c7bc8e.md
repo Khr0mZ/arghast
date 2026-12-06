@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-058](../capitulos/51.md), [51-059](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### A quién alcanza la inspiración
 

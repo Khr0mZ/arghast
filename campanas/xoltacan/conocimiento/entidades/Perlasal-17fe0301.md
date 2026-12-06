@@ -8,11 +8,11 @@ Entrada documentada en los registros citados.
 
 Etiquetas agrupadas: Perlasal.
 
-Base para revisar equivalencia: [29-020](../capitulos/29.md), [29-021](../capitulos/29.md), [29-023](../capitulos/29.md), [45-008](../capitulos/45.md), [45-009](../capitulos/45.md), [45-013](../capitulos/45.md), [45-015](../capitulos/45.md), [45-018](../capitulos/45.md), [45-019](../capitulos/45.md), [45-022](../capitulos/45.md), [45-072](../capitulos/45.md), [45-073](../capitulos/45.md), [45-074](../capitulos/45.md), [45-075](../capitulos/45.md), [45-076](../capitulos/45.md), [45-077](../capitulos/45.md), [45-078](../capitulos/45.md), [50-011](../capitulos/50.md), [50-088](../capitulos/50.md).
+Base para revisar equivalencia: [29-020](../capitulos/29.md), [29-021](../capitulos/29.md), [29-023](../capitulos/29.md), [45-008](../capitulos/45.md), [45-009](../capitulos/45.md), [45-013](../capitulos/45.md), [45-015](../capitulos/45.md), [45-018](../capitulos/45.md), [45-019](../capitulos/45.md), [45-022](../capitulos/45.md), [45-072](../capitulos/45.md), [45-073](../capitulos/45.md), [45-074](../capitulos/45.md), [45-075](../capitulos/45.md), [45-076](../capitulos/45.md), [45-077](../capitulos/45.md), [45-078](../capitulos/45.md), [50-011](../capitulos/50.md), [50-088](../capitulos/50.md), [53-014](../capitulos/53.md), [53-077](../capitulos/53.md).
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Una ciudad bajo el agua que teme a la superficie
 
@@ -255,3 +255,19 @@ Tipo: `declaracion_personaje`.
 Según lo que Naór le ha contado, Walulu enumera a Eromov de Cuicapalli, a Ivet de Perlasal y a los dos soberanos de los hombres lagarto. Para estos últimos el subtítulo da «Rockshak y Erceg».
 
 Los dos nombres son aproximaciones fonéticas sin grafía ni asignación individual seguras. El «Antonia» improvisado al recordar a Ivet no es otra gobernante. Haber hablado no equivale a aceptar el concilio.
+
+## [53-014 · Un patrón al que le faltan súbditos](../capitulos/53.md) · 00:18:08.760
+
+Tipo: `declaracion_personaje`.
+
+Tentacol, que dice vivir cerca de Perlasal, acepta ayudar a Eldrath y presenta a Chopito como su patrón y una futura deidad submarina. Tessa le susurra al elfo que sospecha de una secta. Eldrath sigue la corriente a Tentacol y apela al interés que tendría para el pulpo recobrar a Tryel.
+
+La supuesta deidad es una aspiración de Tentacol. El comentario sobre la secta es privado entre Tessa y Eldrath.
+
+## [53-077 · Tentacol pide llegar al agua](../capitulos/53.md) · 02:09:36.679
+
+Tipo: `hecho_confirmado`.
+
+Tentacol dice que necesita volver a Perlasal porque se está secando. Oghma le ofrece un chorrito de agua con magia y él insiste en que, como mínimo, necesita sumergirse cuanto antes en el lago de Iktan.
+
+En esta jornada Tentacol llega al lago de Iktan. No se representa el regreso a Perlasal.

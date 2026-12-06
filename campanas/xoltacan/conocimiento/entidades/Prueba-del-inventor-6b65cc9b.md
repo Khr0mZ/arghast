@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-044](../capitulos/51.md), [51-048](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Cuatro paneles para una tripulación
 

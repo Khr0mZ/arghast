@@ -1,6 +1,6 @@
 # Progreso de la enciclopedia de Xoltacan
 
-**52/52 capítulos revisados; 1978 registros con evidencia temporal.**
+**54/54 capítulos revisados; 2148 registros con evidencia temporal.**
 
 Consulta global, sin filtro de conocimiento de Oghma. Originales conservados; audio no cotejado. Revisado significa lectura completa y selección estructurada de acontecimientos, no transcripción perfecta o extracción de cada detalle.
 
@@ -60,6 +60,8 @@ Consulta global, sin filtro de conocimiento de Oghma. Originales conservados; au
 | [50](capitulos/50.md) | revisado | 94 | 02:25:31.240 |
 | [51](capitulos/51.md) | revisado | 98 | 03:28:03.800 |
 | [52](capitulos/52.md) | revisado | 77 | 02:11:57.760 |
+| [53](capitulos/53.md) | revisado | 80 | 02:14:42.360 |
+| [54](capitulos/54.md) | revisado | 90 | 02:43:00.200 |
 
 ## Continuidad y mantenimiento
 
@@ -69,7 +71,7 @@ La revisión paralela autorizada abarcó bloques 18–24, 25–31 y 32–39, con
 
 Siguiente capítulo pendiente: ninguno en el catálogo actual.
 
-La campaña narrativa conserva asuntos abiertos al final del capítulo 52. Incorporar publicaciones nuevas con `scripts/incorporar.py`, revisar fuentes completas y actualizar continuidades/alias/misterios antes de regenerar índices.
+La campaña narrativa conserva asuntos abiertos al final del capítulo 54. Incorporar publicaciones nuevas con `scripts/incorporar.py`, revisar fuentes completas y actualizar continuidades/alias/misterios antes de regenerar índices.
 
 Auditoría: `python -X utf8 scripts/auditar.py --exigir-completo --comparar-zip`. Pruebas: `scripts/test_construir.py` y `scripts/test_consultar.py`. Paquetes reproducibles: `scripts/empaquetar.py`.
 

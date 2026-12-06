@@ -1,5 +1,5 @@
 {
-  "revisado_hasta": 52,
+  "revisado_hasta": 54,
   "entidades": {
     "Anillo familiar de Erendriel": [
       {
@@ -922,6 +922,24 @@
           "48-127",
           "48-128"
         ]
+      },
+      {
+        "titulo": "El frasco que recibe el alquimista",
+        "texto": "Eldrath entrega su parte de las muestras al alquimista y le pide que investigue cómo preparar pociones contra ese veneno concreto. Mientras aguarda resultados, se ocupa de preparar a los suyos para el encuentro con el dragón. La preparación de las pociones queda pendiente.",
+        "referencias": [
+          "53-003"
+        ]
+      },
+      {
+        "titulo": "Un ingrediente para la defensa",
+        "texto": "Eldrath explica a Ilikar que de la cueva se llevaron veneno para preparar pociones específicas. Walulu sugiere que las flores del manantial podrían contribuir a ese encargo. Cuando vuelve de las ruinas, el elfo propone reservar la mitad de la cosecha para esas pociones y la otra mitad para la chamana. La entrega de flores a Walulu se ve en la sesión.",
+        "referencias": [
+          "54-011",
+          "54-013",
+          "54-076",
+          "54-078",
+          "54-079"
+        ]
       }
     ],
     "Colmillo de la serpiente guardado por Naór": [
@@ -1079,6 +1097,13 @@
           "52-010",
           "52-074"
         ]
+      },
+      {
+        "titulo": "La hazaña que recuerda Oghma",
+        "texto": "Al presentarse a Tessa, Oghma escoge la expedición en busca de savia para explicar por qué la tienen por heroína. De su explicación quedan el líquido que fueron a recoger y su relación con los muertos. Tessa, que ha pasado esos días en la biblioteca de Walulu, escucha la historia y se ofrece a pagar la ronda.",
+        "referencias": [
+          "53-008"
+        ]
       }
     ],
     "Sello que usa Madame Oghma": [
@@ -1111,6 +1136,16 @@
           "50-050",
           "50-064",
           "50-068"
+        ]
+      },
+      {
+        "titulo": "De la advertencia al combate",
+        "texto": "Antes de entrar a ciegas en el laberinto, Oghma llama a su espada, le pide que no la deje en vergüenza y vuelve a guardarla. Cuando aparecen los wyverns la invoca de nuevo. Adelanta el eco para alcanzar con la hoja a una de las bestias mientras trata de apartar a Tessa de la carga.",
+        "referencias": [
+          "53-049",
+          "53-050",
+          "53-060",
+          "53-065"
         ]
       }
     ],
@@ -1152,6 +1187,67 @@
           "52-070",
           "52-073",
           "52-074"
+        ]
+      }
+    ],
+    "Flores del estanque": [
+      {
+        "titulo": "Las venas en los pétalos",
+        "texto": "Walulu describe a Eldrath unas flores de muchos pétalos morados, amarillos y rojizos que crecen a orillas del antiguo manantial. Las busca para intentar estabilizar el veneno de Tesara y cree que podrían ayudar al alquimista. Al examinarlas, Zelatros percibe dentro de los pétalos unas nervaduras que laten. La irrupción de las plantas depredadoras interrumpe la toma de muestras.",
+        "referencias": [
+          "54-013",
+          "54-016",
+          "54-041",
+          "54-043",
+          "54-045",
+          "54-071"
+        ]
+      },
+      {
+        "titulo": "De la orilla al templo y la taberna",
+        "texto": "La recolección de pétalos y estambres levanta un polen que obliga a bailar durante un rato antes de provocar tos. Eldrath propone dividir lo recogido entre el templo y las pociones de defensa. Zelatros entrega la muestra a Walulu, que advierte del peligro de preparar una infusión con la planta. Entretanto, Angelique calienta agua y pétalos triturados para Tryel e Ilikar. Los dos beben y la sesión acaba antes de que se vea el efecto.",
+        "referencias": [
+          "54-071",
+          "54-072",
+          "54-073",
+          "54-075",
+          "54-076",
+          "54-078",
+          "54-079",
+          "54-083",
+          "54-087",
+          "54-090"
+        ]
+      }
+    ],
+    "Palopalo": [
+      {
+        "titulo": "Una piedra que despierta la curiosidad de Tryel",
+        "texto": "A Tryel le gustan tanto las piedras que muestra a Ilikar su colección. El goliat saca del bolsillo una piedra blanca y redonda, le da el nombre de Palopalo y la guarda enseguida. Tryel pide a su hermano que le consiga una igual. Durante la expedición, Ilikar sorprende una mano invisible en su bolsillo y acaba sujetando a Tryel sobre el agua. La elfa niega que quisiera robarle.",
+        "referencias": [
+          "54-012",
+          "54-065",
+          "54-069"
+        ]
+      }
+    ],
+    "Libreta de Ilikar": [
+      {
+        "titulo": "Las margaritas del cuaderno",
+        "texto": "Ilikar deja que Eldrath examine su libreta antes de salir de Iktan. Hay apuntes de criaturas y cifras, y también dibujos a lápiz de plantas. Lo que los viajeros reconocen son margaritas de distinto tamaño. En la jungla Ilikar enseña los dibujos a Zelatros, decidido a clasificar las flores por sí mismo. La libreta tampoco le basta al druida para reconocer el encargo de Walulu.",
+        "referencias": [
+          "54-022",
+          "54-029"
+        ]
+      }
+    ],
+    "Cofre extraplanar de Archi": [
+      {
+        "titulo": "La desaparición de Eleanor",
+        "texto": "El cofre aparece en El Huevo Emplumado cuando Eleanor trata de apartar a Archi de Molly. El gnomo se molesta al oír que lo llaman enano. Hace aparecer el arcón, la caballera desaparece en su interior y el cofre se esfuma a otro plano. Archi vuelve a su cortejo mientras los demás asuntos de la expedición siguen su curso. Eleanor aún está encerrada al cierre de la partida.",
+        "referencias": [
+          "54-089",
+          "54-090"
         ]
       }
     ]

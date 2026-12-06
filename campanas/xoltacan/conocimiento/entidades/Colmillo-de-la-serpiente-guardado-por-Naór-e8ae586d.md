@@ -12,7 +12,7 @@ Base para revisar equivalencia: [48-118](../capitulos/48.md), [48-120](../capitu
 
 ## Origen y recorrido
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### El recuerdo que debe esperar
 

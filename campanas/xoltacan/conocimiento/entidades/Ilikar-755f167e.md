@@ -8,11 +8,11 @@ Goliat recién presentado en el capítulo 38, distinto de Ayoto.
 
 Etiquetas agrupadas: Ilikar / Ilicar (goliat, grafía provisional).
 
-Base para revisar equivalencia: [38-003](../capitulos/38.md), [38-005](../capitulos/38.md), [42-004](../capitulos/42.md), [42-007](../capitulos/42.md), [42-013](../capitulos/42.md), [42-026](../capitulos/42.md), [42-028](../capitulos/42.md), [42-037](../capitulos/42.md), [42-038](../capitulos/42.md), [42-045](../capitulos/42.md), [42-050](../capitulos/42.md), [42-051](../capitulos/42.md), [42-063](../capitulos/42.md), [42-067](../capitulos/42.md), [46-053](../capitulos/46.md), [46-058](../capitulos/46.md), [50-002](../capitulos/50.md).
+Base para revisar equivalencia: [38-003](../capitulos/38.md), [38-005](../capitulos/38.md), [42-004](../capitulos/42.md), [42-007](../capitulos/42.md), [42-013](../capitulos/42.md), [42-026](../capitulos/42.md), [42-028](../capitulos/42.md), [42-037](../capitulos/42.md), [42-038](../capitulos/42.md), [42-045](../capitulos/42.md), [42-050](../capitulos/42.md), [42-051](../capitulos/42.md), [42-063](../capitulos/42.md), [42-067](../capitulos/42.md), [46-053](../capitulos/46.md), [46-058](../capitulos/46.md), [50-002](../capitulos/50.md), [54-004](../capitulos/54.md), [54-007](../capitulos/54.md), [54-008](../capitulos/54.md), [54-017](../capitulos/54.md), [54-022](../capitulos/54.md), [54-031](../capitulos/54.md), [54-035](../capitulos/54.md), [54-036](../capitulos/54.md), [54-046](../capitulos/54.md), [54-052](../capitulos/54.md), [54-059](../capitulos/54.md), [54-061](../capitulos/54.md), [54-063](../capitulos/54.md), [54-064](../capitulos/54.md), [54-065](../capitulos/54.md), [54-069](../capitulos/54.md), [54-073](../capitulos/54.md), [54-074](../capitulos/54.md), [54-077](../capitulos/54.md), [54-083](../capitulos/54.md), [54-087](../capitulos/54.md), [54-090](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Un náufrago que encuentra una tripulación
 
@@ -67,6 +67,24 @@ Fuentes: [46-053 · Ione encuentra a la tripulación en la taberna de Iktan](../
 Ilikar despierta junto al lago, flaco y sediento. La pasta que le da Walulu empieza a cerrar las heridas pequeñas y a devolverle parte de su tamaño durante la marcha. Reencuentra a Zippo, recibe a los dos plasmoides con la lanza en la mano y acaba peleando a su lado. Traza una raya ante los zombis y los abate con el arma. De vuelta en el templo, reserva para Glob la fruta que recibe Naór para corresponder a su primer regalo.
 
 Fuentes: [52-004 · Un latido lento en el lago de Iktan](../capitulos/52.md) · 00:04:42.440 · [52-006 · Agua para el goliat](../capitulos/52.md) · 00:08:35.959 · [52-011 · Una pasta que hay que masticar media hora](../capitulos/52.md) · 00:15:39.519 · [52-018 · El remedio empieza a hacer efecto en el camino](../capitulos/52.md) · 00:28:10.919 · [52-020 · Ilikar abraza a Zippo, el hijo del sol](../capitulos/52.md) · 00:31:37.200 · [52-022 · De las piedras a la cuerda](../capitulos/52.md) · 00:35:39.079 · [52-065 · Ilikar traza la línea](../capitulos/52.md) · 01:51:28.920 · [52-069 · Tierra de Walulu para la enferma](../capitulos/52.md) · 01:57:55.599 · [52-077 · Ilikar corresponde al obsequio de Glob](../capitulos/52.md) · 02:09:54.320.
+
+### De la apuesta al auxilio de Eleanor
+
+Ilikar recuerda la noche que pasó con Naór, apuesta cinco monedas en el duelo de los hermanos y las pierde cuando Eldrath inmoviliza a Tryel. Al oír el encargo de las flores se suma a la expedición y presta su cuaderno con la esperanza de identificarlas. Tras compartir comida y tomar una fruta que lo vuelve torpe pierde el paso en la jungla y cae en un hoyo. Eldrath localiza sus huellas y Eleanor lo saca con una mano.
+
+Fuentes: [54-004 · Ilikar recuerda la cita con Naór](../capitulos/54.md) · 00:02:28.480 · [54-007 · Una apuesta de cinco monedas](../capitulos/54.md) · 00:06:12.880 · [54-008 · Eldrath gana el duelo e Ilikar paga](../capitulos/54.md) · 00:08:08.800 · [54-017 · Ilikar se apunta a la expedición](../capitulos/54.md) · 00:20:25.919 · [54-022 · La libreta de Ilikar no identifica la flor](../capitulos/54.md) · 00:26:38.640 · [54-031 · La paladina supersticiosa y el goliat torpe](../capitulos/54.md) · 00:48:32.520 · [54-035 · Eldrath encuentra a Ilikar encajado en un hoyo](../capitulos/54.md) · 00:53:30.119 · [54-036 · Eleanor saca a Ilikar del hoyo](../capitulos/54.md) · 00:55:31.760.
+
+### Los rescates de Ilikar y Zelatros
+
+Al ver al dracónido en peligro, Ilikar confía a Tryel y Eleanor su parte del combate y corre a la otra orilla. Mete el palo en la boca de la planta que engulle al alosaurio y lo saca a la fuerza. Prueba después fuego y hielo en la segunda planta. Cuando lo hiere con veneno y se lo empieza a tragar, lo salva Zelatros con las garras. Ilikar queda tendido, al alcance del enemigo que ha herido Eldrath, y lo remata con la culata de su arma.
+
+Fuentes: [54-046 · Las dagas de Eldrath y el relevo de Ilikar](../capitulos/54.md) · 01:12:03.600 · [54-052 · Ilikar saca al alosaurio de la boca](../capitulos/54.md) · 01:28:09.360 · [54-059 · Fuego y frío contra la planta grande](../capitulos/54.md) · 01:45:40.080 · [54-061 · Zelatros devuelve el favor a Ilikar](../capitulos/54.md) · 01:48:57.000 · [54-063 · La daga deja la presa al alcance de Ilikar](../capitulos/54.md) · 01:53:48.360 · [54-064 · Ilikar acaba con la planta desde el suelo](../capitulos/54.md) · 01:54:40.800.
+
+### Una infusión en El Huevo Emplumado
+
+Ilikar sorprende a Tryel rebuscando en su bolsillo y la levanta por un pie cuando reaparece. Durante la recogida se pone a girar en el estanque bajo el efecto del polen. De vuelta en la taberna pone la plata para preparar dos infusiones con parte de las plantas. Él y Tryel se las beben de un trago, sin haber oído la advertencia que Walulu hace a Zelatros.
+
+Fuentes: [54-065 · Alguien busca una piedra en el bolsillo](../capitulos/54.md) · 01:56:31.480 · [54-069 · Tryel sale a la luz en manos de Ilikar](../capitulos/54.md) · 02:05:01.719 · [54-073 · Tos al cabo de uno o dos minutos](../capitulos/54.md) · 02:11:42.920 · [54-074 · Tryel recoge plantas y obliga a otro baile](../capitulos/54.md) · 02:14:21.480 · [54-077 · Ilikar paga por dos infusiones](../capitulos/54.md) · 02:21:56.680 · [54-083 · Walulu advierte del peligro de preparar infusiones](../capitulos/54.md) · 02:31:12.200 · [54-087 · Tryel e Ilikar beben los pétalos triturados](../capitulos/54.md) · 02:36:08.359.
 
 ## Registros y evidencias
 
@@ -925,3 +943,427 @@ Tipo: `hecho_confirmado`.
 Ilikar se hace con la fruta y se la da a Glob para corresponder a un regalo anterior. Glob acepta el trozo, lo absorbe y nota calor mientras se deshace en su cuerpo. Ante las maniobras de Ilikar y Naór, Walulu se lleva la mano a la cara y la sesión cierra en Iktan.
 
 El director describe el efecto inmediato y cierra la sesión. No se da un nombre preciso a la fruta ni se narra la cena.
+
+## [54-004 · Ilikar recuerda la cita con Naór](../capitulos/54.md) · 00:02:28.480
+
+Tipo: `declaracion_personaje`.
+
+El goliat recuerda la búsqueda de baba para Walulu, el encuentro con los dos visitantes y la noche que pasó con Naór. Explica que después siguió entrenando y volvió a intentar pescar.
+
+Los detalles de la cita se conservan en el rol escrito.
+
+## [54-007 · Una apuesta de cinco monedas](../capitulos/54.md) · 00:06:12.880
+
+Tipo: `hecho_confirmado`.
+
+Al oír el choque de las espadas, Ilikar se acerca a mirar y encuentra a un guardia que tampoco sabe quién ganará. Acuerdan una apuesta de cinco monedas de oro.
+
+Los pronombres de la negociación oscilan. El pago posterior muestra quién pierde.
+
+## [54-008 · Eldrath gana el duelo e Ilikar paga](../capitulos/54.md) · 00:08:08.800
+
+Tipo: `hecho_confirmado`.
+
+Tryel pierde pie. Eldrath la inmoviliza con la daga al cuello sin herirla y después le da la mano para levantarla. Ilikar entrega las cinco monedas al guardia y el elfo recupera el collar.
+
+Es una práctica de los hermanos.
+
+## [54-009 · Ilikar dice que ha muerto dos veces](../capitulos/54.md) · 00:09:35.440
+
+Tipo: `declaracion_personaje`.
+
+Ilikar dice que ha muerto por segunda vez desde la última vez que vio a Eldrath. Tryel lo huele y reconoce olor a pescado y a mar. Bromean sobre qué clase de criatura es.
+
+Las bromas y el olor no establecen que sea un muerto viviente ni un hombre pez.
+
+## [54-010 · Ilikar distingue a Archi de Sir Poncelot](../capitulos/54.md) · 00:11:20.040
+
+Tipo: `declaracion_personaje`.
+
+Después de recordar sus batallas y a los dos plasmoides que conoció, Ilikar distingue al gnomo de patas metálicas que según él quiso descuartizarlo del caballero que viaja con un gato. A este último lo identifica como Sir Poncelot y lo elogia como piloto y conquistador.
+
+Los títulos que adjudica al caballero y los números de sus hazañas son afirmaciones de Ilikar.
+
+## [54-011 · El veneno de la guarida y la defensa contra el dragón](../capitulos/54.md) · 00:13:22.199
+
+Tipo: `declaracion_personaje`.
+
+Ilikar busca a Glob porque quiere saber más de dragones. Eldrath le cuenta que la expedición a la cueva abandonada obtuvo veneno con el propósito de preparar pociones contra él. En la conversación recuerdan a Tesara, la leona y Coyote.
+
+La conversación actualiza a Ilikar sobre una expedición en la que no estuvo.
+
+## [54-012 · Ilikar conserva una piedra llamada Palopalo](../capitulos/54.md) · 00:14:56.040
+
+Tipo: `hecho_confirmado`.
+
+Tryel muestra su colección. Ilikar presume de su escondite, saca una piedra blanca y redonda que llama Palopalo y la guarda otra vez. Tryel pide a Eldrath una igual.
+
+En este intercambio Ilikar se queda con la piedra. Su entrega a Tryel pertenece a otro momento.
+
+## [54-017 · Ilikar se apunta a la expedición](../capitulos/54.md) · 00:20:25.919
+
+Tipo: `hecho_confirmado`.
+
+Eldrath pide a Ilikar que vaya con él al frente de la expedición. Al oír que hay plantas que comen cuerpos, el goliat se ofrece a ser el cuerpo que coma plantas. Tryel los acompaña y el grupo se detiene a prepararse antes de partir.
+
+La salida se completa después de reclutar a Eleanor.
+
+## [54-018 · Archi insiste en invitar a Molly](../capitulos/54.md) · 00:21:56.720
+
+Tipo: `hecho_confirmado`.
+
+Molly se encuentra en la barra con la tripulación del Zampaolas cerca. El gnomo de patas mecánicas se acerca por el taburete para ofrecerle otra bebida y la invitación le resulta molesta.
+
+Los tripulantes de la esquina no reciben nombres individuales.
+
+## [54-019 · Un chuletón antes de salir](../capitulos/54.md) · 00:23:04.720
+
+Tipo: `hecho_confirmado`.
+
+Ilikar junta dos taburetes y pide comida y cerveza para afrontar el viaje. Eldrath pide fruta y la tabernera les sirve.
+
+La discusión sobre la comida continuará en el camino.
+
+## [54-020 · Tryel come la fruta de su hermano](../capitulos/54.md) · 00:24:00.279
+
+Tipo: `hecho_confirmado`.
+
+Mientras Ilikar advierte a Eldrath que la fruta podría hacerlo brillar otra vez, Tryel se la lleva y la come. El director le concede resistencia a un tipo de daño aleatorio.
+
+El tipo de daño no se especifica.
+
+## [54-021 · El pedazo que comparte Tryel](../capitulos/54.md) · 00:25:49.720
+
+Tipo: `hecho_confirmado`.
+
+Tryel da a Eldrath un trozo de la fruta. Él lo come por el otro lado y se siente más ligero. El director le concede caída lenta y la capacidad de planear. Ilikar se queda con el chuletón.
+
+El efecto adjudicado a Eldrath es distinto del de Tryel.
+
+## [54-022 · La libreta de Ilikar no identifica la flor](../capitulos/54.md) · 00:26:38.640
+
+Tipo: `hecho_confirmado`.
+
+Ilikar presta su libreta a Eldrath. Junto a los dibujos de criaturas hay bocetos de plantas a lápiz, como dos margaritas distinguidas por su tamaño. Ninguno permite a Eldrath reconocer la flor encargada por Walulu.
+
+Las cifras junto a las criaturas parecen una cuenta. Su significado no se confirma para todas.
+
+## [54-023 · Eleanor acepta salir con los viajeros](../capitulos/54.md) · 00:28:56.240
+
+Tipo: `hecho_confirmado`.
+
+Ilikar guarda la libreta y paga. Antes de partir, los viajeros invitan a Eleanor a la búsqueda de las flores. Ella acepta porque quiere explorar y distraerse. Los cuatro salen hacia la jungla.
+
+Zelatros se les une después, ya en la jungla.
+
+## [54-025 · Escamas azules entre flores azules](../capitulos/54.md) · 00:32:18.840
+
+Tipo: `hecho_confirmado`.
+
+Al oír voces de personas, Zelatros se esconde. Camufla las partes azules de su cuerpo entre flores de ese color y alcanza a ver al grupo mientras trata de orientarse hacia el lago.
+
+Los viajeros todavía no advierten su presencia.
+
+## [54-026 · Descanso con el estómago lleno](../capitulos/54.md) · 00:34:43.399
+
+Tipo: `hecho_confirmado`.
+
+Ilikar reconoce que el chuletón le ha sentado mal con la marcha. El grupo se detiene a descansar y el goliat, sentado junto a Tryel, saca pan y fiambre para compartir. Zelatros los observa desde su escondite.
+
+La causa del malestar es la que explica Ilikar.
+
+## [54-027 · Los viajeros discrepan sobre la dirección](../capitulos/54.md) · 00:37:29.280
+
+Tipo: `declaracion_personaje`.
+
+En la discusión durante el descanso se habla de ir al sur, aunque Walulu había situado las ruinas al norte. Ilikar esperaba tener el destino más cerca y los viajeros no acuerdan una distancia.
+
+La conversación no corrige inequívocamente las indicaciones originales ni permite fijar unas coordenadas.
+
+## [54-028 · Un viajero con pétalos en la mochila](../capitulos/54.md) · 00:40:23.680
+
+Tipo: `hecho_confirmado`.
+
+Zelatros se incorpora de improviso al oír hablar de las flores. Ilikar se pone delante de Eldrath con la lanza. Aparece un dracónido azul de harapos, lanza y mochila de la que sobresalen pétalos. Eldrath responde a la sospecha de que sea hijo del dragón e Ilikar deja la lanza en el suelo.
+
+La conjetura de Ilikar sobre el parentesco no identifica a la familia de Zelatros.
+
+## [54-029 · Zelatros estudia la diversidad de la selva](../capitulos/54.md) · 00:44:36.280
+
+Tipo: `declaracion_personaje`.
+
+Zelatros dice que estudia la diversidad del lugar y está intentando poner nombre a las flores. Eldrath le ofrece compartir las que buscan si consiguen suficientes. El goliat enseña el cuaderno y Zelatros reconoce que los dibujos no le sirven para identificarlas.
+
+El druida dice tener anotadas la mayoría de las flores que conoce en la zona.
+
+## [54-030 · Zelatros acepta ir sin cobrar](../capitulos/54.md) · 00:47:00.400
+
+Tipo: `hecho_confirmado`.
+
+Al ver que los viajeros ya están por marcharse, Zelatros aclara que nunca se ha negado a ayudarlos. Explica que no necesita un pago. Lo invitan a seguir con ellos.
+
+El acuerdo permite buscar las flores juntos.
+
+## [54-031 · La paladina supersticiosa y el goliat torpe](../capitulos/54.md) · 00:48:32.520
+
+Tipo: `hecho_confirmado`.
+
+Zelatros rechaza la fruta que le ofrece Tryel. Eleanor se come una y se vuelve supersticiosa. Otra vuelve torpe a Ilikar, que pisa sin querer la cola de Zelatros. Eleanor atribuye el incidente a la mala suerte de haber pisado una raíz.
+
+La mala suerte es la interpretación de Eleanor. Los efectos de juego se adjudican en la mesa.
+
+## [54-032 · Tryel recoge el arma de Ilikar](../capitulos/54.md) · 00:49:38.400
+
+Tipo: `hecho_confirmado`.
+
+Cuando Ilikar se da cuenta de que no lleva el arma, descubre que Tryel va arrastrándola. La había dejado en el suelo al encontrarse con Zelatros.
+
+El pasaje no cambia la propiedad del arma.
+
+## [54-034 · El grupo pierde de vista a Ilikar](../capitulos/54.md) · 00:51:30.079
+
+Tipo: `hecho_confirmado`.
+
+La expedición se mete entre enredaderas, barro y mosquitos. Sufren daño. Cuando Tryel se gira para decirle al goliat que cree que se han perdido, descubre que Ilikar ya no está detrás.
+
+Las enredaderas del camino aún no se identifican con las plantas que les describió Walulu.
+
+## [54-035 · Eldrath encuentra a Ilikar encajado en un hoyo](../capitulos/54.md) · 00:53:30.119
+
+Tipo: `hecho_confirmado`.
+
+Las huellas se desvían del camino del grupo. Ilikar está atrapado con los brazos en alto dentro de un hoyo estrecho. El director aclara que el conjuro para localizar animales y plantas no lo encontraría. Eldrath llega siguiendo su rastro y sus gritos y va a buscar a los demás.
+
+Eldrath lo encuentra por el barro y el ruido. La salida del goliat queda para el tramo siguiente.
+
+## [54-036 · Eleanor saca a Ilikar del hoyo](../capitulos/54.md) · 00:55:31.760
+
+Tipo: `hecho_confirmado`.
+
+Al oír que Ilikar está atrapado, Eleanor se tiende al borde del hoyo. El goliat le coge la mano y ella tira hasta sacarlo. Agradecido, Ilikar elogia a las mujeres del lugar y Eleanor le recuerda que también viene de lejos.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-037 · Los cuatro dinosaurios que recuerda Eleanor](../capitulos/54.md) · 00:57:40.839
+
+Tipo: `declaracion_personaje`.
+
+Eleanor cuenta que ha matado cuatro dinosaurios grandes. Atribuye uno al cañón, otro a su espada y los otros dos a la ayuda de Zoltan. Ilikar, que solo cuenta uno en su haber, confunde a Zoltan con el maestro Tortas hasta que ella menciona los rayos.
+
+Las bajas y sus circunstancias son un recuerdo contado en el camino. Zoltan y Tortas solo aparecen en la conversación.
+
+## [54-038 · Tryel regresa con un tronco](../capitulos/54.md) · 00:59:11.240
+
+Tipo: `hecho_confirmado`.
+
+Eldrath busca las huellas embarradas de su hermana. Tryel sale de los matorrales sonriendo, con un tronco y anuncia que ha encontrado a Ilikar. Al verlo llegar con sus compañeros, tira el tronco.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-039 · Eldrath se pone en marcha](../capitulos/54.md) · 01:00:22.520
+
+Tipo: `declaracion_personaje`.
+
+Al oír que los demás lo llaman líder, Eldrath contesta que se ha limitado a pedir que se concentren. Les advierte que dejará atrás a quien se retrase y sigue andando.
+
+Es su manera de terminar la discusión. No se celebra una elección de mando.
+
+## [54-042 · La advertencia de Eldrath](../capitulos/54.md) · 01:03:05.319
+
+Tipo: `declaracion_personaje`.
+
+Eldrath les recuerda que hay plantas mutantes que se alimentan de cadáveres y les pide que eviten el agua. Cuando manda a Eleanor e Ilikar a la cabeza, el goliat avanza dispuesto a pisar las raíces con la punta de la lanza encendida. Eldrath cubre a sus compañeros desde atrás.
+
+Son precauciones y órdenes antes del ataque. No se identifican aquí las propiedades del agua.
+
+## [54-044 · Eleanor queda ciega y presa del moho](../capitulos/54.md) · 01:07:54.760
+
+Tipo: `hecho_confirmado`.
+
+Eleanor mete el pie en una parte húmeda del suelo. La masa la atrapa y le cubre el cuerpo hasta cegarla. Eldrath ve lo que ha ocurrido desde la retaguardia.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-046 · Las dagas de Eldrath y el relevo de Ilikar](../capitulos/54.md) · 01:12:03.600
+
+Tipo: `hecho_confirmado`.
+
+Eldrath arroja dos dagas contra la masa que tiene a Eleanor y una de ellas impacta. Le pide a Tryel que apoye al dracónido. Ilikar entra en furia, golpea al primer adversario con fuego y corre a auxiliar a Zelatros, confiando a Eleanor y Tryel el enemigo que deja atrás.
+
+El director distingue al primer adversario, vulnerable al fuego, de la planta que recibe el segundo golpe.
+
+## [54-048 · Una segunda planta prende a Ilikar](../capitulos/54.md) · 01:17:32.920
+
+Tipo: `hecho_confirmado`.
+
+Desde la orilla opuesta se mueve otra planta enorme. Avanza hasta alcanzar a Ilikar con los tentáculos. El goliat queda aprisionado.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-051 · Tryel auxilia a Eldrath desde la invisibilidad](../capitulos/54.md) · 01:24:17.760
+
+Tipo: `hecho_confirmado`.
+
+Ilikar descarga su arma contra la planta e intenta rematar la serie con el otro extremo. La masa que ya no ve a Tryel se vuelve hacia Eldrath. El elfo amortigua uno de sus golpes y ve saltar trozos de moho del enemigo cuando su hermana lo ataca sin hacerse visible.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-052 · Ilikar saca al alosaurio de la boca](../capitulos/54.md) · 01:28:09.360
+
+Tipo: `hecho_confirmado`.
+
+La planta estira las mandíbulas hasta engullir el cuerpo del alosaurio con la cola aún asomando. Ilikar interpone su palo, hace fuerza y saca a Zelatros. Las ramitas que seguían sujetándolo también lo sueltan.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-053 · El peligro de quedar dentro](../capitulos/54.md) · 01:29:30.960
+
+Tipo: `explicacion_director`.
+
+El director explica que la planta atrae a la presa con sus ramas, la traga y la deja aturdida. La víctima se agota si falla sucesivas salvaciones de constitución y puede morir. Otra persona puede acercarse para sacarla. La otra planta intenta atraer a Ilikar, que consigue resistir el tirón.
+
+La explicación distingue el mecanismo de las consecuencias que llegan a sufrir los personajes. En este trance nadie muere por agotamiento.
+
+## [54-054 · Las raíces vuelven a prender a Zelatros](../capitulos/54.md) · 01:31:15.960
+
+Tipo: `hecho_confirmado`.
+
+Zelatros se sacude la baba, se levanta y falla un segundo mordisco. Intenta retirarse confiando la pelea a Ilikar, pero la planta lo agarra otra vez en cuanto lo golpea.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-055 · Eldrath abate la planta que retiene al druida](../capitulos/54.md) · 01:34:05.400
+
+Tipo: `hecho_confirmado`.
+
+Eleanor carga contra la masa verde con un golpe divino. Eldrath se separa de su propio adversario, toma distancia y ataca a la planta que mantiene sujeto a Zelatros. La planta muere y deja libre al dracónido. A Ilikar todavía lo sujeta la otra.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-056 · Ilikar se abre paso por el agua](../capitulos/54.md) · 01:37:26.239
+
+Tipo: `hecho_confirmado`.
+
+Mientras se queja de que Eldrath haya dado el último golpe, Ilikar corta con la lanza la raíz que le aprieta la pierna. Se interna en el estanque con el agua hasta las rodillas e intenta golpear a la otra planta con la culata. El ataque falla.
+
+La atribución se limita a la acción descrita ante la mesa.
+
+## [54-059 · Fuego y frío contra la planta grande](../capitulos/54.md) · 01:45:40.080
+
+Tipo: `hecho_confirmado`.
+
+Aún sujeto, Ilikar cambia el elemento de su arma entre ataques. El fuego y el hielo alcanzan a la planta grande sin causarle daño extra. El golpe de culata que prepara después con rayo falla.
+
+El fallo del último ataque deja sin probar el efecto del rayo. No cabe trasladar aquí la vulnerabilidad al fuego de las masas de moho.
+
+## [54-061 · Zelatros devuelve el favor a Ilikar](../capitulos/54.md) · 01:48:57.000
+
+Tipo: `hecho_confirmado`.
+
+Ilikar recibe veneno y la planta empieza a tragárselo. Zelatros lo ve desde la forma de alosaurio. A la llamada de auxilio, muerde uno de los apéndices y agarra al goliat por las piernas con sus pequeñas garras. Lo saca y lo deja en el suelo, cubierto de baba.
+
+El veneno se aplica a Ilikar cuando la planta trata de engullirlo. El rescate ocurre antes de que se describa un agotamiento por turnos.
+
+## [54-063 · La daga deja la presa al alcance de Ilikar](../capitulos/54.md) · 01:53:48.360
+
+Tipo: `hecho_confirmado`.
+
+Una daga psíquica de Eldrath abre un corte a la criatura. Ilikar acaba de ser expulsado de su interior y oye que el elfo le ha dejado el golpe a punto.
+
+
+
+## [54-064 · Ilikar acaba con la planta desde el suelo](../capitulos/54.md) · 01:54:40.800
+
+Tipo: `hecho_confirmado`.
+
+Sin levantarse, Ilikar falla los primeros golpes y mata a la criatura con la culata. Después describe cómo trata de generar hielo en su interior.
+
+La muerte queda confirmada antes de que Ilikar describa su intento de hacerla explotar.
+
+## [54-065 · Alguien busca una piedra en el bolsillo](../capitulos/54.md) · 01:56:31.480
+
+Tipo: `hecho_confirmado`.
+
+Mientras los demás combaten, Ilikar sorprende una mano invisible que intenta sacar una piedra de su bolsillo. Da un golpe hacia el agua y ve cómo se levanta.
+
+La identidad de la persona oculta se hace visible más tarde. La piedra no recibe nombre aquí.
+
+## [54-069 · Tryel sale a la luz en manos de Ilikar](../capitulos/54.md) · 02:05:01.719
+
+Tipo: `hecho_confirmado`.
+
+Las ondas del charco guían a Ilikar. Al disiparse la invisibilidad sostiene a Tryel por un pie con la cabeza en el agua. Ella niega haber intentado robarle, aunque él reconoce la mentira.
+
+
+
+## [54-070 · Una búsqueda bajo el agua](../capitulos/54.md) · 02:06:51.440
+
+Tipo: `hecho_confirmado`.
+
+Ilikar asegura a Tryel que la cree y vuelve a sumergirla para que mire si hay más plantas. La elfa contesta que allí abajo no ha encontrado otras.
+
+La opinión sobre la salinidad de esta agua no identifica por sí sola el estanque.
+
+## [54-072 · El polen desata el baile](../capitulos/54.md) · 02:09:57.280
+
+Tipo: `hecho_confirmado`.
+
+Al arrancar un pétalo, el polen se extiende y provoca una necesidad irresistible de bailar. Tryel ha quedado a distancia en la primera nube. El director relaciona el efecto con una carta jugada en la mesa.
+
+La carta de la danza de Otto pertenece a la mesa. El polen es la causa que experimentan los personajes.
+
+## [54-073 · Tos al cabo de uno o dos minutos](../capitulos/54.md) · 02:11:42.920
+
+Tipo: `hecho_confirmado`.
+
+Eleanor intenta un baile mecánico, Ilikar gira dentro del agua y Zelatros baila a gusto con las flores. Pasados uno o dos minutos, los compañeros empiezan a toser y recobran el control de sus movimientos.
+
+
+
+## [54-074 · Tryel recoge plantas y obliga a otro baile](../capitulos/54.md) · 02:14:21.480
+
+Tipo: `hecho_confirmado`.
+
+Tryel arranca plantas, libera más polen y termina guardando flores en su mochila. Ilikar se lleva a Eldrath a bailar de la mano y, cuando el elfo le pide que lo suelte, lo deja caer al agua.
+
+
+
+## [54-077 · Ilikar paga por dos infusiones](../capitulos/54.md) · 02:21:56.680
+
+Tipo: `hecho_confirmado`.
+
+Tryel e Ilikar acuden a la taberna con parte de las plantas. La elfa vacía los bolsillos para mostrar que no tiene dinero. Ilikar paga en plata. Angelique recibe las hojas, acepta preparar la infusión y va a calentar agua.
+
+
+
+## [54-083 · Walulu advierte del peligro de preparar infusiones](../capitulos/54.md) · 02:31:12.200
+
+Tipo: `declaracion_personaje`.
+
+Walulu invita a Zelatros a ayudarla con las plantas y él acepta. Mientras le muestra el camino le dice que ha tenido pocas y que pueden resultar letales en infusión. Tryel e Ilikar están esperando sus tazas en otro lugar.
+
+El director aclara que en la taberna no oyen la advertencia. La observación de Walulu tampoco fija la dosis ni el desenlace de esas dos tazas.
+
+## [54-087 · Tryel e Ilikar beben los pétalos triturados](../capitulos/54.md) · 02:36:08.359
+
+Tipo: `hecho_confirmado`.
+
+Angelique sirve agua caliente con pétalos triturados y cuenta que ha bailado mientras los preparaba. Tryel e Ilikar levantan sus tazas y beben de un trago.
+
+No se narra todavía qué efecto tiene beber la infusión. El hombre que Angelique echa de menos solo se describe como alguien que echa chispas.
+
+## [54-088 · Eleanor busca a Erandy en la taberna](../capitulos/54.md) · 02:37:45.359
+
+Tipo: `hecho_confirmado`.
+
+En busca de Erandy, Eleanor se encuentra a Ilikar y Tryel bebiendo. Ve al gnomo de patas mecánicas que trata de cortejar a Molly. Ella aparta a Archi, que le insiste con bebida y flores e intenta llevarse un cabello.
+
+Eleanor no encuentra allí a Erandy. El intento de tomar un pelo no confirma que lo consiga.
+
+## [54-090 · El baño de Eldrath y los desenlaces pendientes](../capitulos/54.md) · 02:41:22.560
+
+Tipo: `explicacion_director`.
+
+Eldrath va al lago de Iktan a lavarse. En el cierre, Zelatros sigue a prueba con Walulu y Froger, Eleanor permanece en el cofre extraplanar y Tryel e Ilikar acaban de beber la infusión que Walulu considera peligrosa.
+
+La visión de conjunto es del director. Eldrath llega al lago. Su intención de esconderse de su hermana no se juega.

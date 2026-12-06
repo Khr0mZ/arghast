@@ -8,11 +8,11 @@ El director lo presenta como el gnomo más buscado de Arghast. Sus actos en esta
 
 Etiquetas agrupadas: Archi.
 
-Base para revisar equivalencia: [51-057](../capitulos/51.md), [51-058](../capitulos/51.md), [51-063](../capitulos/51.md), [51-069](../capitulos/51.md), [51-070](../capitulos/51.md), [51-073](../capitulos/51.md), [51-077](../capitulos/51.md), [51-083](../capitulos/51.md), [51-084](../capitulos/51.md), [51-085](../capitulos/51.md), [51-086](../capitulos/51.md), [51-087](../capitulos/51.md), [51-088](../capitulos/51.md), [51-089](../capitulos/51.md), [51-090](../capitulos/51.md), [51-091](../capitulos/51.md), [51-092](../capitulos/51.md), [51-094](../capitulos/51.md), [51-095](../capitulos/51.md).
+Base para revisar equivalencia: [51-057](../capitulos/51.md), [51-058](../capitulos/51.md), [51-063](../capitulos/51.md), [51-069](../capitulos/51.md), [51-070](../capitulos/51.md), [51-073](../capitulos/51.md), [51-077](../capitulos/51.md), [51-083](../capitulos/51.md), [51-084](../capitulos/51.md), [51-085](../capitulos/51.md), [51-086](../capitulos/51.md), [51-087](../capitulos/51.md), [51-088](../capitulos/51.md), [51-089](../capitulos/51.md), [51-090](../capitulos/51.md), [51-091](../capitulos/51.md), [51-092](../capitulos/51.md), [51-094](../capitulos/51.md), [51-095](../capitulos/51.md), [53-001](../capitulos/53.md), [54-010](../capitulos/54.md), [54-018](../capitulos/54.md), [54-088](../capitulos/54.md), [54-089](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### El anfitrión que cambia las reglas desde un balcón
 
@@ -31,6 +31,12 @@ Fuentes: [51-086 · Ione pide una de las autómatas para la tripulación](../cap
 Naór cuenta que Archi dejó al grupo en la costa de Cuicapalli. Ya en Iktan, el inventor encuentra a Ilikar tendido en la orilla y le escucha el pulso con un dispositivo de su bastón. Le atrae la idea de llevárselo como sujeto de pruebas. La intervención de Naór le corta el examen. Cuando llega Walulu, Archi se presenta ante la chamana.
 
 Fuentes: [52-002 · El desembarco tras la visita a Archi](../capitulos/52.md) · 00:02:06.159 · [52-004 · Un latido lento en el lago de Iktan](../capitulos/52.md) · 00:04:42.440 · [52-006 · Agua para el goliat](../capitulos/52.md) · 00:08:35.959 · [52-012 · Ilikar acepta el viaje y Archi se presenta](../capitulos/52.md) · 00:18:04.280.
+
+### El gnomo que no se aparta de Molly
+
+Ilikar identifica al gnomo de patas metálicas al contar su encuentro junto al lago. En la taberna Archi insiste en invitar a Molly y la corteja aun cuando ella lo aparta. Eleanor se interpone para darle espacio. El inventor se ofende cuando lo llama enano y hace aparecer un cofre que se la lleva a otro plano. Libre de la intervención de la paladina, vuelve con Molly.
+
+Fuentes: [54-010 · Ilikar distingue a Archi de Sir Poncelot](../capitulos/54.md) · 00:11:20.040 · [54-018 · Archi insiste en invitar a Molly](../capitulos/54.md) · 00:21:56.720 · [54-088 · Eleanor busca a Erandy en la taberna](../capitulos/54.md) · 02:37:45.359 · [54-089 · Archi encierra a Eleanor en un cofre de otro plano](../capitulos/54.md) · 02:39:08.840.
 
 ## Registros y evidencias
 
@@ -257,3 +263,43 @@ Tipo: `hecho_confirmado`.
 Walulu cree que Ilikar podría ayudar a Naór si se recupera. Mientras mastica, él le hace una señal afirmativa. Walulu les pide cuidado. Archi comprueba que ella es la encargada del lugar, la acompaña para presentarse y hablar de sus invenciones.
 
 La conversación entre Archi y Walulu queda fuera de escena tras la presentación.
+
+## [53-001 · Iktan recibe a los viajeros de otros planos](../capitulos/53.md) · 00:00:00.240
+
+Tipo: `explicacion_director`.
+
+El director recuerda la llegada de dos plasmoides y de un gnomo de aspecto robótico con una ballena. El gnomo se pasea por Iktan haciendo preguntas y construyendo aparatos.
+
+La comparación de la ciudad con una base de héroes surge como broma de la mesa.
+
+## [54-010 · Ilikar distingue a Archi de Sir Poncelot](../capitulos/54.md) · 00:11:20.040
+
+Tipo: `declaracion_personaje`.
+
+Después de recordar sus batallas y a los dos plasmoides que conoció, Ilikar distingue al gnomo de patas metálicas que según él quiso descuartizarlo del caballero que viaja con un gato. A este último lo identifica como Sir Poncelot y lo elogia como piloto y conquistador.
+
+Los títulos que adjudica al caballero y los números de sus hazañas son afirmaciones de Ilikar.
+
+## [54-018 · Archi insiste en invitar a Molly](../capitulos/54.md) · 00:21:56.720
+
+Tipo: `hecho_confirmado`.
+
+Molly se encuentra en la barra con la tripulación del Zampaolas cerca. El gnomo de patas mecánicas se acerca por el taburete para ofrecerle otra bebida y la invitación le resulta molesta.
+
+Los tripulantes de la esquina no reciben nombres individuales.
+
+## [54-088 · Eleanor busca a Erandy en la taberna](../capitulos/54.md) · 02:37:45.359
+
+Tipo: `hecho_confirmado`.
+
+En busca de Erandy, Eleanor se encuentra a Ilikar y Tryel bebiendo. Ve al gnomo de patas mecánicas que trata de cortejar a Molly. Ella aparta a Archi, que le insiste con bebida y flores e intenta llevarse un cabello.
+
+Eleanor no encuentra allí a Erandy. El intento de tomar un pelo no confirma que lo consiga.
+
+## [54-089 · Archi encierra a Eleanor en un cofre de otro plano](../capitulos/54.md) · 02:39:08.840
+
+Tipo: `hecho_confirmado`.
+
+Eleanor intenta sujetar a Archi para que deje respirar a Molly. Él le pide que se marche. Después de que lo llame enano, hace aparecer un gran cofre mágico que se traga a la paladina y desaparece a otro plano. Archi continúa su cortejo.
+
+Alguien promete sacarla después, pero el capítulo termina con Eleanor dentro. El intercambio de la mesa sobre otra campaña no atribuye allí la escena.

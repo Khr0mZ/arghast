@@ -8,11 +8,11 @@ La misma chamana enmascarada y dirigente de Iktan, vinculada a Coyote; la sucesi
 
 Etiquetas agrupadas: Gualulu / Walulu (líder de Iktan, grafía provisional); Walulu / Waluro / Gualulo (chamana enmascarada, grafía provisional).
 
-Base para revisar equivalencia: [31-023](../capitulos/31.md), [31-024](../capitulos/31.md), [39-017](../capitulos/39.md), [39-018](../capitulos/39.md), [45-008](../capitulos/45.md), [45-009](../capitulos/45.md), [45-010](../capitulos/45.md), [47-081](../capitulos/47.md), [47-082](../capitulos/47.md), [47-083](../capitulos/47.md), [47-084](../capitulos/47.md), [47-085](../capitulos/47.md), [47-086](../capitulos/47.md), [47-087](../capitulos/47.md), [48-003](../capitulos/48.md), [48-005](../capitulos/48.md), [48-018](../capitulos/48.md), [48-019](../capitulos/48.md), [48-020](../capitulos/48.md), [49-013](../capitulos/49.md), [49-014](../capitulos/49.md), [49-017](../capitulos/49.md), [50-012](../capitulos/50.md), [50-013](../capitulos/50.md), [50-014](../capitulos/50.md), [50-017](../capitulos/50.md), [50-077](../capitulos/50.md), [50-078](../capitulos/50.md), [50-080](../capitulos/50.md), [50-081](../capitulos/50.md), [50-082](../capitulos/50.md), [50-083](../capitulos/50.md), [50-084](../capitulos/50.md), [50-085](../capitulos/50.md), [50-086](../capitulos/50.md), [50-087](../capitulos/50.md), [50-088](../capitulos/50.md), [50-089](../capitulos/50.md).
+Base para revisar equivalencia: [31-023](../capitulos/31.md), [31-024](../capitulos/31.md), [39-017](../capitulos/39.md), [39-018](../capitulos/39.md), [45-008](../capitulos/45.md), [45-009](../capitulos/45.md), [45-010](../capitulos/45.md), [47-081](../capitulos/47.md), [47-082](../capitulos/47.md), [47-083](../capitulos/47.md), [47-084](../capitulos/47.md), [47-085](../capitulos/47.md), [47-086](../capitulos/47.md), [47-087](../capitulos/47.md), [48-003](../capitulos/48.md), [48-005](../capitulos/48.md), [48-018](../capitulos/48.md), [48-019](../capitulos/48.md), [48-020](../capitulos/48.md), [49-013](../capitulos/49.md), [49-014](../capitulos/49.md), [49-017](../capitulos/49.md), [50-012](../capitulos/50.md), [50-013](../capitulos/50.md), [50-014](../capitulos/50.md), [50-017](../capitulos/50.md), [50-077](../capitulos/50.md), [50-078](../capitulos/50.md), [50-080](../capitulos/50.md), [50-081](../capitulos/50.md), [50-082](../capitulos/50.md), [50-083](../capitulos/50.md), [50-084](../capitulos/50.md), [50-085](../capitulos/50.md), [50-086](../capitulos/50.md), [50-087](../capitulos/50.md), [50-088](../capitulos/50.md), [50-089](../capitulos/50.md), [53-004](../capitulos/53.md), [53-008](../capitulos/53.md), [53-073](../capitulos/53.md), [53-078](../capitulos/53.md), [53-080](../capitulos/53.md), [54-002](../capitulos/54.md), [54-013](../capitulos/54.md), [54-014](../capitulos/54.md), [54-016](../capitulos/54.md), [54-078](../capitulos/54.md), [54-079](../capitulos/54.md), [54-081](../capitulos/54.md), [54-083](../capitulos/54.md), [54-084](../capitulos/54.md), [54-085](../capitulos/54.md), [54-086](../capitulos/54.md), [54-090](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### La heredera que protege los caminos ocultos
 
@@ -79,6 +79,24 @@ Fuentes: [50-012 · Walulu solicita la ayuda del Gran Anciano](../capitulos/50.m
 La muerte del Gran Árbol la priva de la resina con que esperaba elaborar un antiveneno. Cuenta a Naór que también Cuicapalli ha sido atacada y pide saliva de un cuello largo. Mientras llega la muestra, ayuda a Ilikar a recobrar fuerzas. Recibe a Glob y Lime en el templo y recoge la baba en tarros. A Naór le pide en privado que en adelante atienda a quienes lleguen a Iktan.
 
 Fuentes: [52-008 · Walulu comunica la muerte del Gran Árbol Anciano](../capitulos/52.md) · 00:12:38.680 · [52-009 · El árbol servía para preparar un antiveneno](../capitulos/52.md) · 00:14:06.240 · [52-010 · El encargo de conseguir saliva de un cuello largo](../capitulos/52.md) · 00:14:34.720 · [52-011 · Una pasta que hay que masticar media hora](../capitulos/52.md) · 00:15:39.519 · [52-072 · Walulu prepara remedios ante el altar](../capitulos/52.md) · 02:03:10.119 · [52-074 · Walulu acepta la baba en sus tarros](../capitulos/52.md) · 02:07:32.360 · [52-075 · Un favor a cambio de acoger a los recién llegados](../capitulos/52.md) · 02:08:19.480.
+
+### La investigadora llega herida
+
+Walulu recibe a Tessa en sus ratos libres mientras la exploradora busca pistas para defender la ciudad. Horas después, Eldrath vuelve a llevarle a Tessa, esta vez para que la atienda. Le arden el pecho y el costado y apenas se tiene en pie. Walulu la ayuda a sentarse y examina las heridas por las que ha entrado el veneno del aguijón.
+
+Fuentes: [53-004 · Tessa abastece a las guardias y estudia con Walulu](../capitulos/53.md) · 00:02:45.720 · [53-008 · Una investigadora y una heroína de la savia](../capitulos/53.md) · 00:08:33.159 · [53-073 · Eldrath contiene la hemorragia de Tesara](../capitulos/53.md) · 02:04:27.920 · [53-078 · Los viajeros toman caminos distintos en Iktan](../capitulos/53.md) · 02:10:35.679 · [53-080 · Walulu examina las heridas del aguijón](../capitulos/53.md) · 02:13:06.079.
+
+### Otra posibilidad para las raíces y las pociones
+
+Walulu explica a Eldrath cómo usa la magia feérica para estabilizar a Tesara e indica el manantial donde crecen unas flores de varios colores. Cuando Zelatros se las entrega, la chamana explica su interés por los venenos que las plantas podrían neutralizar y su posible utilidad para preparar la defensa contra el dragón. Le cuenta al elfo que el estado de Tesara todavía no se ha estabilizado. En el camino a la tienda advierte al druida de que beber una infusión de los pétalos puede ser letal.
+
+Fuentes: [54-013 · Walulu trata a Tesara con magia feérica](../capitulos/54.md) · 00:16:25.959 · [54-014 · Un manantial entre las ruinas](../capitulos/54.md) · 00:17:13.199 · [54-016 · Tres colores junto al estanque](../capitulos/54.md) · 00:18:59.480 · [54-078 · Zelatros entrega la muestra en el templo](../capitulos/54.md) · 02:24:00.560 · [54-079 · Walulu explica para qué quiere las flores](../capitulos/54.md) · 02:25:04.640 · [54-081 · Tesara aún no se estabiliza](../capitulos/54.md) · 02:27:48.439 · [54-083 · Walulu advierte del peligro de preparar infusiones](../capitulos/54.md) · 02:31:12.200.
+
+### Un herborista nuevo para Iktan
+
+Walulu acompaña a Zelatros a través de la ciudad y lo presenta a Froger como candidato a ayudar en las pociones. El alquimista quiere que ordene las plantas del mostrador antes de admitirlo. La sesión termina con el druida todavía a prueba.
+
+Fuentes: [54-084 · La flora que solo ve en Iktan](../capitulos/54.md) · 02:32:11.840 · [54-085 · Walulu presenta al druida a Froger](../capitulos/54.md) · 02:33:40.800 · [54-086 · Primero tendrá que clasificar las plantas](../capitulos/54.md) · 02:35:04.399 · [54-090 · El baño de Eldrath y los desenlaces pendientes](../capitulos/54.md) · 02:41:22.560.
 
 ## Registros y evidencias
 
@@ -745,3 +763,187 @@ Tipo: `hecho_confirmado`.
 Ilikar se hace con la fruta y se la da a Glob para corresponder a un regalo anterior. Glob acepta el trozo, lo absorbe y nota calor mientras se deshace en su cuerpo. Ante las maniobras de Ilikar y Naór, Walulu se lleva la mano a la cara y la sesión cierra en Iktan.
 
 El director describe el efecto inmediato y cierra la sesión. No se da un nombre preciso a la fruta ni se narra la cena.
+
+## [53-004 · Tessa abastece a las guardias y estudia con Walulu](../capitulos/53.md) · 00:02:45.720
+
+Tipo: `declaracion_personaje`.
+
+Tessa dice que ha ayudado a los voluntarios ocupados en los muros y llevado provisiones a soldados y guardias de ronda. En el tiempo libre sigue reuniéndose con Walulu para buscar pistas contra el dragón.
+
+No detalla ningún hallazgo nuevo en esas reuniones.
+
+## [53-008 · Una investigadora y una heroína de la savia](../capitulos/53.md) · 00:08:33.159
+
+Tipo: `declaracion_personaje`.
+
+Tessa se identifica como miembro de la defensa de Iktan y explica que busca información sobre la amenaza en la biblioteca del santuario de Walulu. Oghma se proclama heroína por la salida en busca de savia y Tessa se ofrece a pagar la ronda.
+
+Oghma se atribuye renombre; Tessa acaba de conocerla.
+
+## [53-073 · Eldrath contiene la hemorragia de Tesara](../capitulos/53.md) · 02:04:27.920
+
+Tipo: `hecho_confirmado`.
+
+Tesara se retuerce con las manos en el pecho y el costado. Eldrath intenta ayudarla a incorporarse y presiona la herida. Aunque le duele más, momentáneamente deja de salir sangre. Decide llevarla a ver a Walulu.
+
+Al llegar al templo Tesara aún sangra un poco y tiene un intenso ardor.
+
+## [53-078 · Los viajeros toman caminos distintos en Iktan](../capitulos/53.md) · 02:10:35.679
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lleva a Tesara al templo de Walulu. Tryel invita a beber a Oghma. Cuando se plantea la posibilidad de cobrar una recompensa, la organizadora contesta que ha preparado ella el ejercicio y que su recompensa es aprender. Entra hablando en la taberna.
+
+No se entrega una recompensa material por el entrenamiento.
+
+## [53-080 · Walulu examina las heridas del aguijón](../capitulos/53.md) · 02:13:06.079
+
+Tipo: `hecho_confirmado`.
+
+Ya en el templo con Eldrath, Tesara se encoge, tiembla y sigue sangrando un poco. Le arden el pecho y el costado. Walulu la ayuda a sentarse y examina las heridas donde el aguijón ha introducido veneno. Con los heridos bajo techo acaba el entrenamiento; el enfrentamiento con el gran dragón verde continúa por delante.
+
+El vídeo termina durante el examen. El tratamiento posterior se cuenta en el rol escrito.
+
+## [54-002 · Eldrath recuerda el ritual de Walulu](../capitulos/54.md) · 00:01:12.479
+
+Tipo: `declaracion_personaje`.
+
+Eldrath cuenta que se quedó con Tesara tras los aguijonazos y que vio el ritual que Walulu le practicó. Le impresionó el dolor que parecía causarle.
+
+Es el recuerdo del elfo sobre lo que vio tras el combate.
+
+## [54-004 · Ilikar recuerda la cita con Naór](../capitulos/54.md) · 00:02:28.480
+
+Tipo: `declaracion_personaje`.
+
+El goliat recuerda la búsqueda de baba para Walulu, el encuentro con los dos visitantes y la noche que pasó con Naór. Explica que después siguió entrenando y volvió a intentar pescar.
+
+Los detalles de la cita se conservan en el rol escrito.
+
+## [54-013 · Walulu trata a Tesara con magia feérica](../capitulos/54.md) · 00:16:25.959
+
+Tipo: `declaracion_personaje`.
+
+Eldrath pregunta por Tesara y recuerda las raíces. Walulu le explica que intenta estabilizar el veneno con magia feérica. Necesita pétalos de una flor y cree que podrían venir bien también para las pociones contra el dragón.
+
+Es una propuesta terapéutica. Se distinguen el envenenamiento por los wyverns y el preparado contra el dragón.
+
+## [54-014 · Un manantial entre las ruinas](../capitulos/54.md) · 00:17:13.199
+
+Tipo: `declaracion_personaje`.
+
+Walulu indica unas ruinas un poco al norte, cerca del pantano. La civilización que vivía allí tenía un gran manantial considerado bendito. Según su relato, tras los desastres los cuerpos de la tribu acabaron en él y aparecieron plantas extrañas.
+
+Walulu transmite la tradición sobre el agua y la procedencia de las plantas.
+
+## [54-015 · Las plantas que cambian a sus vecinas](../capitulos/54.md) · 00:18:05.360
+
+Tipo: `declaracion_personaje`.
+
+Walulu advierte que las plantas del manantial producen mutaciones en otras plantas de alrededor. Menciona las que se alimentan de cadáveres y alude al árbol envenenado que recuerda haber relacionado con Naór.
+
+La alusión no identifica ambos parajes ni establece el origen de la infestación del árbol.
+
+## [54-016 · Tres colores junto al estanque](../capitulos/54.md) · 00:18:59.480
+
+Tipo: `declaracion_personaje`.
+
+Walulu describe una flor de muchos pétalos morados, amarillos y rojizos. Suele crecer junto al estanque de las ruinas. Eldrath decide reunir compañeros y la chamana les recomienda prudencia para el camino.
+
+No se menciona un nombre botánico.
+
+## [54-040 · Un estanque brillante entre las ruinas](../capitulos/54.md) · 01:01:03.280
+
+Tipo: `explicacion_director`.
+
+El director da por transcurridos varios días de marcha hasta las ruinas indicadas por Walulu. Entre esculturas, columnas y muros cubiertos de vegetación se ve un estanque de brillo tenue. El agua se ha ennegrecido y tiene tonos marrones y rojizos que el director atribuye a sangre y al paso del tiempo.
+
+El combate con un lich y la civilización auxiliada se mencionan en el salto de tiempo como aventuras que la mesa no juega.
+
+## [54-041 · Flores que solo nacen junto al estanque](../capitulos/54.md) · 01:02:32.359
+
+Tipo: `explicacion_director`.
+
+Las flores que el grupo ha venido a buscar se distinguen en la orilla. El director señala que solo nacen alrededor de esa agua ennegrecida.
+
+La localización no prueba todavía la preparación ni el efecto del antiveneno.
+
+## [54-076 · Eldrath pide flores para Walulu y para las pociones](../capitulos/54.md) · 02:19:54.000
+
+Tipo: `declaracion_personaje`.
+
+El grupo regresa a Iktan. Eldrath pide parte de las flores a quienes las han recogido y propone destinar la mitad a las pociones contra el dragón y la otra mitad a Walulu.
+
+La mitad es el reparto que propone, no una cantidad contada o entregada en ese momento.
+
+## [54-078 · Zelatros entrega la muestra en el templo](../capitulos/54.md) · 02:24:00.560
+
+Tipo: `hecho_confirmado`.
+
+Eldrath, Eleanor y Zelatros llegan al templo de Walulu. El elfo busca en vano las flores en sus bolsillos. Zelatros saca de su mochila las muestras reunidas y se las entrega a la chamana.
+
+
+
+## [54-079 · Walulu explica para qué quiere las flores](../capitulos/54.md) · 02:25:04.640
+
+Tipo: `declaracion_personaje`.
+
+Según Walulu, las flores se han alimentado de cuerpos y del estanque, y parecen servir para neutralizar ciertos venenos. Quiere probarlas para ayudar a Tesara y también emplearlas en las pociones destinadas al dragón.
+
+Se documenta la intención de Walulu. Aquí nadie bebe una poción de resistencia ni se administra delante de los viajeros un preparado a Tesara.
+
+## [54-080 · Un escudo y un herborista para enfrentar al dragón](../capitulos/54.md) · 02:25:46.920
+
+Tipo: `declaracion_personaje`.
+
+Eldrath cuenta que el dragón verde ha atacado a viajeros en el exterior y que se están preparando para matarlo. Zelatros se ofrece a ayudar y Eleanor brinda su escudo. Eldrath la querría en primera línea y dice a Walulu que el druida conoce las plantas.
+
+La invitación y el ofrecimiento no establecen que los dos participen después en la batalla.
+
+## [54-081 · Tesara aún no se estabiliza](../capitulos/54.md) · 02:27:48.439
+
+Tipo: `declaracion_personaje`.
+
+Walulu explica que el veneno de Tesara no parece empeorar, aunque tampoco se ha estabilizado. Espera mejorar su estado con las plantas. A la pregunta por el dolor bajo la piel responde que es el cuerpo el que sufre y que su mente está protegida.
+
+Es el estado descrito en agosto. El despertar posterior de Tesara tiene su propia fuente escrita.
+
+## [54-083 · Walulu advierte del peligro de preparar infusiones](../capitulos/54.md) · 02:31:12.200
+
+Tipo: `declaracion_personaje`.
+
+Walulu invita a Zelatros a ayudarla con las plantas y él acepta. Mientras le muestra el camino le dice que ha tenido pocas y que pueden resultar letales en infusión. Tryel e Ilikar están esperando sus tazas en otro lugar.
+
+El director aclara que en la taberna no oyen la advertencia. La observación de Walulu tampoco fija la dosis ni el desenlace de esas dos tazas.
+
+## [54-084 · La flora que solo ve en Iktan](../capitulos/54.md) · 02:32:11.840
+
+Tipo: `explicacion_director`.
+
+De camino con Walulu, Zelatros ve plantas de colores e insectos que transportan polen. El director le explica que esas plantas solo crecen en Iktan y es la primera vez que el druida las ve.
+
+
+
+## [54-085 · Walulu presenta al druida a Froger](../capitulos/54.md) · 02:33:40.800
+
+Tipo: `hecho_confirmado`.
+
+Walulu saluda por su nombre a Froger. El alquimista recibe al druida entre quejas y Walulu lo presenta como alguien que puede ayudar con las pociones. Zelatros reconoce que es la primera vez que explora la ciudad.
+
+Froger describe a una niña pálida y a un niño conejo sin identificarlos por nombre.
+
+## [54-086 · Primero tendrá que clasificar las plantas](../capitulos/54.md) · 02:35:04.399
+
+Tipo: `hecho_confirmado`.
+
+Froger encarga a Zelatros clasificar las plantas del mostrador y condiciona su colaboración en las pociones al resultado. Se menciona el doble propósito de combatir al dragón y ayudar a los envenenados. El druida empieza el examen con ejemplares en su mayoría familiares.
+
+No llega a mostrarse el veredicto del alquimista.
+
+## [54-090 · El baño de Eldrath y los desenlaces pendientes](../capitulos/54.md) · 02:41:22.560
+
+Tipo: `explicacion_director`.
+
+Eldrath va al lago de Iktan a lavarse. En el cierre, Zelatros sigue a prueba con Walulu y Froger, Eleanor permanece en el cofre extraplanar y Tryel e Ilikar acaban de beber la infusión que Walulu considera peligrosa.
+
+La visión de conjunto es del director. Eldrath llega al lago. Su intención de esconderse de su hermana no se juega.

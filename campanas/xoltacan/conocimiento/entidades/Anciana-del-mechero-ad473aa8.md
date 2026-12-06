@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-095](../capitulos/51.md), [51-096](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Una chocolatina para el camino
 

@@ -1,5 +1,19 @@
 # Seguimiento de tramas entre capítulos
 
+## Las flores de Walulu y las pociones de Froger
+
+La cura de Tesara y la preparación contra el dragón llevan a Eldrath hasta un mismo estanque. Walulu le pide pétalos para intentar contener el veneno de los wyverns y le indica que también servirán para las pociones de resistencia. Zelatros recoge las muestras y las entrega en el templo. Mientras Eldrath va a lavarse al lago, Walulu lleva al druida a la tienda de Froger. El alquimista le exige acertar con la clasificación de las plantas antes de confiarle parte del trabajo. El 24 de septiembre, Eldrath recoge allí las pociones preparadas con las plantas de Walulu y el veneno de las pozas. [El encargo y la expedición](capitulos/54.md) · [Continuidad de ambos tratamientos](continuidad_54.md) · [La entrega de septiembre](rol_escrito/escenas/x-1552612115121053770.md).
+
+## Aprender a proteger al grupo frente a Clolgedranx
+
+Tryel y Chopito convierten las afueras de Iktan en un campo de entrenamiento. En el primer ejercicio Tryel cambia la regla y les hace repetir la descarga de tinta hasta que los cuatro consiguen esquivarla juntos. Después el grupo ensaya el coletazo, se sujeta contra el aleteo, intenta proteger a una oveja y busca la salida de un laberinto a oscuras. El estegosaurio que los vecinos habían capturado para la última prueba cae muerto en el recinto. Cuando los atacan dos wyverns, Tessa se interpone por Oghma y Tentacol derriba a uno de ellos. Ambos compañeros necesitan la curación de Tryel. La elfa echa en falta un plan de conjunto. [Las pruebas y el combate](capitulos/53.md).
+
+El 26 de septiembre Walulu recuerda a Tessa el campo de prácticas cuando la exploradora le pide ayuda para escoger dónde tender la emboscada. El 2 de octubre Archi ya ha llegado con sus robots para diseccionar al dragón. Las maniobras que el grupo consiguió aplicar en la batalla siguen pendientes de reconstrucción. [La búsqueda de terreno](rol_escrito/escenas/x-1553354971863588865.md) · [Archi y el dragón](rol_escrito/escenas/x-1555344675840204922.md).
+
+## El encargo de Eldrath para resistir al veneno del dragón
+
+De la expedición a la cueva envenenada, Eldrath se llevó un frasco para identificar el veneno de las pozas y buscar una forma de resistirlo. Al empezar el entrenamiento ya se lo ha confiado al alquimista. El 23 de septiembre informa al consejo del progreso de las pociones. Al día siguiente recoge el encargo de manos de Frogger, a quien había dejado el veneno y las plantas proporcionadas por Walulu. Queda por documentar su eficacia durante el encuentro con el dragón. La saliva del cuello largo que Walulu recibió en «Estampida» tenía su propio destino en el remedio que ella preparaba. [La cueva](capitulos/48.md) · [La muestra de Walulu](continuidad_52.md) · [El encargo de Eldrath](https://www.youtube.com/watch?v=U-Hk0phydCw&t=126s) · [Las pociones de Frogger](rol_escrito/escenas/x-1552612115121053770.md).
+
 ## Una alternativa a la resina
 
 Walulu había guardado bajo el altar la poca resina que Tortas consiguió del Gran Árbol. Cuando vuelve a ver a Naór le explica para qué la quería y le pide saliva de un cuello largo. En el estanque, Glob habla con el animal y obtiene su consentimiento. Walulu recibe la muestra en Iktan y considera que servirá. El remedio sigue pendiente de preparación y prueba. [La expedición de Tortas](capitulos/50.md) · [La entrega de los plasmoides](capitulos/52.md).

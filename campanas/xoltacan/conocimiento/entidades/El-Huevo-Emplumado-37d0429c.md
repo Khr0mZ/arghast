@@ -8,11 +8,11 @@ En el capítulo 49 se improvisa el rótulo Los Miaullidos y el director admite n
 
 Etiquetas agrupadas: El Huevo Emplumado; Los Miaullidos; Los Miaullidos de Angelique.
 
-Base para revisar equivalencia: [31-020](../capitulos/31.md), [31-022](../capitulos/31.md), [46-053](../capitulos/46.md), [46-057](../capitulos/46.md), [46-058](../capitulos/46.md), [46-059](../capitulos/46.md), [46-060](../capitulos/46.md), [46-066](../capitulos/46.md), [47-077](../capitulos/47.md), [47-079](../capitulos/47.md), [47-080](../capitulos/47.md), [47-081](../capitulos/47.md), [47-090](../capitulos/47.md), [48-005](../capitulos/48.md), [48-006](../capitulos/48.md), [48-007](../capitulos/48.md), [48-012](../capitulos/48.md), [48-013](../capitulos/48.md), [48-014](../capitulos/48.md), [48-015](../capitulos/48.md), [48-017](../capitulos/48.md), [49-008](../capitulos/49.md), [49-009](../capitulos/49.md), [49-010](../capitulos/49.md), [49-011](../capitulos/49.md), [49-012](../capitulos/49.md), [49-019](../capitulos/49.md), [50-005](../capitulos/50.md), [50-086](../capitulos/50.md), [50-090](../capitulos/50.md), [50-092](../capitulos/50.md), [50-093](../capitulos/50.md).
+Base para revisar equivalencia: [31-020](../capitulos/31.md), [31-022](../capitulos/31.md), [46-053](../capitulos/46.md), [46-057](../capitulos/46.md), [46-058](../capitulos/46.md), [46-059](../capitulos/46.md), [46-060](../capitulos/46.md), [46-066](../capitulos/46.md), [47-077](../capitulos/47.md), [47-079](../capitulos/47.md), [47-080](../capitulos/47.md), [47-081](../capitulos/47.md), [47-090](../capitulos/47.md), [48-005](../capitulos/48.md), [48-006](../capitulos/48.md), [48-007](../capitulos/48.md), [48-012](../capitulos/48.md), [48-013](../capitulos/48.md), [48-014](../capitulos/48.md), [48-015](../capitulos/48.md), [48-017](../capitulos/48.md), [49-008](../capitulos/49.md), [49-009](../capitulos/49.md), [49-010](../capitulos/49.md), [49-011](../capitulos/49.md), [49-012](../capitulos/49.md), [49-019](../capitulos/49.md), [50-005](../capitulos/50.md), [50-086](../capitulos/50.md), [50-090](../capitulos/50.md), [50-092](../capitulos/50.md), [50-093](../capitulos/50.md), [53-005](../capitulos/53.md), [53-006](../capitulos/53.md), [53-009](../capitulos/53.md), [53-012](../capitulos/53.md), [53-078](../capitulos/53.md), [53-079](../capitulos/53.md), [54-018](../capitulos/54.md), [54-019](../capitulos/54.md), [54-020](../capitulos/54.md), [54-077](../capitulos/54.md), [54-087](../capitulos/54.md), [54-088](../capitulos/54.md), [54-089](../capitulos/54.md).
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Descansar después del bosque
 
@@ -49,6 +49,18 @@ Fuentes: [49-008 · Los Miaullidos y su encargada tabaxi](../capitulos/49.md) ·
 Oghma lee este rótulo sobre la entrada al conocer a Tryel. Tras la expedición las dos vuelven al local. Mientras los clientes de aspecto pirata beben en otra mesa, Angelique corteja la recomendación de la supuesta emisaria y le reserva alojamiento.
 
 Fuentes: [50-005 · Oghma encuentra a una elfa en la puerta de la taberna](../capitulos/50.md) · 00:04:24.840 · [50-086 · Walulu recomienda la taberna de Angelique](../capitulos/50.md) · 02:15:45.719 · [50-090 · Tryel presenta a Oghma en Los Miaullidos de Angelique](../capitulos/50.md) · 02:19:59.040 · [50-092 · Una habitación reservada y vino por una futura presentación](../capitulos/50.md) · 02:22:05.000 · [50-093 · El sello de Oghma da apariencia oficial a los gastos](../capitulos/50.md) · 02:23:30.240.
+
+### De la ronda de Oghma a la vuelta de Tryel
+
+Angelique sigue dando pensión completa a Oghma. Desde la barra, la anciana invita a hablar a Tessa, que ha repartido sobre una mesa sus notas, sus libros y unos viales verdes. La búsqueda de Tryel comienza cuando Eldrath irrumpe en el local y se acerca a ellas. Al acabar la jornada, Tryel se sienta con Oghma a contarle cómo hizo las vallas. Desde la ventana, la anciana todavía alcanza a guiar a su eco para que acompañe a Tentacol.
+
+Fuentes: [53-005 · Oghma vive a pensión completa](../capitulos/53.md) · 00:03:41.159 · [53-006 · Una mesa llena de papeles y viales verdes](../capitulos/53.md) · 00:04:13.239 · [53-009 · El conde del que habla Oghma sigue ausente](../capitulos/53.md) · 00:09:48.000 · [53-010 · Desde la mañana sin noticias de Tryel](../capitulos/53.md) · 00:10:23.399 · [53-012 · Tessa recoge sus notas y sale con Eldrath](../capitulos/53.md) · 00:14:12.519 · [53-078 · Los viajeros toman caminos distintos en Iktan](../capitulos/53.md) · 02:10:35.679 · [53-079 · Un apoyo hasta el lago](../capitulos/53.md) · 02:11:40.760.
+
+### Los dos pedidos del goliat
+
+Antes del viaje, la tabernera sirve a Ilikar un chuletón y a Eldrath la fruta que acaba compartiendo con Tryel. Tras la cosecha, el goliat vuelve con la elfa y deja plata para que Angelique prepare dos tazas con los pétalos. Los clientes beben mientras, en la misma sala, Eleanor intenta apartar a Archi de Molly y el gnomo la encierra en su cofre.
+
+Fuentes: [54-018 · Archi insiste en invitar a Molly](../capitulos/54.md) · 00:21:56.720 · [54-019 · Un chuletón antes de salir](../capitulos/54.md) · 00:23:04.720 · [54-020 · Tryel come la fruta de su hermano](../capitulos/54.md) · 00:24:00.279 · [54-077 · Ilikar paga por dos infusiones](../capitulos/54.md) · 02:21:56.680 · [54-087 · Tryel e Ilikar beben los pétalos triturados](../capitulos/54.md) · 02:36:08.359 · [54-088 · Eleanor busca a Erandy en la taberna](../capitulos/54.md) · 02:37:45.359 · [54-089 · Archi encierra a Eleanor en un cofre de otro plano](../capitulos/54.md) · 02:39:08.840.
 
 ## Registros y evidencias
 
@@ -251,3 +263,139 @@ Tipo: `hecho_confirmado`.
 Oghma promete recomendar a Angelique y propone sellar los gastos. Saca el sello que llama del duque de Condemol y estampa varios papeles. Angelique admira el sello y sigue atendiendo a la visitante mientras impide que Tryel entre en la conversación.
 
 Conde y duque alternan en el diálogo y el subtítulo deforma el nombre. Sellar papeles no prueba un título, deuda exigible o pago posterior. El vídeo no describe un anillo ni una letra grabada.
+
+## [53-005 · Oghma vive a pensión completa](../capitulos/53.md) · 00:03:41.159
+
+Tipo: `declaracion_personaje`.
+
+Madame Oghma cuenta que disfruta de la pensión completa en la taberna, conoce a gente del pueblo y lleva una vida tranquila.
+
+La estancia continúa. Oghma no menciona una recomendación ya entregada al conde.
+
+## [53-006 · Una mesa llena de papeles y viales verdes](../capitulos/53.md) · 00:04:13.239
+
+Tipo: `hecho_confirmado`.
+
+Angelique sirve a Oghma en la barra. Cerca de ellas, una exploradora humana de trenza azul toma notas entre libros, papeles y viales de líquido verde. Oghma decide acercarse para que se tome una cerveza.
+
+El color del líquido es visible. No se identifica como una sustancia determinada.
+
+## [53-007 · Tesara se presenta a la recién llegada](../capitulos/53.md) · 00:06:20.280
+
+Tipo: `hecho_confirmado`.
+
+La exploradora, que había tomado a la anciana por la tabernera, se presenta como Tesara, Tessa para los amigos. Oghma le da su nombre y pide con un gesto dos copas a Angelique. Tessa dice que viene de Puerto de Espadas y que pasó varias semanas en la jungla antes de llegar allí.
+
+El lugar de origen y el tiempo de viaje proceden de la presentación de Tessa.
+
+## [53-008 · Una investigadora y una heroína de la savia](../capitulos/53.md) · 00:08:33.159
+
+Tipo: `declaracion_personaje`.
+
+Tessa se identifica como miembro de la defensa de Iktan y explica que busca información sobre la amenaza en la biblioteca del santuario de Walulu. Oghma se proclama heroína por la salida en busca de savia y Tessa se ofrece a pagar la ronda.
+
+Oghma se atribuye renombre; Tessa acaba de conocerla.
+
+## [53-009 · El conde del que habla Oghma sigue ausente](../capitulos/53.md) · 00:09:48.000
+
+Tipo: `declaracion_personaje`.
+
+Preguntada por su llegada, Oghma cuenta a Tessa que trabajaba para un conde, que se perdieron y se separaron, y que a ella la robaron. Asegura que ignora dónde está él.
+
+Es el relato con el que Oghma se presenta a Tessa. La escena no documenta el viaje del conde.
+
+## [53-010 · Desde la mañana sin noticias de Tryel](../capitulos/53.md) · 00:10:23.399
+
+Tipo: `hecho_confirmado`.
+
+Ya avanzada la tarde, Eldrath lleva horas sin ver a Tryel. Entra de golpe en la taberna y pregunta a Tessa por su hermana. Recuerda que en una desaparición anterior se marchó sola a la cueva del dragón.
+
+El recuerdo hace temer al elfo otro percance, pero aún ignora adónde ha ido Tryel.
+
+## [53-011 · Oghma se ofrece a ayudar a su nueva amiga](../capitulos/53.md) · 00:12:33.800
+
+Tipo: `declaracion_personaje`.
+
+Oghma le dice a Eldrath que dejaron a su hermana sana y salva y que le enseñaron a disfrazarse. Se ofrece a buscarla, llama a Tryel su nueva mejor amiga y presenta a Tessa como la segunda.
+
+Eldrath discute la utilidad de un disfraz contra los dragones. La amistad es tal como la formula Oghma.
+
+## [53-012 · Tessa recoge sus notas y sale con Eldrath](../capitulos/53.md) · 00:14:12.519
+
+Tipo: `hecho_confirmado`.
+
+Al preguntar por la conexión entre los hermanos, Eldrath explica que no está enlazado de continuo con Tryel. Tessa le recuerda que sus papeles les han permitido averiguar cosas del dragón. Al fin recoge las notas, deja dos cobres y sale con Oghma y el elfo.
+
+La capacidad que menciona Eldrath no funciona aquí como localizador.
+
+## [53-078 · Los viajeros toman caminos distintos en Iktan](../capitulos/53.md) · 02:10:35.679
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lleva a Tesara al templo de Walulu. Tryel invita a beber a Oghma. Cuando se plantea la posibilidad de cobrar una recompensa, la organizadora contesta que ha preparado ella el ejercicio y que su recompensa es aprender. Entra hablando en la taberna.
+
+No se entrega una recompensa material por el entrenamiento.
+
+## [53-079 · Un apoyo hasta el lago](../capitulos/53.md) · 02:11:40.760
+
+Tipo: `hecho_confirmado`.
+
+Tentacol se dirige al lago y Oghma envía a su eco para que le sirva de apoyo. Ella se queda cerca de la ventana, mirándolo, mientras Tryel se sienta a explicarle cómo montó las vallas. El eco ayuda a Tentacol a entrar en el agua.
+
+El eco acompaña físicamente a Tentacol mientras Oghma permanece junto a la ventana.
+
+## [54-018 · Archi insiste en invitar a Molly](../capitulos/54.md) · 00:21:56.720
+
+Tipo: `hecho_confirmado`.
+
+Molly se encuentra en la barra con la tripulación del Zampaolas cerca. El gnomo de patas mecánicas se acerca por el taburete para ofrecerle otra bebida y la invitación le resulta molesta.
+
+Los tripulantes de la esquina no reciben nombres individuales.
+
+## [54-019 · Un chuletón antes de salir](../capitulos/54.md) · 00:23:04.720
+
+Tipo: `hecho_confirmado`.
+
+Ilikar junta dos taburetes y pide comida y cerveza para afrontar el viaje. Eldrath pide fruta y la tabernera les sirve.
+
+La discusión sobre la comida continuará en el camino.
+
+## [54-020 · Tryel come la fruta de su hermano](../capitulos/54.md) · 00:24:00.279
+
+Tipo: `hecho_confirmado`.
+
+Mientras Ilikar advierte a Eldrath que la fruta podría hacerlo brillar otra vez, Tryel se la lleva y la come. El director le concede resistencia a un tipo de daño aleatorio.
+
+El tipo de daño no se especifica.
+
+## [54-077 · Ilikar paga por dos infusiones](../capitulos/54.md) · 02:21:56.680
+
+Tipo: `hecho_confirmado`.
+
+Tryel e Ilikar acuden a la taberna con parte de las plantas. La elfa vacía los bolsillos para mostrar que no tiene dinero. Ilikar paga en plata. Angelique recibe las hojas, acepta preparar la infusión y va a calentar agua.
+
+
+
+## [54-087 · Tryel e Ilikar beben los pétalos triturados](../capitulos/54.md) · 02:36:08.359
+
+Tipo: `hecho_confirmado`.
+
+Angelique sirve agua caliente con pétalos triturados y cuenta que ha bailado mientras los preparaba. Tryel e Ilikar levantan sus tazas y beben de un trago.
+
+No se narra todavía qué efecto tiene beber la infusión. El hombre que Angelique echa de menos solo se describe como alguien que echa chispas.
+
+## [54-088 · Eleanor busca a Erandy en la taberna](../capitulos/54.md) · 02:37:45.359
+
+Tipo: `hecho_confirmado`.
+
+En busca de Erandy, Eleanor se encuentra a Ilikar y Tryel bebiendo. Ve al gnomo de patas mecánicas que trata de cortejar a Molly. Ella aparta a Archi, que le insiste con bebida y flores e intenta llevarse un cabello.
+
+Eleanor no encuentra allí a Erandy. El intento de tomar un pelo no confirma que lo consiga.
+
+## [54-089 · Archi encierra a Eleanor en un cofre de otro plano](../capitulos/54.md) · 02:39:08.840
+
+Tipo: `hecho_confirmado`.
+
+Eleanor intenta sujetar a Archi para que deje respirar a Molly. Él le pide que se marche. Después de que lo llame enano, hace aparecer un gran cofre mágico que se traga a la paladina y desaparece a otro plano. Archi continúa su cortejo.
+
+Alguien promete sacarla después, pero el capítulo termina con Eleanor dentro. El intercambio de la mesa sobre otra campaña no atribuye allí la escena.

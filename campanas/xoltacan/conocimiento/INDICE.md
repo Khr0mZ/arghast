@@ -58,3 +58,5 @@ Las fichas reúnen acontecimientos seleccionados y citados. La tabla distingue d
 | 50 | [Abastecimiento](capitulos/50.md) | disponible | revisado | [texto](../derivados/50/lectura.md) |
 | 51 | [Buscando el Ojo](capitulos/51.md) | disponible | revisado | [texto](../derivados/51/lectura.md) |
 | 52 | [Estampida](capitulos/52.md) | disponible | revisado | [texto](../derivados/52/lectura.md) |
+| 53 | [Entrenamiento contra Dragones](capitulos/53.md) | disponible | revisado | [texto](../derivados/53/lectura.md) |
+| 54 | [Antivenenos](capitulos/54.md) | disponible | revisado | [texto](../derivados/54/lectura.md) |

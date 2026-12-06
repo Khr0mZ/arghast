@@ -5,13 +5,13 @@
   "fuentes": "config/fuentes_anuncios_discord.json",
   "criterio": "Se cruzan campaña, número y título, con variantes editoriales explícitas. Nunca se emparejan por proximidad de fechas.",
   "resumen": {
-    "capitulos": 52,
+    "capitulos": 54,
     "twitch": {
-      "documentada": 48,
+      "documentada": 50,
       "asumida": 4
     },
     "youtube": {
-      "publicacion_documentada": 31,
+      "publicacion_documentada": 33,
       "solo_aviso": 21
     }
   },
@@ -1363,6 +1363,58 @@
         "archivo_metadatos": "campanas/xoltacan/fuentes/52 - h4sPK8U_1fM.info.json",
         "sha256_metadatos": "3e8ff88a0157c12fd0c6d859149dfcc723964e636bb06e365c81edff4c42b731",
         "publicacion_reportada_utc": "2026-11-29T10:00:11+00:00"
+      }
+    },
+    "53": {
+      "video_id": "U-Hk0phydCw",
+      "twitch": {
+        "estado": "documentada",
+        "fecha": "2026-08-14",
+        "fuentes": [
+          "1537882794368180227"
+        ],
+        "criterio": "campana_numero_y_titulo",
+        "nota": "La tarjeta conservada identifica campaña, capítulo y título; no fija el comienzo exacto del rol.",
+        "variantes": null,
+        "fechas_candidatas": [
+          "2026-08-14"
+        ]
+      },
+      "youtube": {
+        "estado": "publicacion_documentada",
+        "fecha": "2026-12-06",
+        "fecha_aviso": null,
+        "fuentes": [],
+        "origen_fecha": "metadatos_youtube",
+        "archivo_metadatos": "campanas/xoltacan/fuentes/53 - U-Hk0phydCw.info.json",
+        "sha256_metadatos": "d0d6675846bf07535ffe9bfd32b9862196647ab920c5e05af85ff24fa763a8d3",
+        "publicacion_reportada_utc": "2026-12-06T10:00:35+00:00"
+      }
+    },
+    "54": {
+      "video_id": "tkx1X57ZvK0",
+      "twitch": {
+        "estado": "documentada",
+        "fecha": "2026-08-20",
+        "fuentes": [
+          "1540061401966575799"
+        ],
+        "criterio": "campana_numero_y_titulo",
+        "nota": "El rótulo del vídeo y la tarjeta del directo dicen Antivenenos. YouTube añade una segunda s en el título de publicación.",
+        "variantes": null,
+        "fechas_candidatas": [
+          "2026-08-20"
+        ]
+      },
+      "youtube": {
+        "estado": "publicacion_documentada",
+        "fecha": "2026-12-06",
+        "fecha_aviso": null,
+        "fuentes": [],
+        "origen_fecha": "metadatos_youtube",
+        "archivo_metadatos": "campanas/xoltacan/fuentes/54 - tkx1X57ZvK0.info.json",
+        "sha256_metadatos": "359327cf97af5bf7e29ccbd38eef17c53b2d3ad493c80b99e6a3eede4a15156f",
+        "publicacion_reportada_utc": "2026-12-06T11:00:18+00:00"
       }
     }
   },

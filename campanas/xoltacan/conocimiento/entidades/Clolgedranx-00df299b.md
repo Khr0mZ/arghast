@@ -8,11 +8,11 @@ Grafía confirmada por el usuario. La voz reconocida por Tesara y la explicació
 
 Etiquetas agrupadas: Clodidrax / Clotis (dragón del bosque, grafía provisional); Clodidrax; Clolgedranx; Clodidax; Dragón verde del bosque de Iktan; Serpiente del Bosque.
 
-Base para revisar equivalencia: [39-016](../capitulos/39.md), [47-002](../capitulos/47.md), [47-024](../capitulos/47.md), [47-038](../capitulos/47.md), [47-042](../capitulos/47.md), [47-048](../capitulos/47.md), [47-049](../capitulos/47.md), [47-050](../capitulos/47.md), [47-051](../capitulos/47.md), [47-052](../capitulos/47.md), [47-056](../capitulos/47.md), [47-058](../capitulos/47.md), [47-060](../capitulos/47.md), [47-064](../capitulos/47.md), [47-065](../capitulos/47.md), [47-067](../capitulos/47.md), [47-068](../capitulos/47.md), [47-069](../capitulos/47.md), [47-070](../capitulos/47.md), [47-071](../capitulos/47.md), [47-072](../capitulos/47.md), [47-073](../capitulos/47.md), [47-074](../capitulos/47.md), [47-075](../capitulos/47.md), [47-082](../capitulos/47.md), [47-083](../capitulos/47.md), [47-084](../capitulos/47.md), [31-015](../capitulos/31.md), [40-002](../capitulos/40.md), [40-030](../capitulos/40.md), [40-032](../capitulos/40.md), [48-008](../capitulos/48.md), [48-009](../capitulos/48.md), [48-010](../capitulos/48.md), [48-011](../capitulos/48.md), [48-012](../capitulos/48.md), [48-013](../capitulos/48.md), [48-014](../capitulos/48.md), [48-015](../capitulos/48.md), [48-036](../capitulos/48.md), [48-040](../capitulos/48.md), [48-041](../capitulos/48.md), [48-042](../capitulos/48.md), [48-044](../capitulos/48.md), [48-092](../capitulos/48.md), [48-117](../capitulos/48.md), [48-119](../capitulos/48.md), [48-123](../capitulos/48.md), [48-124](../capitulos/48.md), [48-125](../capitulos/48.md), [48-126](../capitulos/48.md), [50-020](../capitulos/50.md), [50-021](../capitulos/50.md), [50-078](../capitulos/50.md), [50-079](../capitulos/50.md), [50-082](../capitulos/50.md), [50-089](../capitulos/50.md).
+Base para revisar equivalencia: [39-016](../capitulos/39.md), [47-002](../capitulos/47.md), [47-024](../capitulos/47.md), [47-038](../capitulos/47.md), [47-042](../capitulos/47.md), [47-048](../capitulos/47.md), [47-049](../capitulos/47.md), [47-050](../capitulos/47.md), [47-051](../capitulos/47.md), [47-052](../capitulos/47.md), [47-056](../capitulos/47.md), [47-058](../capitulos/47.md), [47-060](../capitulos/47.md), [47-064](../capitulos/47.md), [47-065](../capitulos/47.md), [47-067](../capitulos/47.md), [47-068](../capitulos/47.md), [47-069](../capitulos/47.md), [47-070](../capitulos/47.md), [47-071](../capitulos/47.md), [47-072](../capitulos/47.md), [47-073](../capitulos/47.md), [47-074](../capitulos/47.md), [47-075](../capitulos/47.md), [47-082](../capitulos/47.md), [47-083](../capitulos/47.md), [47-084](../capitulos/47.md), [31-015](../capitulos/31.md), [40-002](../capitulos/40.md), [40-030](../capitulos/40.md), [40-032](../capitulos/40.md), [48-008](../capitulos/48.md), [48-009](../capitulos/48.md), [48-010](../capitulos/48.md), [48-011](../capitulos/48.md), [48-012](../capitulos/48.md), [48-013](../capitulos/48.md), [48-014](../capitulos/48.md), [48-015](../capitulos/48.md), [48-036](../capitulos/48.md), [48-040](../capitulos/48.md), [48-041](../capitulos/48.md), [48-042](../capitulos/48.md), [48-044](../capitulos/48.md), [48-092](../capitulos/48.md), [48-117](../capitulos/48.md), [48-119](../capitulos/48.md), [48-123](../capitulos/48.md), [48-124](../capitulos/48.md), [48-125](../capitulos/48.md), [48-126](../capitulos/48.md), [50-020](../capitulos/50.md), [50-021](../capitulos/50.md), [50-078](../capitulos/50.md), [50-079](../capitulos/50.md), [50-082](../capitulos/50.md), [50-089](../capitulos/50.md), [53-002](../capitulos/53.md), [53-003](../capitulos/53.md), [53-004](../capitulos/53.md), [53-019](../capitulos/53.md), [53-048](../capitulos/53.md), [53-080](../capitulos/53.md), [54-011](../capitulos/54.md), [54-013](../capitulos/54.md), [54-076](../capitulos/54.md), [54-080](../capitulos/54.md), [54-086](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Un trato en el bosque
 
@@ -79,6 +79,18 @@ Fuentes: [48-013 · El grupo dispone de seis días para responder al ultimátum]
 Tesara busca en el tesoro y en el esqueleto una pista sobre el dragón, sin encontrar marcas que prueben su método de control. Naór y después Tesara detectan una magia antigua que desaparece en toda la cámara. El director orienta a la mesa relacionando el fenómeno con la magia que desprenden los dragones y la ausencia del ocupante, sin mostrar a Clolgedranx. Eldrath y Tesara deciden recoger veneno de las pozas para intentar elaborar futuras pociones contra él; no lo localizan, interrogan o derrotan, y la eficacia de esa preparación queda pendiente.
 
 Fuentes: [48-092 · Tesara busca pistas entre un botín corroído](../capitulos/48.md) · 02:22:53.280 · [48-117 · Tesara no encuentra marcas en la serpiente derrotada](../capitulos/48.md) · 03:05:05.319 · [48-119 · Naór percibe una magia antigua que se apaga](../capitulos/48.md) · 03:07:19.800 · [48-123 · Tesara detecta el mismo rastro en toda la cámara](../capitulos/48.md) · 03:11:50.560 · [48-124 · El director separa el rastro mágico de las pozas](../capitulos/48.md) · 03:14:10.600 · [48-125 · Eldrath llena su cantimplora de veneno](../capitulos/48.md) · 03:18:45.600 · [48-126 · Tesara recoge una segunda muestra de las pozas](../capitulos/48.md) · 03:19:49.239.
+
+### Un enemigo al que aún no saben combatir
+
+A Tentacol le cuesta concederle tanto poder a un dragón que necesita ayuda para entrar en Iktan. Eldrath y Tessa se preparan por otros medios. El primero deja una muestra de veneno al alquimista y la segunda consulta a Walulu. Tryel decide que también tendrán que aprender a pelear sin ver al adversario y a proteger a los suyos cuando vuele sobre ellos. Los depredadores que interrumpen la jornada son dos wyverns. El gran dragón verde sigue al acecho cuando los heridos vuelven a la ciudad.
+
+Fuentes: [53-002 · Tentacol sopesa el poder del dragón](../capitulos/53.md) · 00:01:03.760 · [53-003 · La muestra de la cueva llega al alquimista](../capitulos/53.md) · 00:02:06.840 · [53-004 · Tessa abastece a las guardias y estudia con Walulu](../capitulos/53.md) · 00:02:45.720 · [53-019 · Un ring en la linde de Iktan](../capitulos/53.md) · 00:28:50.640 · [53-048 · La prueba de perder al dragón de vista](../capitulos/53.md) · 01:19:20.159 · [53-080 · Walulu examina las heridas del aguijón](../capitulos/53.md) · 02:13:06.079.
+
+### La expedición a las flores y la defensa de Iktan
+
+La amenaza de Clolgedranx reúne a los viajeros aunque el dragón no aparezca en las ruinas. Ilikar quiere consultarle a Glob lo que sabe sobre los dragones. Eldrath explica por qué buscó veneno en la guarida y propone destinar parte de las flores al mismo esfuerzo. Zelatros se ofrece a colaborar y Eleanor brinda su escudo para la primera línea.
+
+Fuentes: [54-011 · El veneno de la guarida y la defensa contra el dragón](../capitulos/54.md) · 00:13:22.199 · [54-013 · Walulu trata a Tesara con magia feérica](../capitulos/54.md) · 00:16:25.959 · [54-076 · Eldrath pide flores para Walulu y para las pociones](../capitulos/54.md) · 02:19:54.000 · [54-080 · Un escudo y un herborista para enfrentar al dragón](../capitulos/54.md) · 02:25:46.920.
 
 ## Registros y evidencias
 
@@ -817,3 +829,115 @@ Tipo: `declaracion_personaje`.
 Tortas pregunta si el estado del árbol anuncia otro enemigo además del dragón y de los yuan-ti. Walulu baja la cabeza y admite que no lo sabe. Tortas se pone a su disposición desde su roca. Walulu espera que la paz le permita prescindir de esa ayuda, pero teme que los acontecimientos indiquen lo contrario.
 
 La duda de Walulu no convierte las tres amenazas en aliadas ni demuestra que haya una tercera.
+
+## [53-002 · Tentacol sopesa el poder del dragón](../capitulos/53.md) · 00:01:03.760
+
+Tipo: `declaracion_personaje`.
+
+Tentacol cuenta que ha estado maquinando con Chopito cómo ganar poder en Iktan y derrotar al dragón. Que la criatura necesite ayuda para entrar en la ciudad le hace dudar del poder que presume tener.
+
+Es la conclusión de Tentacol sobre su adversario.
+
+## [53-003 · La muestra de la cueva llega al alquimista](../capitulos/53.md) · 00:02:06.840
+
+Tipo: `declaracion_personaje`.
+
+Eldrath ha dejado al alquimista su propio frasco de la expedición a la cueva. Le ha pedido que investigue el contenido para elaborar pociones contra ese veneno concreto, y mientras espera piensa en cómo prepararse contra el dragón.
+
+Eldrath da cuenta del encargo. El alquimista aún está investigando.
+
+## [53-004 · Tessa abastece a las guardias y estudia con Walulu](../capitulos/53.md) · 00:02:45.720
+
+Tipo: `declaracion_personaje`.
+
+Tessa dice que ha ayudado a los voluntarios ocupados en los muros y llevado provisiones a soldados y guardias de ronda. En el tiempo libre sigue reuniéndose con Walulu para buscar pistas contra el dragón.
+
+No detalla ningún hallazgo nuevo en esas reuniones.
+
+## [53-010 · Desde la mañana sin noticias de Tryel](../capitulos/53.md) · 00:10:23.399
+
+Tipo: `hecho_confirmado`.
+
+Ya avanzada la tarde, Eldrath lleva horas sin ver a Tryel. Entra de golpe en la taberna y pregunta a Tessa por su hermana. Recuerda que en una desaparición anterior se marchó sola a la cueva del dragón.
+
+El recuerdo hace temer al elfo otro percance, pero aún ignora adónde ha ido Tryel.
+
+## [53-012 · Tessa recoge sus notas y sale con Eldrath](../capitulos/53.md) · 00:14:12.519
+
+Tipo: `hecho_confirmado`.
+
+Al preguntar por la conexión entre los hermanos, Eldrath explica que no está enlazado de continuo con Tryel. Tessa le recuerda que sus papeles les han permitido averiguar cosas del dragón. Al fin recoge las notas, deja dos cobres y sale con Oghma y el elfo.
+
+La capacidad que menciona Eldrath no funciona aquí como localizador.
+
+## [53-019 · Un ring en la linde de Iktan](../capitulos/53.md) · 00:28:50.640
+
+Tipo: `hecho_confirmado`.
+
+Dentro de los límites de Iktan, Tryel lleva al grupo ante unas empalizadas rudimentarias que cercan un campo. Hay un tope de cajas y barriles en un extremo. La elfa dice que ella y Chopito lo han preparado para enseñarles a luchar contra los dragones.
+
+El grupo va a ensayar en el ring; no se ha acordado atraer allí al dragón.
+
+## [53-048 · La prueba de perder al dragón de vista](../capitulos/53.md) · 01:19:20.159
+
+Tipo: `declaracion_personaje`.
+
+Tryel les cubre los ojos y los conduce de la mano. Explica que un dragón en vuelo puede hallarse fuera de su campo visual. Chopito recuerda a un dragón oloroso que los observaba cuando ellos no podían verlo y afirma que no podía entrar en la ciudad.
+
+El recuerdo es de Chopito. Su comentario no demuestra cómo opera la protección de la ciudad ni muestra al dragón en esta prueba.
+
+## [53-080 · Walulu examina las heridas del aguijón](../capitulos/53.md) · 02:13:06.079
+
+Tipo: `hecho_confirmado`.
+
+Ya en el templo con Eldrath, Tesara se encoge, tiembla y sigue sangrando un poco. Le arden el pecho y el costado. Walulu la ayuda a sentarse y examina las heridas donde el aguijón ha introducido veneno. Con los heridos bajo techo acaba el entrenamiento; el enfrentamiento con el gran dragón verde continúa por delante.
+
+El vídeo termina durante el examen. El tratamiento posterior se cuenta en el rol escrito.
+
+## [54-011 · El veneno de la guarida y la defensa contra el dragón](../capitulos/54.md) · 00:13:22.199
+
+Tipo: `declaracion_personaje`.
+
+Ilikar busca a Glob porque quiere saber más de dragones. Eldrath le cuenta que la expedición a la cueva abandonada obtuvo veneno con el propósito de preparar pociones contra él. En la conversación recuerdan a Tesara, la leona y Coyote.
+
+La conversación actualiza a Ilikar sobre una expedición en la que no estuvo.
+
+## [54-013 · Walulu trata a Tesara con magia feérica](../capitulos/54.md) · 00:16:25.959
+
+Tipo: `declaracion_personaje`.
+
+Eldrath pregunta por Tesara y recuerda las raíces. Walulu le explica que intenta estabilizar el veneno con magia feérica. Necesita pétalos de una flor y cree que podrían venir bien también para las pociones contra el dragón.
+
+Es una propuesta terapéutica. Se distinguen el envenenamiento por los wyverns y el preparado contra el dragón.
+
+## [54-076 · Eldrath pide flores para Walulu y para las pociones](../capitulos/54.md) · 02:19:54.000
+
+Tipo: `declaracion_personaje`.
+
+El grupo regresa a Iktan. Eldrath pide parte de las flores a quienes las han recogido y propone destinar la mitad a las pociones contra el dragón y la otra mitad a Walulu.
+
+La mitad es el reparto que propone, no una cantidad contada o entregada en ese momento.
+
+## [54-079 · Walulu explica para qué quiere las flores](../capitulos/54.md) · 02:25:04.640
+
+Tipo: `declaracion_personaje`.
+
+Según Walulu, las flores se han alimentado de cuerpos y del estanque, y parecen servir para neutralizar ciertos venenos. Quiere probarlas para ayudar a Tesara y también emplearlas en las pociones destinadas al dragón.
+
+Se documenta la intención de Walulu. Aquí nadie bebe una poción de resistencia ni se administra delante de los viajeros un preparado a Tesara.
+
+## [54-080 · Un escudo y un herborista para enfrentar al dragón](../capitulos/54.md) · 02:25:46.920
+
+Tipo: `declaracion_personaje`.
+
+Eldrath cuenta que el dragón verde ha atacado a viajeros en el exterior y que se están preparando para matarlo. Zelatros se ofrece a ayudar y Eleanor brinda su escudo. Eldrath la querría en primera línea y dice a Walulu que el druida conoce las plantas.
+
+La invitación y el ofrecimiento no establecen que los dos participen después en la batalla.
+
+## [54-086 · Primero tendrá que clasificar las plantas](../capitulos/54.md) · 02:35:04.399
+
+Tipo: `hecho_confirmado`.
+
+Froger encarga a Zelatros clasificar las plantas del mostrador y condiciona su colaboración en las pociones al resultado. Se menciona el doble propósito de combatir al dragón y ayudar a los envenenados. El druida empieza el examen con ejemplares en su mayoría familiares.
+
+No llega a mostrarse el veredicto del alquimista.

@@ -8,11 +8,11 @@ Tesa es la abreviatura de la historiadora Tesara Queen.
 
 Etiquetas agrupadas: Tesara Queen / Tesa (historiadora humana); Tesa; Tessa; Tessara Quinn.
 
-Base para revisar equivalencia: [31-004](../capitulos/31.md), [31-005](../capitulos/31.md), [47-002](../capitulos/47.md), [47-004](../capitulos/47.md), [47-005](../capitulos/47.md), [47-006](../capitulos/47.md), [47-008](../capitulos/47.md), [47-010](../capitulos/47.md), [47-013](../capitulos/47.md), [47-014](../capitulos/47.md), [47-017](../capitulos/47.md), [47-020](../capitulos/47.md), [47-024](../capitulos/47.md), [47-026](../capitulos/47.md), [47-027](../capitulos/47.md), [47-035](../capitulos/47.md), [47-041](../capitulos/47.md), [47-046](../capitulos/47.md), [47-038](../capitulos/47.md), [47-050](../capitulos/47.md), [47-051](../capitulos/47.md), [47-052](../capitulos/47.md), [47-056](../capitulos/47.md), [47-060](../capitulos/47.md), [47-058](../capitulos/47.md), [47-059](../capitulos/47.md), [47-061](../capitulos/47.md), [47-064](../capitulos/47.md), [47-065](../capitulos/47.md), [47-066](../capitulos/47.md), [47-067](../capitulos/47.md), [47-073](../capitulos/47.md), [47-074](../capitulos/47.md), [47-076](../capitulos/47.md), [47-077](../capitulos/47.md), [47-080](../capitulos/47.md), [47-081](../capitulos/47.md), [47-085](../capitulos/47.md), [47-087](../capitulos/47.md), [47-088](../capitulos/47.md), [48-003](../capitulos/48.md), [48-005](../capitulos/48.md), [48-007](../capitulos/48.md), [48-008](../capitulos/48.md), [48-009](../capitulos/48.md), [48-010](../capitulos/48.md), [48-011](../capitulos/48.md), [48-012](../capitulos/48.md), [48-013](../capitulos/48.md), [48-015](../capitulos/48.md), [48-022](../capitulos/48.md), [48-023](../capitulos/48.md), [48-026](../capitulos/48.md), [48-027](../capitulos/48.md), [48-032](../capitulos/48.md), [48-034](../capitulos/48.md), [48-036](../capitulos/48.md), [48-037](../capitulos/48.md), [48-038](../capitulos/48.md), [48-039](../capitulos/48.md), [48-040](../capitulos/48.md), [48-042](../capitulos/48.md), [48-045](../capitulos/48.md), [48-046](../capitulos/48.md), [48-047](../capitulos/48.md), [48-048](../capitulos/48.md), [48-052](../capitulos/48.md), [48-054](../capitulos/48.md), [48-057](../capitulos/48.md), [48-058](../capitulos/48.md), [48-061](../capitulos/48.md), [48-065](../capitulos/48.md), [48-067](../capitulos/48.md), [48-073](../capitulos/48.md), [48-079](../capitulos/48.md), [48-080](../capitulos/48.md), [48-082](../capitulos/48.md), [48-084](../capitulos/48.md), [48-085](../capitulos/48.md), [48-088](../capitulos/48.md), [48-090](../capitulos/48.md), [48-092](../capitulos/48.md), [48-097](../capitulos/48.md), [48-105](../capitulos/48.md), [48-106](../capitulos/48.md), [48-111](../capitulos/48.md), [48-112](../capitulos/48.md), [48-113](../capitulos/48.md), [48-117](../capitulos/48.md), [48-122](../capitulos/48.md), [48-123](../capitulos/48.md), [48-126](../capitulos/48.md), [48-128](../capitulos/48.md), [50-020](../capitulos/50.md).
+Base para revisar equivalencia: [31-004](../capitulos/31.md), [31-005](../capitulos/31.md), [47-002](../capitulos/47.md), [47-004](../capitulos/47.md), [47-005](../capitulos/47.md), [47-006](../capitulos/47.md), [47-008](../capitulos/47.md), [47-010](../capitulos/47.md), [47-013](../capitulos/47.md), [47-014](../capitulos/47.md), [47-017](../capitulos/47.md), [47-020](../capitulos/47.md), [47-024](../capitulos/47.md), [47-026](../capitulos/47.md), [47-027](../capitulos/47.md), [47-035](../capitulos/47.md), [47-041](../capitulos/47.md), [47-046](../capitulos/47.md), [47-038](../capitulos/47.md), [47-050](../capitulos/47.md), [47-051](../capitulos/47.md), [47-052](../capitulos/47.md), [47-056](../capitulos/47.md), [47-060](../capitulos/47.md), [47-058](../capitulos/47.md), [47-059](../capitulos/47.md), [47-061](../capitulos/47.md), [47-064](../capitulos/47.md), [47-065](../capitulos/47.md), [47-066](../capitulos/47.md), [47-067](../capitulos/47.md), [47-073](../capitulos/47.md), [47-074](../capitulos/47.md), [47-076](../capitulos/47.md), [47-077](../capitulos/47.md), [47-080](../capitulos/47.md), [47-081](../capitulos/47.md), [47-085](../capitulos/47.md), [47-087](../capitulos/47.md), [47-088](../capitulos/47.md), [48-003](../capitulos/48.md), [48-005](../capitulos/48.md), [48-007](../capitulos/48.md), [48-008](../capitulos/48.md), [48-009](../capitulos/48.md), [48-010](../capitulos/48.md), [48-011](../capitulos/48.md), [48-012](../capitulos/48.md), [48-013](../capitulos/48.md), [48-015](../capitulos/48.md), [48-022](../capitulos/48.md), [48-023](../capitulos/48.md), [48-026](../capitulos/48.md), [48-027](../capitulos/48.md), [48-032](../capitulos/48.md), [48-034](../capitulos/48.md), [48-036](../capitulos/48.md), [48-037](../capitulos/48.md), [48-038](../capitulos/48.md), [48-039](../capitulos/48.md), [48-040](../capitulos/48.md), [48-042](../capitulos/48.md), [48-045](../capitulos/48.md), [48-046](../capitulos/48.md), [48-047](../capitulos/48.md), [48-048](../capitulos/48.md), [48-052](../capitulos/48.md), [48-054](../capitulos/48.md), [48-057](../capitulos/48.md), [48-058](../capitulos/48.md), [48-061](../capitulos/48.md), [48-065](../capitulos/48.md), [48-067](../capitulos/48.md), [48-073](../capitulos/48.md), [48-079](../capitulos/48.md), [48-080](../capitulos/48.md), [48-082](../capitulos/48.md), [48-084](../capitulos/48.md), [48-085](../capitulos/48.md), [48-088](../capitulos/48.md), [48-090](../capitulos/48.md), [48-092](../capitulos/48.md), [48-097](../capitulos/48.md), [48-105](../capitulos/48.md), [48-106](../capitulos/48.md), [48-111](../capitulos/48.md), [48-112](../capitulos/48.md), [48-113](../capitulos/48.md), [48-117](../capitulos/48.md), [48-122](../capitulos/48.md), [48-123](../capitulos/48.md), [48-126](../capitulos/48.md), [48-128](../capitulos/48.md), [50-020](../capitulos/50.md), [53-004](../capitulos/53.md), [53-009](../capitulos/53.md), [53-023](../capitulos/53.md), [53-060](../capitulos/53.md), [53-067](../capitulos/53.md), [53-080](../capitulos/53.md), [54-002](../capitulos/54.md), [54-013](../capitulos/54.md), [54-078](../capitulos/54.md), [54-079](../capitulos/54.md), [54-081](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Una historiadora que quiere conocer la isla
 
@@ -103,6 +103,24 @@ Fuentes: [48-088 · Tesara exige no pisar raíces ni huesos](../capitulos/48.md)
 Trata de dividir la atención de la serpiente junto a Tryel, resulta envenenada y después cruza una poza balanceándose del látigo. El disparo que hace colgada derriba al enemigo, aunque todavía necesita el remate de Naór. Al terminar investiga el esqueleto y la cámara sin hallar marcas o inscripciones. Confirma una magia tenue que se apaga por toda la sala, y recoge veneno de una poza al aceptar la idea de preparar futuras pociones contra el dragón. Sale debilitada con los demás.
 
 Fuentes: [48-105 · Tesara flanquea para intentar liberar a Naór](../capitulos/48.md) · 02:44:14.880 · [48-106 · Tesara y Tryel quedan envenenadas](../capitulos/48.md) · 02:47:38.359 · [48-111 · Tesara cruza una poza colgada del látigo](../capitulos/48.md) · 02:54:25.279 · [48-112 · El disparo derriba a la serpiente, pero resiste](../capitulos/48.md) · 02:56:49.040 · [48-113 · Naór remata a la serpiente y disimula el golpe](../capitulos/48.md) · 02:58:36.560 · [48-117 · Tesara no encuentra marcas en la serpiente derrotada](../capitulos/48.md) · 03:05:05.319 · [48-122 · La sala no contiene las inscripciones que buscan](../capitulos/48.md) · 03:10:26.080 · [48-123 · Tesara detecta el mismo rastro en toda la cámara](../capitulos/48.md) · 03:11:50.560 · [48-126 · Tesara recoge una segunda muestra de las pozas](../capitulos/48.md) · 03:19:49.239 · [48-128 · Los compañeros abandonan la cueva heridos](../capitulos/48.md) · 03:21:47.680.
+
+### De la muralla a las mesas de Angelique
+
+Tessa lleva provisiones a los guardias, ayuda a reforzar la muralla y vuelve a los libros de Walulu en busca de algo que sirva contra el dragón. En la taberna levanta la vista de sus papeles para conocer a Oghma. Le paga la ronda y escucha su explicación sobre el conde del que dice haberse separado. Cuando Eldrath irrumpe en busca de Tryel, Tessa defiende el valor de sus apuntes, los recoge y se une a la búsqueda.
+
+Fuentes: [53-004 · Tessa abastece a las guardias y estudia con Walulu](../capitulos/53.md) · 00:02:45.720 · [53-006 · Una mesa llena de papeles y viales verdes](../capitulos/53.md) · 00:04:13.239 · [53-007 · Tesara se presenta a la recién llegada](../capitulos/53.md) · 00:06:20.280 · [53-008 · Una investigadora y una heroína de la savia](../capitulos/53.md) · 00:08:33.159 · [53-009 · El conde del que habla Oghma sigue ausente](../capitulos/53.md) · 00:09:48.000 · [53-010 · Desde la mañana sin noticias de Tryel](../capitulos/53.md) · 00:10:23.399 · [53-012 · Tessa recoge sus notas y sale con Eldrath](../capitulos/53.md) · 00:14:12.519.
+
+### El golpe que recibe por Oghma
+
+En los ejercicios, Tessa intenta sacar a Oghma del alcance de la tinta y acaba tendiendo una cuerda para reunir a quienes avanzan a ciegas. Ante los wyverns vuelve a ponerse junto a la anciana. Esta vez recibe el aguijonazo por ella. Consigue golpear con el látigo a la bestia mientras retrocede, pero el siguiente golpe le atraviesa el pecho. Recobra el sentido al oír a Tryel y Oghma le da una poción. Todavía le arden las heridas cuando Eldrath la sostiene hasta el templo y Walulu la ayuda a sentarse.
+
+Fuentes: [53-023 · Un dracónido en el lugar de Oghma](../capitulos/53.md) · 00:37:54.240 · [53-025 · La última descarga cae como lluvia](../capitulos/53.md) · 00:40:43.880 · [53-052 · Una mirada al norte y una cuerda a tientas](../capitulos/53.md) · 01:25:27.760 · [53-054 · El eco y la cuerda llevan al grupo al norte](../capitulos/53.md) · 01:28:13.199 · [53-060 · Oghma invoca su espada y Tesara toma posición](../capitulos/53.md) · 01:37:15.679 · [53-061 · Tesara recibe el aguijón destinado a Oghma](../capitulos/53.md) · 01:39:37.920 · [53-066 · El latigazo que permite a Tesara retroceder](../capitulos/53.md) · 01:48:30.520 · [53-067 · El segundo aguijonazo derriba a Tesara](../capitulos/53.md) · 01:50:33.560 · [53-071 · Palabras de curación para Tentacol y Tesara](../capitulos/53.md) · 02:00:47.199 · [53-073 · Eldrath contiene la hemorragia de Tesara](../capitulos/53.md) · 02:04:27.920 · [53-078 · Los viajeros toman caminos distintos en Iktan](../capitulos/53.md) · 02:10:35.679 · [53-080 · Walulu examina las heridas del aguijón](../capitulos/53.md) · 02:13:06.079.
+
+### La espera durante la búsqueda de flores
+
+Eldrath habla del dolor de Tesara durante el ritual de las raíces. Walulu le explica que está recurriendo a magia feérica y le encarga flores del estanque para ayudarla. Al volver la expedición, el veneno no parece avanzar. Sin embargo, la chamana todavía no ha conseguido estabilizarlo. Según le dice a Eldrath, el cuerpo de Tesara sufre y su mente está protegida.
+
+Fuentes: [54-002 · Eldrath recuerda el ritual de Walulu](../capitulos/54.md) · 00:01:12.479 · [54-013 · Walulu trata a Tesara con magia feérica](../capitulos/54.md) · 00:16:25.959 · [54-078 · Zelatros entrega la muestra en el templo](../capitulos/54.md) · 02:24:00.560 · [54-079 · Walulu explica para qué quiere las flores](../capitulos/54.md) · 02:25:04.640 · [54-081 · Tesara aún no se estabiliza](../capitulos/54.md) · 02:27:48.439.
 
 ## Registros y evidencias
 
@@ -1289,3 +1307,483 @@ Tipo: `declaracion_personaje`.
 Tras la travesía, Naór se imagina yendo a buscar a Leo para contarle lo sucedido y llevarle un regalo al colegio. También quiere dar las gracias a Tessa por cuidar del pequeño.
 
 La jugadora introduce estos planes con «supongo».
+
+## [53-004 · Tessa abastece a las guardias y estudia con Walulu](../capitulos/53.md) · 00:02:45.720
+
+Tipo: `declaracion_personaje`.
+
+Tessa dice que ha ayudado a los voluntarios ocupados en los muros y llevado provisiones a soldados y guardias de ronda. En el tiempo libre sigue reuniéndose con Walulu para buscar pistas contra el dragón.
+
+No detalla ningún hallazgo nuevo en esas reuniones.
+
+## [53-006 · Una mesa llena de papeles y viales verdes](../capitulos/53.md) · 00:04:13.239
+
+Tipo: `hecho_confirmado`.
+
+Angelique sirve a Oghma en la barra. Cerca de ellas, una exploradora humana de trenza azul toma notas entre libros, papeles y viales de líquido verde. Oghma decide acercarse para que se tome una cerveza.
+
+El color del líquido es visible. No se identifica como una sustancia determinada.
+
+## [53-007 · Tesara se presenta a la recién llegada](../capitulos/53.md) · 00:06:20.280
+
+Tipo: `hecho_confirmado`.
+
+La exploradora, que había tomado a la anciana por la tabernera, se presenta como Tesara, Tessa para los amigos. Oghma le da su nombre y pide con un gesto dos copas a Angelique. Tessa dice que viene de Puerto de Espadas y que pasó varias semanas en la jungla antes de llegar allí.
+
+El lugar de origen y el tiempo de viaje proceden de la presentación de Tessa.
+
+## [53-008 · Una investigadora y una heroína de la savia](../capitulos/53.md) · 00:08:33.159
+
+Tipo: `declaracion_personaje`.
+
+Tessa se identifica como miembro de la defensa de Iktan y explica que busca información sobre la amenaza en la biblioteca del santuario de Walulu. Oghma se proclama heroína por la salida en busca de savia y Tessa se ofrece a pagar la ronda.
+
+Oghma se atribuye renombre; Tessa acaba de conocerla.
+
+## [53-009 · El conde del que habla Oghma sigue ausente](../capitulos/53.md) · 00:09:48.000
+
+Tipo: `declaracion_personaje`.
+
+Preguntada por su llegada, Oghma cuenta a Tessa que trabajaba para un conde, que se perdieron y se separaron, y que a ella la robaron. Asegura que ignora dónde está él.
+
+Es el relato con el que Oghma se presenta a Tessa. La escena no documenta el viaje del conde.
+
+## [53-010 · Desde la mañana sin noticias de Tryel](../capitulos/53.md) · 00:10:23.399
+
+Tipo: `hecho_confirmado`.
+
+Ya avanzada la tarde, Eldrath lleva horas sin ver a Tryel. Entra de golpe en la taberna y pregunta a Tessa por su hermana. Recuerda que en una desaparición anterior se marchó sola a la cueva del dragón.
+
+El recuerdo hace temer al elfo otro percance, pero aún ignora adónde ha ido Tryel.
+
+## [53-011 · Oghma se ofrece a ayudar a su nueva amiga](../capitulos/53.md) · 00:12:33.800
+
+Tipo: `declaracion_personaje`.
+
+Oghma le dice a Eldrath que dejaron a su hermana sana y salva y que le enseñaron a disfrazarse. Se ofrece a buscarla, llama a Tryel su nueva mejor amiga y presenta a Tessa como la segunda.
+
+Eldrath discute la utilidad de un disfraz contra los dragones. La amistad es tal como la formula Oghma.
+
+## [53-012 · Tessa recoge sus notas y sale con Eldrath](../capitulos/53.md) · 00:14:12.519
+
+Tipo: `hecho_confirmado`.
+
+Al preguntar por la conexión entre los hermanos, Eldrath explica que no está enlazado de continuo con Tryel. Tessa le recuerda que sus papeles les han permitido averiguar cosas del dragón. Al fin recoge las notas, deja dos cobres y sale con Oghma y el elfo.
+
+La capacidad que menciona Eldrath no funciona aquí como localizador.
+
+## [53-013 · Tentacol sale sin órdenes de Chopito](../capitulos/53.md) · 00:16:32.560
+
+Tipo: `hecho_confirmado`.
+
+Chopito lleva horas desaparecido y no ha dejado una nota. Tentacol imagina que su maestro le encomendaría ganar súbditos y se acerca al grupo al reconocer a Oghma y Tessa.
+
+La instrucción procede de una conversación imaginaria de Tentacol.
+
+## [53-014 · Un patrón al que le faltan súbditos](../capitulos/53.md) · 00:18:08.760
+
+Tipo: `declaracion_personaje`.
+
+Tentacol, que dice vivir cerca de Perlasal, acepta ayudar a Eldrath y presenta a Chopito como su patrón y una futura deidad submarina. Tessa le susurra al elfo que sospecha de una secta. Eldrath sigue la corriente a Tentacol y apela al interés que tendría para el pulpo recobrar a Tryel.
+
+La supuesta deidad es una aspiración de Tentacol. El comentario sobre la secta es privado entre Tessa y Eldrath.
+
+## [53-016 · Huellas de ida y vuelta](../capitulos/53.md) · 00:23:03.600
+
+Tipo: `hecho_confirmado`.
+
+Eldrath busca las botas de su hermana en la tierra sin vegetación de las ruinas. Reconoce pisadas marcadas tanto hacia el norte como hacia el sur, se las enseña a sus compañeros y opta por seguir hacia el norte.
+
+El sentido de las pisadas permite reconstruir idas y vueltas, sin revelar aún su propósito.
+
+## [53-017 · Tryel sale de la maleza con Chopito en la cabeza](../capitulos/53.md) · 00:25:25.799
+
+Tipo: `hecho_confirmado`.
+
+Al norte aparece Tryel con Chopito pegado a la cabeza. Oghma achucha al pulpo, que recibe sus caricias hablando en aquan. Eldrath ve a su hermana despeinada, con las manos sucias y un corte en la cara.
+
+La broma de que el pulpo le come la mente no describe un efecto observado.
+
+## [53-018 · Los dos desaparecidos invitan al grupo a probar su obra](../capitulos/53.md) · 00:27:15.640
+
+Tipo: `declaracion_personaje`.
+
+Tryel explica que ha preparado algo con ayuda de Chopito y los invita a participar. El pulpo lo presenta ante Tentacol como una de las pruebas necesarias para obtener sus poderes.
+
+Chopito formula su propia explicación sobre los poderes de su discípula.
+
+## [53-019 · Un ring en la linde de Iktan](../capitulos/53.md) · 00:28:50.640
+
+Tipo: `hecho_confirmado`.
+
+Dentro de los límites de Iktan, Tryel lleva al grupo ante unas empalizadas rudimentarias que cercan un campo. Hay un tope de cajas y barriles en un extremo. La elfa dice que ella y Chopito lo han preparado para enseñarles a luchar contra los dragones.
+
+El grupo va a ensayar en el ring; no se ha acordado atraer allí al dragón.
+
+## [53-020 · Cada cual ocupa su puesto](../capitulos/53.md) · 00:30:34.799
+
+Tipo: `hecho_confirmado`.
+
+Oghma deja el carro libre para Chopito y Tryel se coloca detrás del pulpo. Pide a los viajeros que pasen al otro lado de la valla, se distribuyan por el campo y se dispongan a evitar el aliento del dragón.
+
+Tryel está explicando el ejercicio que van a representar.
+
+## [53-021 · El embudo de Chopito alcanza a Oghma](../capitulos/53.md) · 00:32:49.000
+
+Tipo: `hecho_confirmado`.
+
+Tryel cuenta hasta cinco y pone un embudo delante de Chopito para que barra el campo de lado a lado con tinta. Tentacol, Eldrath y Tessa la evitan. A Oghma la mancha y recurre a la prestidigitación para limpiarse.
+
+El chorro horizontal imita el aliento de un dragón.
+
+## [53-022 · Si uno falla, fallan todos](../capitulos/53.md) · 00:35:04.160
+
+Tipo: `declaracion_personaje`.
+
+Tryel exige que los participantes se ayuden y dispone que el fallo de uno contará contra todo el grupo. Tessa se queda con Oghma y se prepara para moverse más deprisa. Tentacol intenta calcular por dónde pasará la tinta y Eldrath saca una varita.
+
+Es la nueva regla del entrenamiento.
+
+## [53-023 · Un dracónido en el lugar de Oghma](../capitulos/53.md) · 00:37:54.240
+
+Tipo: `hecho_confirmado`.
+
+Cuando empieza la segunda pasada, Tessa intenta sacar del alcance del chorro a Oghma aprovechando la velocidad del céfiro. En lugar de la anciana encuentra el eco de un dracónido. Al verla tirar de la figura, Oghma acerca a Tessa de un empujón telequinético.
+
+La figura sustituye a Oghma mediante su intercambio con el eco.
+
+## [53-025 · La última descarga cae como lluvia](../capitulos/53.md) · 00:40:43.880
+
+Tipo: `hecho_confirmado`.
+
+Tentacol propone lanzar la tinta al aire con un artefacto de prestidigitación y se prepara un paraguas. En la nueva descarga se cubre, Eldrath esquiva la lluvia y Tessa ayuda a apartar a Oghma. Todos logran librarse. Tryel celebra la colaboración y se la pide expresamente a su hermano.
+
+El resultado comprueba la coordinación en el ensayo, aún sin enfrentamiento real con el dragón.
+
+## [53-026 · La árbitra anuncia la prueba del coletazo](../capitulos/53.md) · 00:43:06.480
+
+Tipo: `hecho_confirmado`.
+
+Tryel responde que su puesto es el de árbitra y conduce al grupo a un recinto circular con cajas en el borde, un mástil y una gran bola. Coloca a Chopito en el centro y explica que el segundo ejercicio consiste en evitar el golpe de la cola de un dragón.
+
+La explicación describe el peligro que imita la segunda prueba.
+
+## [53-029 · Agacharse, resbalar o quedarse junto al borde](../capitulos/53.md) · 00:47:28.960
+
+Tipo: `hecho_confirmado`.
+
+Tessa se agacha en la trayectoria de la cuerda. Eldrath saca aceite de su equipo de bromas para deslizarse. Tentacol se va al exterior del ruedo, esperando que la cuerda se enrolle en el mástil y pierda alcance.
+
+El director aclara que salir de los límites descalifica. La previsión sobre cómo se enrollará la cuerda es de Tentacol.
+
+## [53-030 · La primera pasada se salva por poco](../capitulos/53.md) · 00:49:07.280
+
+Tipo: `hecho_confirmado`.
+
+Oghma interviene para debilitar el esfuerzo de Chopito y se aparta en el último instante. Los cuatro esquivan la bola, que llega a rozar a Tentacol en el límite del terreno.
+
+La acción de Oghma merma la fuerza del barrido. Los subtítulos no dan nombre inequívoco a la habilidad.
+
+## [53-032 · Eldrath y Tessa pactan ayudarse](../capitulos/53.md) · 00:51:46.480
+
+Tipo: `hecho_confirmado`.
+
+Eldrath quiere echar polvos pica pica a Chopito para entorpecer sus tentáculos. A cambio pide a Tessa que le ayude a esquivar el barrido. Ella prepara el látigo para tirarlo del pie cuando llegue la cuerda.
+
+El modo elegido por Tessa para ayudarlo sorprende a Eldrath.
+
+## [53-033 · Los polvos acaban sobre quienes los lanzan](../capitulos/53.md) · 00:53:55.480
+
+Tipo: `hecho_confirmado`.
+
+Eldrath y Tessa se estorban y acaban cubiertos de los polvos destinados a Chopito. La cuerda los golpea y ambos caen. Oghma la mueve con telequinesis y la bola pasa de largo a su lado. Tentacol se había tendido en el suelo y el barrido alcanza también su posición.
+
+El narrador establece que solo Oghma evita la caída. En el giro final, el subtítulo vuelve a decir «tesa» tras describir a Tentacol tendido.
+
+## [53-034 · Un fallo en la libreta de Tryel](../capitulos/53.md) · 00:55:35.799
+
+Tipo: `hecho_confirmado`.
+
+Mientras Tessa y Eldrath discuten sobre el látigo, los polvos y la puntería, Tryel anota que el grupo ha fallado la prueba del coletazo. Les recuerdan que las pruebas exigen colaborar y los conducen al siguiente recinto.
+
+La primera vuelta se había superado. Tryel califica la prueba después de la segunda.
+
+## [53-037 · Un pergamino refuerza el vendaval](../capitulos/53.md) · 01:00:27.640
+
+Tipo: `hecho_confirmado`.
+
+Las telas empiezan a moverse cuando gira Chopito. Tryel saca otro pergamino y recita un empujón de viento. Los pies de Eldrath se levantan y a Oghma casi le despegan los talones del suelo. Todos consiguen seguir agarrados hasta que el pulpo se detiene y las lonas vuelven a caer.
+
+El equipo supera esta ráfaga del entrenamiento.
+
+## [53-039 · Tryel aprueba el ejercicio y Chopito acaba mareado](../capitulos/53.md) · 01:02:42.359
+
+Tipo: `hecho_confirmado`.
+
+Tryel los aplaude y explica que lo que deben hacer ante el aleteo es aferrarse a algo para no caer. Chopito termina vomitando tinta junto a un poste. Aún quedan dos pruebas y la final.
+
+La valoración corresponde a la prueba practicada con las lonas.
+
+## [53-040 · Amigos escritos sobre la lana](../capitulos/53.md) · 01:04:17.559
+
+Tipo: `hecho_confirmado`.
+
+Tryel ha conseguido ovejas prestadas para el ejercicio. Les asigna nombres de conocidos, entre ellos Naór, la muchacha del bar y Oliver. A Tessa le disgusta que una lleve el nombre de su hermano. Tryel aclara a quien confunde a la tabernera con el animal que se trata de ovejas corrientes.
+
+La tabernera se menciona por su oficio. Oliver y Naór son nombres asignados a las ovejas, no participantes presentes en el ruedo.
+
+## [53-042 · El primer lanzamiento se queda vacío](../capitulos/53.md) · 01:07:55.240
+
+Tipo: `hecho_confirmado`.
+
+Tessa prepara su látigo para retirar a la oveja y Eldrath quiere quitarle a Chopito el apetito con veneno y moco pegajoso. Tryel ve venir a su hermano y se gira, pero una mano de mago levanta a Chopito en el instante en que ella va a arrojarlo. La elfa reconoce que pensaba apuntar a otra oveja. El pulpo le pide que también ellos se coordinen.
+
+La transcripción identifica varias maniobras propuestas, entre ellas alterar el sabor de la oveja, sin identificar de forma inequívoca al lanzador de la mano de mago.
+
+## [53-043 · El grupo oye la voz de Eldrath](../capitulos/53.md) · 01:10:50.400
+
+Tipo: `hecho_confirmado`.
+
+Eldrath establece comunicación mental con los otros tres participantes. Les pide que se coordinen y propone ocultar la oveja que vayan a atacar. Alguien del grupo se ofrece a encargarse de que Tryel no haga el lanzamiento.
+
+La dirección fija en tres el número de interlocutores en esta ocasión.
+
+## [53-044 · La ronda de la araña](../capitulos/53.md) · 01:12:40.320
+
+Tipo: `hecho_confirmado`.
+
+Un aviso de que lleva una araña encima deja quieta a Tryel con Chopito. Le quitan al pulpo antes de que pueda arrojarlo. Al cabo de un minuto Tryel tacha el recurso de trampa y Chopito alega que, sin lanzamiento, la ronda ni siquiera ha empezado.
+
+No se describe que haya una araña real.
+
+## [53-045 · Tinta y humo para seguir al pulpo invisible](../capitulos/53.md) · 01:13:37.719
+
+Tipo: `hecho_confirmado`.
+
+Chopito se vuelve invisible para el último intento. Tessa quiere disparar a su bolsa de pólvora en el aire para que el humo revele la estela. Oghma prepara un chorro de tinta y Tentacol se queda listo para apartar a una oveja si percibe a su maestro cerca.
+
+Son los recursos que cada cual se prepara a utilizar. El humo no les garantiza localizar al pulpo.
+
+## [53-046 · Tryel ve dentro de la oscuridad de su hermano](../capitulos/53.md) · 01:16:10.159
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lanza un globo de oscuridad a su hermana. Tryel ve en la oscuridad mágica y conserva a Chopito entre las manos. Sus adversarios dejan de ver a ambos. Oghma lanza la tinta a ciegas y Tessa prepara el humo mientras Tentacol intenta proteger a la oveja.
+
+La invisibilidad de Chopito y el globo de oscuridad son dos efectos distintos.
+
+## [53-047 · El pulpo aterriza en la cara de Eldrath](../capitulos/53.md) · 01:17:00.120
+
+Tipo: `hecho_confirmado`.
+
+Chopito cruza la oscuridad salpicado de tinta y se estampa en la cara de Eldrath. Él mismo le había propuesto a Tryel este castigo por sus trampas. Eldrath trata de desprenderse de sus tentáculos y Tessa se cae de la risa. Tryel señala los planes de los otros tres para recordarle a su hermano por qué había que coordinarse. Se despide de la oveja a la que llama Naór.
+
+El blanco efectivo es Eldrath. Tryel pasa a la penúltima prueba sin que se relate la muerte de una oveja.
+
+## [53-048 · La prueba de perder al dragón de vista](../capitulos/53.md) · 01:19:20.159
+
+Tipo: `declaracion_personaje`.
+
+Tryel les cubre los ojos y los conduce de la mano. Explica que un dragón en vuelo puede hallarse fuera de su campo visual. Chopito recuerda a un dragón oloroso que los observaba cuando ellos no podían verlo y afirma que no podía entrar en la ciudad.
+
+El recuerdo es de Chopito. Su comentario no demuestra cómo opera la protección de la ciudad ni muestra al dragón en esta prueba.
+
+## [53-050 · Una avanzada y una retaguardia entre paredes](../capitulos/53.md) · 01:21:42.840
+
+Tipo: `hecho_confirmado`.
+
+Eldrath se comunica con el grupo. Consideran seguir una pared con un tentáculo y avisarse de los giros. Pide a Tessa que vaya en cabeza y se reserva la retaguardia por si Tryel interviene. Tentacol usa prestidigitación para hacer sonar las paredes. Él y Eldrath consiguen guiar los primeros pasos del grupo.
+
+Oghma declara confianza en la espada y su patrón. La dirección atribuye este avance al oído de Eldrath y Tentacol.
+
+## [53-051 · Tryel hace callar el laberinto](../capitulos/53.md) · 01:24:22.360
+
+Tipo: `hecho_confirmado`.
+
+Al ver que avanzan, Tryel saca un papel y lanza silencio. Tentacol golpea sin obtener un eco audible y todos dejan de oír incluso sus pasos. Eldrath todavía logra preguntar en sus cabezas si les sucede lo mismo. Tentacol intenta conectar con su maestro y recibe una sucesión de maullidos.
+
+El silencio afecta al sonido. El diálogo mental de Eldrath sigue funcionando en la escena.
+
+## [53-052 · Una mirada al norte y una cuerda a tientas](../capitulos/53.md) · 01:25:27.760
+
+Tipo: `hecho_confirmado`.
+
+Oghma sube su eco a una pared, se intercambia con él para mirar con disimulo y distingue la salida hacia el norte. Se plantea seguir la pared en dirección contraria al olor del humo de la fogata. Tessa busca a sus compañeros al tacto para pasarles su cuerda. Todos empiezan a notarla entre las manos.
+
+El norte orienta en el laberinto del ejercicio. Los subtítulos no identifican por nombre a quien propone orientarse por el humo.
+
+## [53-053 · De espaldas al olor de la fogata](../capitulos/53.md) · 01:27:25.480
+
+Tipo: `hecho_confirmado`.
+
+A través del enlace mental Eldrath propone buscar el norte en sentido contrario al olor. Tentacol se ata la cuerda y extiende otro tentáculo detrás de sí para alcanzar a quien pueda seguirlo.
+
+Tentacol trata de encontrar a alguien a sus espaldas. No se dice que lo consiga.
+
+## [53-054 · El eco y la cuerda llevan al grupo al norte](../capitulos/53.md) · 01:28:13.199
+
+Tipo: `hecho_confirmado`.
+
+Oghma levanta el eco y lo manda hacia la salida. Los compañeros siguen el rastro que lleva Eldrath con la cuerda y perciben el paso del eco sobre ellos. Salen del humo por el norte y vuelven a ver.
+
+El humo oculta lo que los rodea; los personajes perciben movimiento por encima.
+
+## [53-060 · Oghma invoca su espada y Tesara toma posición](../capitulos/53.md) · 01:37:15.679
+
+Tipo: `hecho_confirmado`.
+
+Oghma invoca su espada y desplaza al eco para distraer a la bestia. El director aclara que, durante el combate, el eco está sujeto a la gravedad. Tesara se coloca cerca de Oghma para protegerla y dispara hacia el animal que tiene delante.
+
+Oghma renuncia a elevar el eco como pretendía hacerlo.
+
+## [53-061 · Tesara recibe el aguijón destinado a Oghma](../capitulos/53.md) · 01:39:37.920
+
+Tipo: `hecho_confirmado`.
+
+El wyvern que desciende falla el mordisco y se acerca lo bastante para asestar un coletazo a Oghma. Tesara opta por interponerse y recibe el golpe entero. Se le clava el aguijón y empieza a sentir el efecto del veneno. Oghma le da las gracias.
+
+La protección desvía el primer coletazo del encuentro; habrá otra herida más tarde.
+
+## [53-065 · El eco golpea y Oghma aparta a Tesara](../capitulos/53.md) · 01:46:17.840
+
+Tipo: `hecho_confirmado`.
+
+Oghma acerca el eco para asestar una serie de golpes de espada. Después desplaza mediante telequinesis a Tesara, ya debilitada, y busca dejarla detrás del tentáculo.
+
+El desplazamiento no pone a Tesara fuera del alcance del wyvern en su siguiente carrera.
+
+## [53-066 · El latigazo que permite a Tesara retroceder](../capitulos/53.md) · 01:48:30.520
+
+Tipo: `hecho_confirmado`.
+
+Tryel se acerca a luchar con su espada corta. Tesara se sostiene el costado, acierta en la cara del wyvern con el látigo y aprovecha que gira la cabeza para retroceder hacia sus compañeros.
+
+El director aclara que el tentáculo invocado no cuenta como aliado para el ataque de Tesara.
+
+## [53-067 · El segundo aguijonazo derriba a Tesara](../capitulos/53.md) · 01:50:33.560
+
+Tipo: `hecho_confirmado`.
+
+El wyvern sale tras Tesara. A la vista de Eldrath y Oghma, le hunde la punta de la cola en el pecho, la levanta un poco y la arroja al suelo. El animal se vuelve a continuación hacia el elfo.
+
+Tesara queda inconsciente. Las bromas de la mesa sobre otra muerte no constituyen su desenlace.
+
+## [53-069 · El wyvern deshace el eco y Eldrath intenta socorrer a Tesara](../capitulos/53.md) · 01:53:49.119
+
+Tipo: `hecho_confirmado`.
+
+Un mordisco basta para hacer desaparecer al eco que el wyvern tiene delante. La bestia vuelve al ataque. Eldrath se acerca a Tesara y presiona la herida donde le entró el aguijón, pero falla al intentar estabilizarla y se aparta.
+
+Presionar la herida en ese momento no consigue estabilizarla.
+
+## [53-070 · Tryel y el nuevo eco contienen la última carga](../capitulos/53.md) · 01:56:12.719
+
+Tipo: `hecho_confirmado`.
+
+Oghma invoca un eco con aspecto de mediana y falla al intentar golpear con él. Tryel lanza una serie de ataques y patadas. La bestia intenta morder a la figura que tiene al lado y corre hacia Oghma. Algo la pincha en mitad de la carrera; los viajeros quedan libres para socorrer a sus compañeros.
+
+La caída del ruido de la lucha está clara, pero la frase del último golpe queda incompleta en los subtítulos. No se asigna su autoría.
+
+## [53-071 · Palabras de curación para Tentacol y Tesara](../capitulos/53.md) · 02:00:47.199
+
+Tipo: `hecho_confirmado`.
+
+Tryel ve a Eldrath y a Oghma acudir a los heridos. Con palabras de curación levanta a Tentacol y a Tesara. Tesara tose y escupe sangre. Oghma le da una poción y le agradece que recibiera en su lugar el aguijonazo.
+
+Recuperan el sentido; a Tesara aún le duelen y arden las heridas.
+
+## [53-072 · Tryel discute con Eldrath sobre el resultado](../capitulos/53.md) · 02:02:41.239
+
+Tipo: `declaracion_personaje`.
+
+Tryel opina que los heridos se expusieron por no combatir en grupo. Oghma responde que todos la defendieron. Se reprochan las posiciones que escogieron y Tryel le explica a Eldrath que la idea era llegar al encuentro con el dragón teniendo un plan.
+
+El desacuerdo es entre los participantes; que Oghma saliera ilesa no implica que todos se protegieran bien.
+
+## [53-073 · Eldrath contiene la hemorragia de Tesara](../capitulos/53.md) · 02:04:27.920
+
+Tipo: `hecho_confirmado`.
+
+Tesara se retuerce con las manos en el pecho y el costado. Eldrath intenta ayudarla a incorporarse y presiona la herida. Aunque le duele más, momentáneamente deja de salir sangre. Decide llevarla a ver a Walulu.
+
+Al llegar al templo Tesara aún sangra un poco y tiene un intenso ardor.
+
+## [53-074 · Oghma defiende el trabajo de Tryel](../capitulos/53.md) · 02:05:42.639
+
+Tipo: `declaracion_personaje`.
+
+Oghma sujeta del brazo a Eldrath para recordarle el esfuerzo que su hermana dedicó a montar las vallas y a conseguir la bola y el dinosaurio. Le recrimina que no lo valore y le pide que la deje gastar su dinero. Él admite que Tryel lo hizo muy bien y que no esperaba tanta preparación, aunque ahora quiere atender a los heridos.
+
+Eldrath dice que hablará con su hermana. No se muestra un acuerdo sobre el uso de su dinero.
+
+## [53-076 · La heroína de Oghma](../capitulos/53.md) · 02:08:29.040
+
+Tipo: `declaracion_personaje`.
+
+Tryel concluye que aún no están preparados para combatir con un dragón y observa que Oghma es quien mejor ha salido parada. Oghma recuerda que Tesara la salvó y la llama su heroína. Tryel teme que se muera y Oghma confía en la poción que le ha dado.
+
+El pronóstico optimista de Oghma precede al examen de Walulu.
+
+## [53-078 · Los viajeros toman caminos distintos en Iktan](../capitulos/53.md) · 02:10:35.679
+
+Tipo: `hecho_confirmado`.
+
+Eldrath lleva a Tesara al templo de Walulu. Tryel invita a beber a Oghma. Cuando se plantea la posibilidad de cobrar una recompensa, la organizadora contesta que ha preparado ella el ejercicio y que su recompensa es aprender. Entra hablando en la taberna.
+
+No se entrega una recompensa material por el entrenamiento.
+
+## [53-080 · Walulu examina las heridas del aguijón](../capitulos/53.md) · 02:13:06.079
+
+Tipo: `hecho_confirmado`.
+
+Ya en el templo con Eldrath, Tesara se encoge, tiembla y sigue sangrando un poco. Le arden el pecho y el costado. Walulu la ayuda a sentarse y examina las heridas donde el aguijón ha introducido veneno. Con los heridos bajo techo acaba el entrenamiento; el enfrentamiento con el gran dragón verde continúa por delante.
+
+El vídeo termina durante el examen. El tratamiento posterior se cuenta en el rol escrito.
+
+## [54-002 · Eldrath recuerda el ritual de Walulu](../capitulos/54.md) · 00:01:12.479
+
+Tipo: `declaracion_personaje`.
+
+Eldrath cuenta que se quedó con Tesara tras los aguijonazos y que vio el ritual que Walulu le practicó. Le impresionó el dolor que parecía causarle.
+
+Es el recuerdo del elfo sobre lo que vio tras el combate.
+
+## [54-011 · El veneno de la guarida y la defensa contra el dragón](../capitulos/54.md) · 00:13:22.199
+
+Tipo: `declaracion_personaje`.
+
+Ilikar busca a Glob porque quiere saber más de dragones. Eldrath le cuenta que la expedición a la cueva abandonada obtuvo veneno con el propósito de preparar pociones contra él. En la conversación recuerdan a Tesara, la leona y Coyote.
+
+La conversación actualiza a Ilikar sobre una expedición en la que no estuvo.
+
+## [54-013 · Walulu trata a Tesara con magia feérica](../capitulos/54.md) · 00:16:25.959
+
+Tipo: `declaracion_personaje`.
+
+Eldrath pregunta por Tesara y recuerda las raíces. Walulu le explica que intenta estabilizar el veneno con magia feérica. Necesita pétalos de una flor y cree que podrían venir bien también para las pociones contra el dragón.
+
+Es una propuesta terapéutica. Se distinguen el envenenamiento por los wyverns y el preparado contra el dragón.
+
+## [54-078 · Zelatros entrega la muestra en el templo](../capitulos/54.md) · 02:24:00.560
+
+Tipo: `hecho_confirmado`.
+
+Eldrath, Eleanor y Zelatros llegan al templo de Walulu. El elfo busca en vano las flores en sus bolsillos. Zelatros saca de su mochila las muestras reunidas y se las entrega a la chamana.
+
+
+
+## [54-079 · Walulu explica para qué quiere las flores](../capitulos/54.md) · 02:25:04.640
+
+Tipo: `declaracion_personaje`.
+
+Según Walulu, las flores se han alimentado de cuerpos y del estanque, y parecen servir para neutralizar ciertos venenos. Quiere probarlas para ayudar a Tesara y también emplearlas en las pociones destinadas al dragón.
+
+Se documenta la intención de Walulu. Aquí nadie bebe una poción de resistencia ni se administra delante de los viajeros un preparado a Tesara.
+
+## [54-081 · Tesara aún no se estabiliza](../capitulos/54.md) · 02:27:48.439
+
+Tipo: `declaracion_personaje`.
+
+Walulu explica que el veneno de Tesara no parece empeorar, aunque tampoco se ha estabilizado. Espera mejorar su estado con las plantas. A la pregunta por el dolor bajo la piel responde que es el cuerpo el que sufre y que su mente está protegida.
+
+Es el estado descrito en agosto. El despertar posterior de Tesara tiene su propia fuente escrita.

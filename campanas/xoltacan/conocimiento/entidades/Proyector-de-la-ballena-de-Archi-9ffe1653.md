@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-044](../capitulos/51.md), [51-045](../capitu
 
 ## Origen y recorrido
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Una película en el taller
 

@@ -1,0 +1,183 @@
+{
+  "capitulo": 54,
+  "id": "tkx1X57ZvK0",
+  "title": "D&D Aventuras en Xoltacan - Capítulo 54 - Antivenenoss",
+  "duration": 9779,
+  "channel": "Lichpol",
+  "channel_id": "UCWJ11LdxIuDJpbknXpSPgeg",
+  "webpage_url": "https://www.youtube.com/watch?v=tkx1X57ZvK0",
+  "upload_date": "20261206",
+  "titulo_catalogo": "Antivenenos",
+  "recuperado_el": "2026-12-06",
+  "herramienta": "yt-dlp",
+  "version": "2026.08.19",
+  "originales": {
+    "campanas/xoltacan/fuentes/54 - tkx1X57ZvK0.es-orig.txt": {
+      "bytes": 173653,
+      "sha256": "c659bb30f3ec68aa812ca3613ea50fcf2597897ebeb7845afb884d30c11efbce"
+    },
+    "campanas/xoltacan/fuentes/54 - tkx1X57ZvK0.es-orig.vtt": {
+      "bytes": 1121071,
+      "sha256": "f4646a728e640614c63ce7d218432fe41bbd387e9a84b4df50247330dbb08555"
+    },
+    "campanas/xoltacan/fuentes/54 - tkx1X57ZvK0.es.txt": {
+      "bytes": 173653,
+      "sha256": "c659bb30f3ec68aa812ca3613ea50fcf2597897ebeb7845afb884d30c11efbce"
+    },
+    "campanas/xoltacan/fuentes/54 - tkx1X57ZvK0.es.vtt": {
+      "bytes": 1121071,
+      "sha256": "f4646a728e640614c63ce7d218432fe41bbd387e9a84b4df50247330dbb08555"
+    },
+    "campanas/xoltacan/fuentes/54 - tkx1X57ZvK0.info.json": {
+      "bytes": 559327,
+      "sha256": "359327cf97af5bf7e29ccbd38eef17c53b2d3ad493c80b99e6a3eede4a15156f"
+    }
+  },
+  "lectura_integral": true,
+  "bloques": [
+    {
+      "bloque": 1,
+      "primera_linea": 1,
+      "ultima_linea": 1308,
+      "primer_segmento": "c000001",
+      "ultimo_segmento": "c002615",
+      "inicio": "00:00:00.560",
+      "fin": "00:55:31.750",
+      "segmentos": 1308,
+      "palabras": 7119,
+      "lectura_completa": true,
+      "evidencias": [
+        "54-001",
+        "54-035"
+      ],
+      "citas_cotejadas": 35,
+      "etapas": 6,
+      "ejemplo_de_cita": {
+        "evidencia": "54-001",
+        "linea": 17,
+        "cue": "c000033",
+        "inicio": "00:00:46.760",
+        "fin": "00:00:48.229",
+        "texto": "los líderes, quiénes son los líderes,"
+      }
+    },
+    {
+      "bloque": 2,
+      "primera_linea": 1309,
+      "ultima_linea": 2615,
+      "primer_segmento": "c002617",
+      "ultimo_segmento": "c005229",
+      "inicio": "00:55:31.760",
+      "fin": "01:51:27.589",
+      "segmentos": 1307,
+      "palabras": 6816,
+      "lectura_completa": true,
+      "evidencias": [
+        "54-036",
+        "54-061"
+      ],
+      "citas_cotejadas": 26,
+      "etapas": 6,
+      "ejemplo_de_cita": {
+        "evidencia": "54-036",
+        "linea": 1346,
+        "cue": "c002691",
+        "inicio": "00:56:59.160",
+        "fin": "00:57:02.950",
+        "texto": "fuerza y ves que te saca del del hoyo"
+      }
+    },
+    {
+      "bloque": 3,
+      "primera_linea": 2616,
+      "ultima_linea": 3922,
+      "primer_segmento": "c005231",
+      "ultimo_segmento": "c007843",
+      "inicio": "01:51:27.599",
+      "fin": "02:43:00.200",
+      "segmentos": 1307,
+      "palabras": 7179,
+      "lectura_completa": true,
+      "evidencias": [
+        "54-062",
+        "54-090"
+      ],
+      "citas_cotejadas": 29,
+      "etapas": 7,
+      "ejemplo_de_cita": {
+        "evidencia": "54-062",
+        "linea": 2650,
+        "cue": "c005299",
+        "inicio": "01:52:36.560",
+        "fin": "01:52:42.288",
+        "texto": "Vale, pues más 15 a tu vida."
+      }
+    }
+  ],
+  "total_segmentos": 3922,
+  "audio_cotejado": false,
+  "cotejo_visual": {
+    "instante": "00:14:00",
+    "url": "https://www.youtube.com/watch?v=tkx1X57ZvK0&t=840s",
+    "cartela": "AVENTURA EN XOLTACAN #54 ANTIVENENOS",
+    "rotulos": [
+      "ELEANOR",
+      "ELDRATH",
+      "ILIKAR",
+      "ZELATROS"
+    ]
+  },
+  "integracion": {
+    "etapas": 19,
+    "evidencias": 90,
+    "fichas_nuevas": 8,
+    "preguntas_previas_cotejadas": 324,
+    "actualizaciones": [
+      "P31-001",
+      "P37-004",
+      "P39-004",
+      "P47-008",
+      "P47-010",
+      "P48-005",
+      "P53-001",
+      "P53-002"
+    ],
+    "preguntas_nuevas": 4,
+    "preguntas_totales": 328,
+    "fichas_con_referencias_del_capitulo": 38,
+    "referencias_nuevas_en_fichas": 221,
+    "etapas_nuevas_en_historias_de_entidades": 37
+  },
+  "rol": {
+    "aviso_twitch": "https://discord.com/channels/946724148628041748/946724149131378707/1540061401966575799",
+    "inicio_referencia_utc": "2026-08-20T18:10:47+00:00",
+    "fin_estimado_utc": "2026-08-20T20:53:46+00:00",
+    "escenas": 328,
+    "mensajes_unicos": 6723,
+    "antes": [
+      20,
+      4,
+      6,
+      28,
+      30
+    ],
+    "despues": [],
+    "edicion_comparada": "campanas/xoltacan/revision/fuente_xoltacan_53.json",
+    "sha256_fuentes_completas": "846426ae91d77be078c90c68fba0860cc5b44034068b049ff3daf02ca656854e",
+    "metodo": "Huella conjunta de todos los mensajes completos, ordenados por ID numérico y serializados con claves ordenadas en JSON UTF-8 sin escapes ASCII ni espacios y LF final por mensaje. Coincide con la edición del capítulo 53. Ninguna escena cambia de intervalo."
+  },
+  "verificacion_local": {
+    "fecha": "2026-12-06",
+    "capitulos_revisados": 54,
+    "evidencias_en_archivo": 2148,
+    "entidades_visibles": 269,
+    "preguntas_cotejadas": 328,
+    "originales_vtt_y_txt_integros": 216,
+    "originales_comprobados_con_zip_inicial": 156,
+    "pruebas_unitarias": 103,
+    "comprobaciones_interfaz": 335,
+    "comprobaciones_rol": 183,
+    "contrato_edicion_verificado": true,
+    "vista_previa_verificada": true
+  }
+}

@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-056](../capitulos/51.md), [51-057](../capitu
 
 ## Intereses y evolución
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Servir la mesa, tocar el piano y pelear
 

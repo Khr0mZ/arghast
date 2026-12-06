@@ -58,6 +58,14 @@
     "xoltacan52": {
       "archivo": "campanas/xoltacan/fuentes/52 - h4sPK8U_1fM.info.json",
       "sha256": "3e8ff88a0157c12fd0c6d859149dfcc723964e636bb06e365c81edff4c42b731"
+    },
+    "xoltacan53": {
+      "archivo": "campanas/xoltacan/fuentes/53 - U-Hk0phydCw.info.json",
+      "sha256": "d0d6675846bf07535ffe9bfd32b9862196647ab920c5e05af85ff24fa763a8d3"
+    },
+    "xoltacan54": {
+      "archivo": "campanas/xoltacan/fuentes/54 - tkx1X57ZvK0.info.json",
+      "sha256": "359327cf97af5bf7e29ccbd38eef17c53b2d3ad493c80b99e6a3eede4a15156f"
     }
   },
   "campanas": {
@@ -321,6 +329,16 @@
         "video_id": "h4sPK8U_1fM",
         "segundos": 7917,
         "fuente": "xoltacan52"
+      },
+      "53": {
+        "video_id": "U-Hk0phydCw",
+        "segundos": 8081,
+        "fuente": "xoltacan53"
+      },
+      "54": {
+        "video_id": "tkx1X57ZvK0",
+        "segundos": 9779,
+        "fuente": "xoltacan54"
       }
     }
   }

@@ -8,11 +8,11 @@ Tortas recuerda su plantación. El Anciano al que se dirige Walulu en Iktan es T
 
 Etiquetas agrupadas: Gran Árbol Anciano; Gran Árbol Antiguo; Árbol ancestral de Iktan.
 
-Base para revisar equivalencia: [50-014](../capitulos/50.md), [50-015](../capitulos/50.md), [50-017](../capitulos/50.md), [50-025](../capitulos/50.md), [50-028](../capitulos/50.md), [50-029](../capitulos/50.md), [50-030](../capitulos/50.md), [50-031](../capitulos/50.md), [50-032](../capitulos/50.md), [50-033](../capitulos/50.md), [50-034](../capitulos/50.md), [50-035](../capitulos/50.md), [50-037](../capitulos/50.md), [50-071](../capitulos/50.md), [50-073](../capitulos/50.md), [50-074](../capitulos/50.md), [50-075](../capitulos/50.md), [50-076](../capitulos/50.md), [50-081](../capitulos/50.md), [50-082](../capitulos/50.md), [50-089](../capitulos/50.md).
+Base para revisar equivalencia: [50-014](../capitulos/50.md), [50-015](../capitulos/50.md), [50-017](../capitulos/50.md), [50-025](../capitulos/50.md), [50-028](../capitulos/50.md), [50-029](../capitulos/50.md), [50-030](../capitulos/50.md), [50-031](../capitulos/50.md), [50-032](../capitulos/50.md), [50-033](../capitulos/50.md), [50-034](../capitulos/50.md), [50-035](../capitulos/50.md), [50-037](../capitulos/50.md), [50-071](../capitulos/50.md), [50-073](../capitulos/50.md), [50-074](../capitulos/50.md), [50-075](../capitulos/50.md), [50-076](../capitulos/50.md), [50-081](../capitulos/50.md), [50-082](../capitulos/50.md), [50-089](../capitulos/50.md), [53-008](../capitulos/53.md), [54-015](../capitulos/54.md).
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Una rama entre la podredumbre
 
@@ -211,3 +211,19 @@ Tipo: `declaracion_personaje`.
 Naór teme que el árbol sostuviera el ritual protector de Iktan. Walulu la tranquiliza en ese punto: necesitaban la resina para intentar contrarrestar el veneno de los yuan-ti. Le han llegado noticias de que también han atacado Cuicapalli. Perder el árbol complica la preparación del remedio.
 
 El ataque a Cuicapalli llega por noticias recibidas por Walulu.
+
+## [53-008 · Una investigadora y una heroína de la savia](../capitulos/53.md) · 00:08:33.159
+
+Tipo: `declaracion_personaje`.
+
+Tessa se identifica como miembro de la defensa de Iktan y explica que busca información sobre la amenaza en la biblioteca del santuario de Walulu. Oghma se proclama heroína por la salida en busca de savia y Tessa se ofrece a pagar la ronda.
+
+Oghma se atribuye renombre; Tessa acaba de conocerla.
+
+## [54-015 · Las plantas que cambian a sus vecinas](../capitulos/54.md) · 00:18:05.360
+
+Tipo: `declaracion_personaje`.
+
+Walulu advierte que las plantas del manantial producen mutaciones en otras plantas de alrededor. Menciona las que se alimentan de cadáveres y alude al árbol envenenado que recuerda haber relacionado con Naór.
+
+La alusión no identifica ambos parajes ni establece el origen de la infestación del árbol.

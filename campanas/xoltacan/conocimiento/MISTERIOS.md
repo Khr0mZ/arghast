@@ -1,5 +1,17 @@
 # Misterios y tramas de Xoltacan
 
+## La infusión de Tryel e Ilikar
+
+En el estanque se ve tres veces qué sucede al arrancar flores. El polen hace bailar a quienes estén a su alcance y el efecto se les pasa en pocos minutos. Beberlas plantea otra pregunta. Mientras Walulu le cuenta a Zelatros que las infusiones pueden ser letales, Angelique tiene el agua al fuego en otra parte de Iktan. Tryel e Ilikar brindan con los pétalos triturados. El capítulo termina antes de mostrar cómo les sienta la bebida. [El polen en la orilla](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=7797s) · [La advertencia de Walulu](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=9072s) · [Las tazas de Angelique](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=9368s).
+
+Eleanor tampoco termina la noche donde esperaba. Busca a Erandy en la taberna y acaba dentro del cofre que Archi hace aparecer al discutir con ella. El cofre desaparece a otro plano y el gnomo vuelve a hablar con Molly. Sigue por averiguar cuándo y cómo sale Eleanor. [La escena del cofre](https://www.youtube.com/watch?v=tkx1X57ZvK0&t=9548s).
+
+## El veneno de los wyverns y el cosquilleo de Tessa
+
+Al acabar el combate, Tessa tiene fuerzas para hablar, pero todavía tiembla cuando Eldrath la deja en el templo. En el rol escrito vomita las hierbas y las antitoxinas, y Walulu la envuelve en un círculo de raíces. El 3 de septiembre Oghma la encuentra todavía allí. El 10 despierta de una pesadilla. El 23 dice al consejo que la chamana la curó y que desde entonces nota algo parecido a la magia. El 26 Walulu reconoce magia feérica y le advierte de su carácter impredecible. Sigue por descubrir qué podrá hacer Tessa con ella. Tampoco se llega a precisar qué parte del tratamiento venció al veneno. [El examen de la herida](capitulos/53.md) · [El ritual y las visitas posteriores](continuidad_53.md) · [La consulta con Walulu](rol_escrito/escenas/x-1553354971863588865.md).
+
+Antes de entrar en el laberinto Oghma invoca su espada, le pide que no la deje en vergüenza y vuelve a guardarla. El 13 de octubre, mientras habla con Ione, le da un nombre, Jivirix. Dice que es su patrón y que hace años pactaron intercambiar sus favores por enseñanzas mágicas. Lo que Jivirix espera de ella en la isla sigue siendo una incógnita para Oghma. [Las palabras de Oghma a Ione](https://discord.com/channels/946724148628041748/1558234683177963582/1559574127579365408) · [La conversación sobre el pacto](rol_escrito/escenas/x-1559568055775002647.md).
+
 ## Los muertos que lleva el tiranosaurio
 
 Naór distingue venas verdes bajo la carne en descomposición y piensa en veneno. Un zombi sale de la boca del depredador en plena pelea y dos más emergen después de que Lime lo derribe. Al abrirse el vientre aparecen más cuerpos. Nadie identifica a los muertos ni averigua qué animaba al tiranosaurio. [El combate en el estanque](capitulos/52.md) · [Preguntas y evidencias](SEGUIMIENTO.md).

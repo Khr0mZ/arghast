@@ -12,7 +12,7 @@ Base para revisar equivalencia: [31-022](../capitulos/31.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### La anfitriona de Iktan
 

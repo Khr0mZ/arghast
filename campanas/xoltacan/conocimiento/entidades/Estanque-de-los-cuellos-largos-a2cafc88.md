@@ -12,7 +12,7 @@ Base para revisar equivalencia: [52-031](../capitulos/52.md), [52-033](../capitu
 
 ## Historia y acontecimientos
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### De abrevadero a paso de la estampida
 

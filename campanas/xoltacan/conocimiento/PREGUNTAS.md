@@ -324,3 +324,9 @@ Historial de preguntas planteadas en cada episodio. Algunas reciben respuesta de
 - Cap. 52: ¿Podrá Walulu preparar con la baba un antiveneno eficaz para Cuicapalli? ([ficha](capitulos/52.md)).
 - Cap. 52: ¿Qué convirtió al tiranosaurio de la estampida en un no muerto con zombis en su interior? ([ficha](capitulos/52.md)).
 - Cap. 52: ¿Cómo organizará Naór la acogida de quienes lleguen a Iktan? ([ficha](capitulos/52.md)).
+- Cap. 53: ¿Qué consecuencias tendrán para Tesara y Eldrath las picaduras de los wyverns? ([ficha](capitulos/53.md)).
+- Cap. 53: ¿Qué maniobras del campo de Tryel y Chopito utilizará el grupo contra Clolgedranx? ([ficha](capitulos/53.md)).
+- Cap. 54: ¿Qué efecto tendrá en Tryel e Ilikar la infusión de los pétalos del estanque? ([ficha](capitulos/54.md)).
+- Cap. 54: ¿Adónde lleva el cofre de Archi a Eleanor y cómo podrá salir de él? ([ficha](capitulos/54.md)).
+- Cap. 54: ¿Qué participación tendrá Zelatros en las pociones de Froger después de su prueba con las plantas? ([ficha](capitulos/54.md)).
+- Cap. 54: ¿Qué desastre acabó con la antigua comunidad del manantial y cómo se originaron allí las flores? ([ficha](capitulos/54.md)).

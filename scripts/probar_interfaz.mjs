@@ -295,9 +295,70 @@ try {
   await check('El capítulo 51 queda entre las cuatro escenas de su intervalo','(()=>{const r=globalThis.arghastCampaigns.xoltacan.writtenRole.scenes; const escenas=(a,b)=>r.filter(s=>s.intervalo.anterior===a&&s.intervalo.siguiente===b).map(s=>s.mensajes);return JSON.stringify(escenas(50,51))==="[73,27]"&&JSON.stringify(escenas(51,52))==="[49,11]"})()');
   await route('#capitulo/52');
   await check('Estampida abre con las dos fechas y sus dieciocho etapas','document.querySelector("#content h1").textContent==="Estampida"&&document.querySelectorAll(".story-stage").length===18&&document.querySelector(".chapter-dates").innerText.includes("13/08/2026")&&document.querySelector(".chapter-dates").innerText.includes("29/11/2026")');
-  await check('La respuesta de Coyote al sello aparece después de Estampida','[...document.querySelectorAll(".role-after-catalogue a")].some(a=>a.hash==="#rol/x-1537575075715485747")');
+  await check('La respuesta de Coyote al sello aparece después de Estampida','document.getElementById("chapter-role-after-title").closest(".role-block").querySelector("a.role-card").hash==="#rol/x-1537575075715485747"');
   await route('#registro/52-074');
   await check('La entrega a Walulu enlaza la cita y el vídeo de Lichpol','document.querySelector(".evidence a").href.includes("h4sPK8U_1fM")&&document.querySelectorAll(".context-details .transcript-row").length>0');
+  await route('#capitulo/53');
+  await check('Entrenamiento contra Dragones abre sus 18 etapas y distingue el directo de la publicación',`(() => {
+    const dates = [...document.querySelectorAll('.chapter-dates time')].map(time => time.dateTime);
+    return document.querySelector('#content h1').textContent === 'Entrenamiento contra Dragones'
+      && document.querySelectorAll('.story-stage').length === 18
+      && JSON.stringify(dates) === '["2026-08-14","2026-12-06"]';
+  })()`);
+  await check('Las tres escenas de 36 mensajes preceden al 53 y las cinco de 88 mensajes lo siguen',`(() => {
+    const scenes = globalThis.arghastCampaigns.xoltacan.writtenRole.scenes;
+    const story = document.querySelector('.story-stage');
+    const cards = [...document.querySelectorAll('.role-card')];
+    function messagesBesideChapter(previous, next, position) {
+      const interval = scenes.filter(scene => scene.intervalo.anterior === previous && scene.intervalo.siguiente === next);
+      const messages = new Map(interval.map(scene => [scene.id, scene.mensajes]));
+      return cards.filter(card => messages.has(card.dataset.roleId) && (story.compareDocumentPosition(card) & position))
+        .map(card => messages.get(card.dataset.roleId));
+    }
+    return JSON.stringify(messagesBesideChapter(52, 53, Node.DOCUMENT_POSITION_PRECEDING)) === '[1,22,13]'
+      && JSON.stringify(messagesBesideChapter(53, 54, Node.DOCUMENT_POSITION_FOLLOWING)) === '[20,4,6,28,30]';
+  })()`);
+  await evaluate('document.querySelector("[data-tab=transcripcion]").click()');
+  await ready('!!document.querySelector(".transcript-row")');
+  await check('La transcripción del 53 contiene 3184 segmentos y abre el vídeo del capítulo',`document.querySelector('.toolbar').textContent.includes('3184 segmentos')
+    && document.querySelector('.transcript-row p').textContent === 'Bienvenidos al capítulo 53 ya de las'
+    && new URL(document.querySelector('.transcript-row a').href).searchParams.get('v') === 'U-Hk0phydCw'`);
+  await evaluate('document.querySelector("[data-tab=hechos]").click()');
+  await check('El capítulo 53 presenta sus 80 evidencias en orden','document.querySelectorAll(".event").length===80&&document.querySelector(".event:last-child h3 a").hash==="#registro/53-080"');
+  await evaluate('document.querySelector("#fact-53-080 h3 a").click()');
+  await ready('location.hash==="#registro/53-080"&&!!document.querySelector(".transcript-context .transcript-row")');
+  await check('La evidencia de Walulu abre su cita y el instante correspondiente de la transcripción',`(() => {
+    const quote = document.querySelector('.quote').textContent;
+    const video = new URL(document.querySelector('.evidence a').href);
+    const rows = [...document.querySelectorAll('.transcript-context .transcript-row')];
+    return quote === 'han implantado ese veneno.'
+      && video.searchParams.get('v') === 'U-Hk0phydCw' && video.searchParams.get('t') === '8028s'
+      && rows.some(row => row.querySelector('p').textContent === quote && row.querySelector('a').href === video.href);
+  })()`);
+  await route('#capitulo/54');
+  await check('Antivenenos distingue la partida del 20 de agosto y el vídeo del 6 de diciembre', `(() => {
+    const dates = [...document.querySelectorAll('.chapter-dates time')].map(time => time.dateTime);
+    return document.querySelector('#content h1').textContent === 'Antivenenos'
+      && JSON.stringify(dates) === '["2026-08-20","2026-12-06"]';
+  })()`);
+  await check('Las cinco escenas entre el entrenamiento y Antivenenos aparecen antes del relato', `(() => {
+    const sources = globalThis.arghastCampaigns.xoltacan.writtenRole.scenes;
+    const before = document.getElementById('chapter-role-before-title').closest('.role-block');
+    const counts = [...before.querySelectorAll('a.role-card')].map(card => sources.find(scene => scene.id === card.dataset.roleId).mensajes);
+    return JSON.stringify(counts) === '[20,4,6,28,30]'
+      && !sources.some(scene => scene.intervalo.anterior === 54 && scene.intervalo.siguiente === 55);
+  })()`);
+  await evaluate('document.querySelector("[data-tab=transcripcion]").click()');
+  await ready('!!document.querySelector(".transcript-row")');
+  await check('Los 3922 segmentos de Antivenenos enlazan al vídeo de Lichpol', `document.querySelector('.toolbar').textContent.includes('3922 segmentos')
+    && new URL(document.querySelector('.transcript-row a').href).searchParams.get('v') === 'tkx1X57ZvK0'`);
+  await evaluate('document.querySelector("[data-tab=hechos]").click()');
+  const endOfAntivenenos = expectedChapters.find(chapter => chapter.capitulo === 54).afirmaciones.at(-1);
+  await evaluate(`document.querySelector('#fact-${endOfAntivenenos.id} h3 a').click()`);
+  await ready('!!document.querySelector(".transcript-context .transcript-row")');
+  await check('El último registro de Antivenenos enlaza la cita exacta y el vídeo correspondiente', `document.querySelector('.quote').textContent === ${JSON.stringify(endOfAntivenenos.cita)}
+    && new URL(document.querySelector('.evidence a').href).searchParams.get('v') === 'tkx1X57ZvK0'
+    && [...document.querySelectorAll('.transcript-context .transcript-row p')].some(row => row.textContent === ${JSON.stringify(endOfAntivenenos.cita)})`);
   await route('#registro/51-094');
   await check('La entrega del orbe enlaza el vídeo y su transcripción','document.querySelector(".evidence a").href.includes("nNsgxNdReFk")&&document.querySelectorAll(".context-details .transcript-row").length>0');
   await route('#registro/41-023');

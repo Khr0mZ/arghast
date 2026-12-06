@@ -12,7 +12,7 @@ Base para revisar equivalencia: [42-069](../capitulos/42.md), [42-070](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### La acusación contra Bonnie
 

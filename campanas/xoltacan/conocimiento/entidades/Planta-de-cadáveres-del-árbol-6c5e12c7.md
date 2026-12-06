@@ -12,7 +12,7 @@ Base para revisar equivalencia: [50-038](../capitulos/50.md), [50-039](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Los cuerpos de la bolsa vegetal
 

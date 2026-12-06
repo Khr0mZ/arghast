@@ -8,11 +8,11 @@ Continuidad con la persona cortejada antes por Coyote, conservando grafía provi
 
 Etiquetas agrupadas: Angelique (persona de taberna Iktan, grafía provisional).
 
-Base para revisar equivalencia: [39-020](../capitulos/39.md), [45-007](../capitulos/45.md), [45-011](../capitulos/45.md), [46-057](../capitulos/46.md), [46-066](../capitulos/46.md), [47-007](../capitulos/47.md), [47-008](../capitulos/47.md), [47-009](../capitulos/47.md), [47-079](../capitulos/47.md), [47-080](../capitulos/47.md), [47-081](../capitulos/47.md), [47-090](../capitulos/47.md), [49-008](../capitulos/49.md), [49-019](../capitulos/49.md), [50-005](../capitulos/50.md), [50-086](../capitulos/50.md), [50-090](../capitulos/50.md), [50-091](../capitulos/50.md), [50-092](../capitulos/50.md), [50-093](../capitulos/50.md).
+Base para revisar equivalencia: [39-020](../capitulos/39.md), [45-007](../capitulos/45.md), [45-011](../capitulos/45.md), [46-057](../capitulos/46.md), [46-066](../capitulos/46.md), [47-007](../capitulos/47.md), [47-008](../capitulos/47.md), [47-009](../capitulos/47.md), [47-079](../capitulos/47.md), [47-080](../capitulos/47.md), [47-081](../capitulos/47.md), [47-090](../capitulos/47.md), [49-008](../capitulos/49.md), [49-019](../capitulos/49.md), [50-005](../capitulos/50.md), [50-086](../capitulos/50.md), [50-090](../capitulos/50.md), [50-091](../capitulos/50.md), [50-092](../capitulos/50.md), [50-093](../capitulos/50.md), [53-005](../capitulos/53.md), [53-006](../capitulos/53.md), [53-007](../capitulos/53.md), [53-010](../capitulos/53.md), [54-077](../capitulos/54.md), [54-087](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Los intentos de Coyote
 
@@ -49,6 +49,18 @@ Fuentes: [49-008 · Los Miaullidos y su encargada tabaxi](../capitulos/49.md) ·
 Tryel llega con una anciana a la que primero apenas dedica atención. La noticia de que prepara la llegada de un conde basta para que Angelique le reserve una habitación y le sirva buen vino. Espera que Oghma la recomiende y la presente al noble. Los papeles sellados quedan como garantía aparente de los gastos.
 
 Fuentes: [50-090 · Tryel presenta a Oghma en Los Miaullidos de Angelique](../capitulos/50.md) · 02:19:59.040 · [50-091 · Oghma se anuncia como emisaria de un conde](../capitulos/50.md) · 02:21:15.800 · [50-092 · Una habitación reservada y vino por una futura presentación](../capitulos/50.md) · 02:22:05.000 · [50-093 · El sello de Oghma da apariencia oficial a los gastos](../capitulos/50.md) · 02:23:30.240.
+
+### Dos clientas ante la barra
+
+Angelique sigue atendiendo a Oghma a pensión completa. Cuando Oghma pregunta por la muchacha de trenza azul que se pasa las horas estudiando, la tabernera critica sus botas. Le gusta más la idea de que Oghma la convenza de pedir otra consumición. La ronda corre a cargo de Tessa. Un golpe en la puerta hace levantar las orejas a la tabernera. Es Eldrath, que busca a su hermana y va derecho a la mesa de la exploradora.
+
+Fuentes: [53-005 · Oghma vive a pensión completa](../capitulos/53.md) · 00:03:41.159 · [53-006 · Una mesa llena de papeles y viales verdes](../capitulos/53.md) · 00:04:13.239 · [53-007 · Tesara se presenta a la recién llegada](../capitulos/53.md) · 00:06:20.280 · [53-008 · Una investigadora y una heroína de la savia](../capitulos/53.md) · 00:08:33.159 · [53-010 · Desde la mañana sin noticias de Tryel](../capitulos/53.md) · 00:10:23.399.
+
+### Servir las flores de los viajeros
+
+Al regreso de la expedición, Tryel e Ilikar llevan parte de la cosecha a la barra. Angelique acepta el pago de Ilikar, calienta el agua y les sirve dos tazas con pétalos triturados. Mientras se las entrega comenta que preparar las plantas la hizo bailar. Los dos beben antes de conocer la advertencia de Walulu.
+
+Fuentes: [54-077 · Ilikar paga por dos infusiones](../capitulos/54.md) · 02:21:56.680 · [54-087 · Tryel e Ilikar beben los pétalos triturados](../capitulos/54.md) · 02:36:08.359.
 
 ## Registros y evidencias
 
@@ -227,3 +239,59 @@ Tipo: `hecho_confirmado`.
 Oghma promete recomendar a Angelique y propone sellar los gastos. Saca el sello que llama del duque de Condemol y estampa varios papeles. Angelique admira el sello y sigue atendiendo a la visitante mientras impide que Tryel entre en la conversación.
 
 Conde y duque alternan en el diálogo y el subtítulo deforma el nombre. Sellar papeles no prueba un título, deuda exigible o pago posterior. El vídeo no describe un anillo ni una letra grabada.
+
+## [53-005 · Oghma vive a pensión completa](../capitulos/53.md) · 00:03:41.159
+
+Tipo: `declaracion_personaje`.
+
+Madame Oghma cuenta que disfruta de la pensión completa en la taberna, conoce a gente del pueblo y lleva una vida tranquila.
+
+La estancia continúa. Oghma no menciona una recomendación ya entregada al conde.
+
+## [53-006 · Una mesa llena de papeles y viales verdes](../capitulos/53.md) · 00:04:13.239
+
+Tipo: `hecho_confirmado`.
+
+Angelique sirve a Oghma en la barra. Cerca de ellas, una exploradora humana de trenza azul toma notas entre libros, papeles y viales de líquido verde. Oghma decide acercarse para que se tome una cerveza.
+
+El color del líquido es visible. No se identifica como una sustancia determinada.
+
+## [53-007 · Tesara se presenta a la recién llegada](../capitulos/53.md) · 00:06:20.280
+
+Tipo: `hecho_confirmado`.
+
+La exploradora, que había tomado a la anciana por la tabernera, se presenta como Tesara, Tessa para los amigos. Oghma le da su nombre y pide con un gesto dos copas a Angelique. Tessa dice que viene de Puerto de Espadas y que pasó varias semanas en la jungla antes de llegar allí.
+
+El lugar de origen y el tiempo de viaje proceden de la presentación de Tessa.
+
+## [53-010 · Desde la mañana sin noticias de Tryel](../capitulos/53.md) · 00:10:23.399
+
+Tipo: `hecho_confirmado`.
+
+Ya avanzada la tarde, Eldrath lleva horas sin ver a Tryel. Entra de golpe en la taberna y pregunta a Tessa por su hermana. Recuerda que en una desaparición anterior se marchó sola a la cueva del dragón.
+
+El recuerdo hace temer al elfo otro percance, pero aún ignora adónde ha ido Tryel.
+
+## [53-040 · Amigos escritos sobre la lana](../capitulos/53.md) · 01:04:17.559
+
+Tipo: `hecho_confirmado`.
+
+Tryel ha conseguido ovejas prestadas para el ejercicio. Les asigna nombres de conocidos, entre ellos Naór, la muchacha del bar y Oliver. A Tessa le disgusta que una lleve el nombre de su hermano. Tryel aclara a quien confunde a la tabernera con el animal que se trata de ovejas corrientes.
+
+La tabernera se menciona por su oficio. Oliver y Naór son nombres asignados a las ovejas, no participantes presentes en el ruedo.
+
+## [54-077 · Ilikar paga por dos infusiones](../capitulos/54.md) · 02:21:56.680
+
+Tipo: `hecho_confirmado`.
+
+Tryel e Ilikar acuden a la taberna con parte de las plantas. La elfa vacía los bolsillos para mostrar que no tiene dinero. Ilikar paga en plata. Angelique recibe las hojas, acepta preparar la infusión y va a calentar agua.
+
+
+
+## [54-087 · Tryel e Ilikar beben los pétalos triturados](../capitulos/54.md) · 02:36:08.359
+
+Tipo: `hecho_confirmado`.
+
+Angelique sirve agua caliente con pétalos triturados y cuenta que ha bailado mientras los preparaba. Tryel e Ilikar levantan sus tazas y beben de un trago.
+
+No se narra todavía qué efecto tiene beber la infusión. El hombre que Angelique echa de menos solo se describe como alguien que echa chispas.

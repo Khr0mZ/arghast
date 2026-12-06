@@ -12,7 +12,7 @@ Base para revisar equivalencia: [52-028](../capitulos/52.md), [52-029](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### El concierto que elige Lime
 

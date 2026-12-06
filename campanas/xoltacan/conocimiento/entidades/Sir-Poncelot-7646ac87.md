@@ -8,11 +8,11 @@ Mismo gnomo. Sus distintas monturas numeradas se conservan separadas.
 
 Etiquetas agrupadas: Sir Poncelot; Sir Poncelot (grafía confirmada por jugador).
 
-Base para revisar equivalencia: [03-008](../capitulos/03.md), [11-004](../capitulos/11.md), [42-001](../capitulos/42.md), [42-004](../capitulos/42.md), [42-009](../capitulos/42.md), [42-010](../capitulos/42.md), [42-013](../capitulos/42.md), [42-014](../capitulos/42.md), [42-025](../capitulos/42.md), [42-029](../capitulos/42.md), [42-036](../capitulos/42.md), [42-044](../capitulos/42.md), [42-045](../capitulos/42.md), [42-049](../capitulos/42.md), [42-051](../capitulos/42.md), [42-063](../capitulos/42.md), [42-067](../capitulos/42.md), [46-053](../capitulos/46.md), [46-057](../capitulos/46.md), [51-001](../capitulos/51.md), [51-013](../capitulos/51.md), [51-020](../capitulos/51.md), [51-026](../capitulos/51.md), [51-028](../capitulos/51.md), [51-033](../capitulos/51.md), [51-035](../capitulos/51.md), [51-042](../capitulos/51.md), [51-043](../capitulos/51.md), [51-061](../capitulos/51.md), [51-064](../capitulos/51.md), [51-069](../capitulos/51.md), [51-071](../capitulos/51.md), [51-075](../capitulos/51.md), [51-079](../capitulos/51.md), [51-085](../capitulos/51.md), [51-092](../capitulos/51.md), [51-093](../capitulos/51.md), [51-098](../capitulos/51.md).
+Base para revisar equivalencia: [03-008](../capitulos/03.md), [11-004](../capitulos/11.md), [42-001](../capitulos/42.md), [42-004](../capitulos/42.md), [42-009](../capitulos/42.md), [42-010](../capitulos/42.md), [42-013](../capitulos/42.md), [42-014](../capitulos/42.md), [42-025](../capitulos/42.md), [42-029](../capitulos/42.md), [42-036](../capitulos/42.md), [42-044](../capitulos/42.md), [42-045](../capitulos/42.md), [42-049](../capitulos/42.md), [42-051](../capitulos/42.md), [42-063](../capitulos/42.md), [42-067](../capitulos/42.md), [46-053](../capitulos/46.md), [46-057](../capitulos/46.md), [51-001](../capitulos/51.md), [51-013](../capitulos/51.md), [51-020](../capitulos/51.md), [51-026](../capitulos/51.md), [51-028](../capitulos/51.md), [51-033](../capitulos/51.md), [51-035](../capitulos/51.md), [51-042](../capitulos/51.md), [51-043](../capitulos/51.md), [51-061](../capitulos/51.md), [51-064](../capitulos/51.md), [51-069](../capitulos/51.md), [51-071](../capitulos/51.md), [51-075](../capitulos/51.md), [51-079](../capitulos/51.md), [51-085](../capitulos/51.md), [51-092](../capitulos/51.md), [51-093](../capitulos/51.md), [51-098](../capitulos/51.md), [54-010](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Un caballero y muchas Merlucillas
 
@@ -2417,3 +2417,11 @@ Tipo: `explicacion_director`.
 Mientras camina con Naór, Ilikar nota que recupera parte de su masa corporal y que las heridas pequeñas se cierran poco a poco. Naór le habla de Ione y Poncelot. Al hablar de su mal comienzo con la capitana, reconoce cuánto le molesta que la llamen gatita.
 
 El director indica una mejoría parcial.
+
+## [54-010 · Ilikar distingue a Archi de Sir Poncelot](../capitulos/54.md) · 00:11:20.040
+
+Tipo: `declaracion_personaje`.
+
+Después de recordar sus batallas y a los dos plasmoides que conoció, Ilikar distingue al gnomo de patas metálicas que según él quiso descuartizarlo del caballero que viaja con un gato. A este último lo identifica como Sir Poncelot y lo elogia como piloto y conquistador.
+
+Los títulos que adjudica al caballero y los números de sus hazañas son afirmaciones de Ilikar.

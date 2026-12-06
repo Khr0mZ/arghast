@@ -8,11 +8,11 @@ Colectivo de personas, distinto de la embarcación aunque comparta nombre.
 
 Etiquetas agrupadas: Zampaolas (tripulación).
 
-Base para revisar equivalencia: [03-015](../capitulos/03.md), [06-005](../capitulos/06.md), [42-005](../capitulos/42.md), [42-008](../capitulos/42.md), [42-013](../capitulos/42.md), [42-024](../capitulos/42.md), [42-027](../capitulos/42.md), [42-029](../capitulos/42.md), [42-036](../capitulos/42.md), [42-037](../capitulos/42.md), [42-044](../capitulos/42.md), [42-058](../capitulos/42.md), [42-063](../capitulos/42.md), [42-067](../capitulos/42.md), [46-002](../capitulos/46.md), [46-004](../capitulos/46.md), [46-006](../capitulos/46.md), [46-010](../capitulos/46.md), [46-014](../capitulos/46.md), [46-050](../capitulos/46.md), [46-053](../capitulos/46.md), [46-059](../capitulos/46.md), [46-060](../capitulos/46.md), [47-079](../capitulos/47.md), [49-009](../capitulos/49.md), [51-002](../capitulos/51.md), [51-003](../capitulos/51.md), [51-011](../capitulos/51.md), [51-013](../capitulos/51.md), [51-018](../capitulos/51.md), [51-019](../capitulos/51.md), [51-091](../capitulos/51.md), [51-092](../capitulos/51.md).
+Base para revisar equivalencia: [03-015](../capitulos/03.md), [06-005](../capitulos/06.md), [42-005](../capitulos/42.md), [42-008](../capitulos/42.md), [42-013](../capitulos/42.md), [42-024](../capitulos/42.md), [42-027](../capitulos/42.md), [42-029](../capitulos/42.md), [42-036](../capitulos/42.md), [42-037](../capitulos/42.md), [42-044](../capitulos/42.md), [42-058](../capitulos/42.md), [42-063](../capitulos/42.md), [42-067](../capitulos/42.md), [46-002](../capitulos/46.md), [46-004](../capitulos/46.md), [46-006](../capitulos/46.md), [46-010](../capitulos/46.md), [46-014](../capitulos/46.md), [46-050](../capitulos/46.md), [46-053](../capitulos/46.md), [46-059](../capitulos/46.md), [46-060](../capitulos/46.md), [47-079](../capitulos/47.md), [49-009](../capitulos/49.md), [51-002](../capitulos/51.md), [51-003](../capitulos/51.md), [51-011](../capitulos/51.md), [51-013](../capitulos/51.md), [51-018](../capitulos/51.md), [51-019](../capitulos/51.md), [51-091](../capitulos/51.md), [51-092](../capitulos/51.md), [54-018](../capitulos/54.md).
 
 ## Intereses y evolución
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Reunirse alrededor de un barco averiado
 
@@ -353,3 +353,13 @@ La tripulación rueda entre golpes y crujidos hasta que el Zampaolas se detiene.
 Tipo: `hecho_confirmado`.
 
 Mientras unos se levantan tras la caída y la capitana ayuda a Poncelot con los cabos de los que cuelga, los trillizos terminan de encender las luces. Naór salta sobre el suelo blando; Ione echa una cuerda para los siguientes y deja a los trillizos al cuidado del barco mientras salen los cuatro a buscar una salida.
+
+
+
+## [54-018 · Archi insiste en invitar a Molly](../capitulos/54.md) · 00:21:56.720
+
+Tipo: `hecho_confirmado`.
+
+Molly se encuentra en la barra con la tripulación del Zampaolas cerca. El gnomo de patas mecánicas se acerca por el taburete para ofrecerle otra bebida y la invitación le resulta molesta.
+
+Los tripulantes de la esquina no reciben nombres individuales.

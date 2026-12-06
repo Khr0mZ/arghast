@@ -1,6 +1,6 @@
 # Rol escrito · Xoltacan
 
-327 escenas con relato editorial y texto original completo. Fechas en horario de Madrid.
+328 escenas con relato editorial y texto original completo. Fechas en horario de Madrid.
 
 La ordenación utiliza las fechas originales de Twitch, las horas de referencia y la duración de los vídeos. Admite retrasos y conserva la incertidumbre de los días asumidos. Los pensamientos no se atribuyen a los demás personajes.
 
@@ -237,9 +237,10 @@ La ordenación utiliza las fechas originales de Twitch, las horas de referencia 
 | 2026-08-10 | [Zoltan pierde el control de sus rayos](escenas/x-1536490724164378715.md) | 49 |
 | 2026-08-13 | [Coyote guía a Oghma hasta el arroyo](escenas/x-1537510110232977481.md) | 11 |
 | 2026-08-13 | [Coyote pone a prueba el sello de Oghma](escenas/x-1537575075715485747.md) | 1 |
-| 2026-08-14 | [Naór e Ilikar comparten historias junto al lago](escenas/x-1537586608071770186.md) | 26 |
+| 2026-08-14 | [Naór e Ilikar comparten historias junto al lago](escenas/x-1537586608071770186.md) | 22 |
 | 2026-08-14 | [Dos cambiaformas se reconocen sin disfraces](escenas/x-1537587717364387901.md) | 13 |
 | 2026-08-14 | [Walulu atiende el veneno de Tessa y Eldrath](escenas/x-1537924729187606548.md) | 20 |
+| 2026-08-14 | [La respuesta de Naór sobre el emisario de Atlan](escenas/x-1537935049100632125.md) | 4 |
 | 2026-08-15 | [Una despedida y un beso bajo el lago](escenas/x-1537944402897674381.md) | 6 |
 | 2026-08-15 | [Las antitoxinas fallan y Walulu inicia un ritual](escenas/x-1537945553915089056.md) | 28 |
 | 2026-08-16 | [Archi registra las descargas de Zoltan](escenas/x-1538492122120855563.md) | 30 |

@@ -8,11 +8,11 @@ Molly/Moli es la capitana de Marina. Distinta de la sirena Marina.
 
 Etiquetas agrupadas: Molly (capitana de Marina); Molly (capitana de la Marina); Molly / Moli (capitana de Marina, grafía provisional).
 
-Base para revisar equivalencia: [05-008](../capitulos/05.md), [05-009](../capitulos/05.md), [23-001](../capitulos/23.md), [42-006](../capitulos/42.md), [42-011](../capitulos/42.md), [43-005](../capitulos/43.md), [43-010](../capitulos/43.md), [43-014](../capitulos/43.md), [43-015](../capitulos/43.md), [43-016](../capitulos/43.md), [43-020](../capitulos/43.md), [43-023](../capitulos/43.md), [43-026](../capitulos/43.md), [43-028](../capitulos/43.md), [43-029](../capitulos/43.md), [43-035](../capitulos/43.md), [43-041](../capitulos/43.md), [43-048](../capitulos/43.md), [43-055](../capitulos/43.md), [43-058](../capitulos/43.md), [43-059](../capitulos/43.md), [48-006](../capitulos/48.md), [48-017](../capitulos/48.md), [49-011](../capitulos/49.md), [49-012](../capitulos/49.md), [49-013](../capitulos/49.md), [49-014](../capitulos/49.md), [49-015](../capitulos/49.md), [49-016](../capitulos/49.md), [49-017](../capitulos/49.md), [49-018](../capitulos/49.md), [49-020](../capitulos/49.md), [49-024](../capitulos/49.md), [49-025](../capitulos/49.md), [49-044](../capitulos/49.md), [49-051](../capitulos/49.md), [49-058](../capitulos/49.md), [49-064](../capitulos/49.md), [49-079](../capitulos/49.md), [49-080](../capitulos/49.md), [49-088](../capitulos/49.md), [49-089](../capitulos/49.md), [49-091](../capitulos/49.md), [49-095](../capitulos/49.md), [49-099](../capitulos/49.md), [49-103](../capitulos/49.md), [49-113](../capitulos/49.md), [51-007](../capitulos/51.md), [51-015](../capitulos/51.md), [51-089](../capitulos/51.md), [51-094](../capitulos/51.md).
+Base para revisar equivalencia: [05-008](../capitulos/05.md), [05-009](../capitulos/05.md), [23-001](../capitulos/23.md), [42-006](../capitulos/42.md), [42-011](../capitulos/42.md), [43-005](../capitulos/43.md), [43-010](../capitulos/43.md), [43-014](../capitulos/43.md), [43-015](../capitulos/43.md), [43-016](../capitulos/43.md), [43-020](../capitulos/43.md), [43-023](../capitulos/43.md), [43-026](../capitulos/43.md), [43-028](../capitulos/43.md), [43-029](../capitulos/43.md), [43-035](../capitulos/43.md), [43-041](../capitulos/43.md), [43-048](../capitulos/43.md), [43-055](../capitulos/43.md), [43-058](../capitulos/43.md), [43-059](../capitulos/43.md), [48-006](../capitulos/48.md), [48-017](../capitulos/48.md), [49-011](../capitulos/49.md), [49-012](../capitulos/49.md), [49-013](../capitulos/49.md), [49-014](../capitulos/49.md), [49-015](../capitulos/49.md), [49-016](../capitulos/49.md), [49-017](../capitulos/49.md), [49-018](../capitulos/49.md), [49-020](../capitulos/49.md), [49-024](../capitulos/49.md), [49-025](../capitulos/49.md), [49-044](../capitulos/49.md), [49-051](../capitulos/49.md), [49-058](../capitulos/49.md), [49-064](../capitulos/49.md), [49-079](../capitulos/49.md), [49-080](../capitulos/49.md), [49-088](../capitulos/49.md), [49-089](../capitulos/49.md), [49-091](../capitulos/49.md), [49-095](../capitulos/49.md), [49-099](../capitulos/49.md), [49-103](../capitulos/49.md), [49-113](../capitulos/49.md), [51-007](../capitulos/51.md), [51-015](../capitulos/51.md), [51-089](../capitulos/51.md), [51-094](../capitulos/51.md), [54-001](../capitulos/54.md), [54-018](../capitulos/54.md), [54-088](../capitulos/54.md), [54-089](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Una capitana con vínculos en ambos bandos
 
@@ -97,6 +97,12 @@ Fuentes: [49-103 · Molly cuestiona que Eleanor siga tratando a Erandy como una 
 Un recuerdo de Molly permite a la compañía actuar sobre la interpretación de la profecía: Nox le había enseñado otra esfera. De ahí que sus compañeros vuelvan a por el Zampaolas y busquen en los restos de la batalla. El relato conserva por separado el Ojo que ya guardaba Molly y el que llevaba Nox.
 
 Fuentes: [51-007 · Molly recordó el Ojo que Nox le había enseñado](../capitulos/51.md) · 00:04:38.880 · [51-015 · Erandy ha indicado la zona de los pecios](../capitulos/51.md) · 00:18:37.080 · [51-089 · Entre varias esferas aparece la que lleva un ojo](../capitulos/51.md) · 03:17:08.520 · [51-094 · Archi entrega el orbe](../capitulos/51.md) · 03:22:36.199.
+
+### Una intervención en la barra
+
+Molly se encuentra junto a la tripulación del Zampaolas cuando Archi se acerca por el taburete a ofrecerle bebidas. Más tarde Eleanor la ve apartarlo mientras él insiste con flores, bebida e intenta tomarle un cabello. Cuando la caballera se interpone, acaba encerrada en un cofre y Archi continúa su cortejo.
+
+Fuentes: [54-018 · Archi insiste en invitar a Molly](../capitulos/54.md) · 00:21:56.720 · [54-088 · Eleanor busca a Erandy en la taberna](../capitulos/54.md) · 02:37:45.359 · [54-089 · Archi encierra a Eleanor en un cofre de otro plano](../capitulos/54.md) · 02:39:08.840.
 
 ## Registros y evidencias
 
@@ -867,3 +873,35 @@ Tipo: `explicacion_director`.
 Al recapitular la investigación del templo, el director recuerda que Poncelot extrajo de la profecía la pista de los dos Ojos. Molly recordaba haber visto uno en manos de Nox. Para seguir esa pista la expedición necesita recuperar el Zampaolas.
 
 El viaje al templo y la interpretación posterior se recapitulan juntos. Poncelot contribuyó a la interpretación; este pasaje no lo sitúa entre los expedicionarios del templo.
+
+## [54-001 · Eleanor intenta conocer la organización de Iktan](../capitulos/54.md) · 00:00:18.000
+
+Tipo: `declaracion_personaje`.
+
+Tras la visita al templo con Molly, Eleanor dedica sus días a averiguar quién dirige Iktan y a conocer a sus habitantes y comerciantes.
+
+Describe una indagación en curso, sin presentar una lista de autoridades.
+
+## [54-018 · Archi insiste en invitar a Molly](../capitulos/54.md) · 00:21:56.720
+
+Tipo: `hecho_confirmado`.
+
+Molly se encuentra en la barra con la tripulación del Zampaolas cerca. El gnomo de patas mecánicas se acerca por el taburete para ofrecerle otra bebida y la invitación le resulta molesta.
+
+Los tripulantes de la esquina no reciben nombres individuales.
+
+## [54-088 · Eleanor busca a Erandy en la taberna](../capitulos/54.md) · 02:37:45.359
+
+Tipo: `hecho_confirmado`.
+
+En busca de Erandy, Eleanor se encuentra a Ilikar y Tryel bebiendo. Ve al gnomo de patas mecánicas que trata de cortejar a Molly. Ella aparta a Archi, que le insiste con bebida y flores e intenta llevarse un cabello.
+
+Eleanor no encuentra allí a Erandy. El intento de tomar un pelo no confirma que lo consiga.
+
+## [54-089 · Archi encierra a Eleanor en un cofre de otro plano](../capitulos/54.md) · 02:39:08.840
+
+Tipo: `hecho_confirmado`.
+
+Eleanor intenta sujetar a Archi para que deje respirar a Molly. Él le pide que se marche. Después de que lo llame enano, hace aparecer un gran cofre mágico que se traga a la paladina y desaparece a otro plano. Archi continúa su cortejo.
+
+Alguien promete sacarla después, pero el capítulo termina con Eleanor dentro. El intercambio de la mesa sobre otra campaña no atribuye allí la escena.

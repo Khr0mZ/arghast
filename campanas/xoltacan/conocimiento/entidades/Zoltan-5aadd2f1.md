@@ -8,11 +8,11 @@ Nombre Zoltan sin tilde. No identificar como responsable de los cadáveres por m
 
 Etiquetas agrupadas: Zoltan.
 
-Base para revisar equivalencia: [46-019](../capitulos/46.md), [46-020](../capitulos/46.md), [46-021](../capitulos/46.md), [46-022](../capitulos/46.md), [46-023](../capitulos/46.md), [46-024](../capitulos/46.md), [46-025](../capitulos/46.md), [46-026](../capitulos/46.md), [46-028](../capitulos/46.md), [46-029](../capitulos/46.md), [46-030](../capitulos/46.md), [46-032](../capitulos/46.md), [46-034](../capitulos/46.md), [46-036](../capitulos/46.md), [46-041](../capitulos/46.md), [46-045](../capitulos/46.md), [46-048](../capitulos/46.md), [46-049](../capitulos/46.md), [46-050](../capitulos/46.md), [46-051](../capitulos/46.md), [46-052](../capitulos/46.md), [46-057](../capitulos/46.md), [46-066](../capitulos/46.md), [47-090](../capitulos/47.md).
+Base para revisar equivalencia: [46-019](../capitulos/46.md), [46-020](../capitulos/46.md), [46-021](../capitulos/46.md), [46-022](../capitulos/46.md), [46-023](../capitulos/46.md), [46-024](../capitulos/46.md), [46-025](../capitulos/46.md), [46-026](../capitulos/46.md), [46-028](../capitulos/46.md), [46-029](../capitulos/46.md), [46-030](../capitulos/46.md), [46-032](../capitulos/46.md), [46-034](../capitulos/46.md), [46-036](../capitulos/46.md), [46-041](../capitulos/46.md), [46-045](../capitulos/46.md), [46-048](../capitulos/46.md), [46-049](../capitulos/46.md), [46-050](../capitulos/46.md), [46-051](../capitulos/46.md), [46-052](../capitulos/46.md), [46-057](../capitulos/46.md), [46-066](../capitulos/46.md), [47-090](../capitulos/47.md), [54-037](../capitulos/54.md).
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### El cautivo entre los cadáveres
 
@@ -43,6 +43,12 @@ Fuentes: [46-048 · Ione reprocha a Zoltan el daño eléctrico y le da libertad 
 Angelique cuenta a Patata que ha llegado un hombre de torso desnudo, herida y chispas con quien estuvo el día anterior. Lo nombra Zoltan y promete presentárselo. Su testimonio amplía la circulación del nombre, sin explicar las marcas, la electricidad o el pasado del recién llegado.
 
 Fuentes: [47-090 · Angelique cuenta a Patata su encuentro con Zoltan](../capitulos/47.md) · 02:17:15.880.
+
+### Lo que Eleanor cuenta de la caza
+
+En el camino por la jungla, Eleanor incluye entre sus cacerías dos dinosaurios grandes abatidos con ayuda de Zoltan. Ilikar lo confunde con el maestro Tortas. La caballera aclara que se refiere al hombre que lanza rayos.
+
+Fuentes: [54-037 · Los cuatro dinosaurios que recuerda Eleanor](../capitulos/54.md) · 00:57:40.839.
 
 ## Registros y evidencias
 
@@ -261,3 +267,11 @@ Tipo: `declaracion_personaje`.
 Patata intenta cortejar a la encargada, que deriva la conversación hacia un recién llegado de torso desnudo, herida y chispas. Dice que estuvo con él el día anterior, promete presentárselo y finalmente lo nombra Zoltan. Lo describe mientras Patata sigue en la taberna; Tesara y el felino regresan de hablar con Walulu y Chopito continúa la imitación de Tortas en el cierre.
 
 No se representa una nueva aparición de Zoltan ni la presentación prometida. La expresión «ayer» pertenece al testimonio de Angelique; no sirve por sí sola para cerrar un calendario. Las comparaciones de mesa con otros personajes o campañas no incorporan sus identidades a Xoltacan.
+
+## [54-037 · Los cuatro dinosaurios que recuerda Eleanor](../capitulos/54.md) · 00:57:40.839
+
+Tipo: `declaracion_personaje`.
+
+Eleanor cuenta que ha matado cuatro dinosaurios grandes. Atribuye uno al cañón, otro a su espada y los otros dos a la ayuda de Zoltan. Ilikar, que solo cuenta uno en su haber, confunde a Zoltan con el maestro Tortas hasta que ella menciona los rayos.
+
+Las bajas y sus circunstancias son un recuerdo contado en el camino. Zoltan y Tortas solo aparecen en la conversación.

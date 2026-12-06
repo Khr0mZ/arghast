@@ -1,5 +1,5 @@
 {
-  "revisado_hasta": 52,
+  "revisado_hasta": 54,
   "entidades": {
     "Atlan": [
       {
@@ -373,6 +373,32 @@
           "50-092",
           "50-093"
         ]
+      },
+      {
+        "titulo": "De la ronda de Oghma a la vuelta de Tryel",
+        "texto": "Angelique sigue dando pensión completa a Oghma. Desde la barra, la anciana invita a hablar a Tessa, que ha repartido sobre una mesa sus notas, sus libros y unos viales verdes. La búsqueda de Tryel comienza cuando Eldrath irrumpe en el local y se acerca a ellas. Al acabar la jornada, Tryel se sienta con Oghma a contarle cómo hizo las vallas. Desde la ventana, la anciana todavía alcanza a guiar a su eco para que acompañe a Tentacol.",
+        "referencias": [
+          "53-005",
+          "53-006",
+          "53-009",
+          "53-010",
+          "53-012",
+          "53-078",
+          "53-079"
+        ]
+      },
+      {
+        "titulo": "Los dos pedidos del goliat",
+        "texto": "Antes del viaje, la tabernera sirve a Ilikar un chuletón y a Eldrath la fruta que acaba compartiendo con Tryel. Tras la cosecha, el goliat vuelve con la elfa y deja plata para que Angelique prepare dos tazas con los pétalos. Los clientes beben mientras, en la misma sala, Eleanor intenta apartar a Archi de Molly y el gnomo la encierra en su cofre.",
+        "referencias": [
+          "54-018",
+          "54-019",
+          "54-020",
+          "54-077",
+          "54-087",
+          "54-088",
+          "54-089"
+        ]
       }
     ],
     "Forja del Águila de Sangre": [
@@ -719,6 +745,30 @@
           "52-073",
           "52-074",
           "52-075"
+        ]
+      },
+      {
+        "titulo": "Una pista en la linde",
+        "texto": "La ciudad da cabida al gnomo de la ballena y a los nuevos plasmoides mientras sus habitantes siguen reforzando los muros. Algunos vecinos ayudan a Tryel y Chopito con las vallas y con la captura del estegosaurio. Al campo acuden cuatro compañeros y regresan dos heridos. Desde la ventana de la taberna, Oghma ayuda a Tentacol a entrar en el agua. Eldrath lleva a Tessa al templo de Walulu.",
+        "referencias": [
+          "53-001",
+          "53-004",
+          "53-019",
+          "53-056",
+          "53-078",
+          "53-079",
+          "53-080"
+        ]
+      },
+      {
+        "titulo": "El suelo arrasado y las plantas de la ciudad",
+        "texto": "Los hermanos entrenan en una zona estéril cuya destrucción la leyenda atribuye al aliento de un dragón de hace casi doscientos años. La expedición sale desde Iktan hacia las ruinas y trae sus muestras al templo. Por contraste con aquel estanque, el recién llegado Zelatros ve en las calles otras plantas de colores que crecen únicamente en la ciudad, con insectos que llevan el polen de unas a otras.",
+        "referencias": [
+          "54-005",
+          "54-006",
+          "54-023",
+          "54-078",
+          "54-084"
         ]
       }
     ],
@@ -1210,6 +1260,14 @@
           "45-015",
           "45-019"
         ]
+      },
+      {
+        "titulo": "Un último trecho hasta el agua",
+        "texto": "A la vuelta del entrenamiento, Tentacol dice que se está secando y que necesita sumergirse en el lago junto a Iktan. Oghma le echa un chorro de agua, pero Tentacol insiste en que necesita llegar al lago. La anciana se queda cerca de la ventana y envía a su eco para que Tentacol pueda apoyarse en él al entrar en el lago.",
+        "referencias": [
+          "53-077",
+          "53-079"
+        ]
       }
     ],
     "Ruinas del ataque al escuadrón sirénido": [
@@ -1440,6 +1498,13 @@
           "48-127",
           "48-128"
         ]
+      },
+      {
+        "titulo": "La investigación continúa en Iktan",
+        "texto": "Eldrath guarda un propósito para el veneno que recogió al salir de la cueva. En Iktan entrega su frasco al alquimista y le pide que investigue cómo preparar pociones que los protejan de ese veneno. Con la muestra en otras manos, el elfo puede ocuparse de los preparativos contra el dragón.",
+        "referencias": [
+          "53-003"
+        ]
       }
     ],
     "Templo yuan-ti del mapa de Walulu": [
@@ -1631,6 +1696,62 @@
           "52-052",
           "52-057",
           "52-065"
+        ]
+      }
+    ],
+    "Campo de entrenamiento de Tryel y Chopito": [
+      {
+        "titulo": "Un dragón hecho de tinta, cuerdas y lonas",
+        "texto": "En la linde de Iktan, Tryel y Chopito han preparado un ruedo con estacas y un parapeto de cajas y barriles. Cada recinto simula un peligro distinto. El aliento sale por un embudo, el coletazo lo da una bola que gira en torno a un mástil y un juego de lonas reproduce el golpe de las alas. Las ovejas prestadas hacen de amigos en peligro. En el laberinto toca seguir una cuerda y orientarse a ciegas. Para la prueba final, los vecinos han ayudado a capturar un estegosaurio. La caída del animal muerto convierte el último cercado en un combate contra dos wyverns.",
+        "referencias": [
+          "53-019",
+          "53-021",
+          "53-026",
+          "53-034",
+          "53-035",
+          "53-039",
+          "53-040",
+          "53-041",
+          "53-048",
+          "53-051",
+          "53-054",
+          "53-056",
+          "53-057",
+          "53-058"
+        ]
+      },
+      {
+        "titulo": "La ayuda que ofrece Eldrath",
+        "texto": "Eldrath recuerda que, después de las pruebas, felicitó a Tryel por haberlas organizado. Se incorpora al trabajo para mejorar y acondicionar el campo junto a su hermana. Eldrath y Tryel también retoman los duelos de práctica en la zona arrasada de la ciudad.",
+        "referencias": [
+          "54-003"
+        ]
+      }
+    ],
+    "Ruinas del estanque de las flores": [
+      {
+        "titulo": "Lo que Walulu recuerda del manantial",
+        "texto": "Walulu cuenta que junto al pantano hubo una civilización con un manantial al que se tenía por bendito. Según su relato, tras los desastres los cuerpos de la tribu terminaron en él y aparecieron plantas capaces de alterar a las de alrededor. Indica a Eldrath dónde buscar unas flores de tres colores. La expedición tarda días en llegar y halla columnas caídas, esculturas y muros invadidos por la selva. El agua conserva un brillo bajo los tonos pardos y rojos.",
+        "referencias": [
+          "54-014",
+          "54-015",
+          "54-016",
+          "54-040",
+          "54-041"
+        ]
+      },
+      {
+        "titulo": "Una expedición entre los dos tipos de depredadores",
+        "texto": "Al acercarse a la orilla, Eleanor pisa una masa que la ciega y Zelatros encuentra unas raíces que lo arrastran hacia una gran boca. El combate recorre ambos lados del agua. Ilikar entra en el estanque hasta las rodillas y, cuando todo se calma, Tryel mira bajo la superficie. La recolección de pétalos y estambres termina con varias nubes de polen que obligan a los compañeros a bailar.",
+        "referencias": [
+          "54-044",
+          "54-045",
+          "54-048",
+          "54-056",
+          "54-070",
+          "54-071",
+          "54-072",
+          "54-075"
         ]
       }
     ]

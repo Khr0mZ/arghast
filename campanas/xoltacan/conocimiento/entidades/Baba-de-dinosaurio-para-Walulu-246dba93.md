@@ -8,11 +8,11 @@ La muestra queda en tarros. Su utilidad para elaborar un remedio se expresa como
 
 Etiquetas agrupadas: Baba de dinosaurio para Walulu.
 
-Base para revisar equivalencia: [52-009](../capitulos/52.md), [52-010](../capitulos/52.md), [52-041](../capitulos/52.md).
+Base para revisar equivalencia: [52-009](../capitulos/52.md), [52-010](../capitulos/52.md), [52-041](../capitulos/52.md), [54-004](../capitulos/54.md).
 
 ## Origen y recorrido
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### Del estanque al altar
 
@@ -85,3 +85,11 @@ Tipo: `hecho_confirmado`.
 Walulu recoge baba del suelo con unos tarros, la remueve y la prueba bajo la máscara. A su juicio procede de un ejemplar de edad avanzada y podría servir. Agradece a los plasmoides haber ayudado a Naór y al pueblo, les da la bienvenida y les ofrece ayuda.
 
 La entrega se completa; la edad del animal es una apreciación de Walulu. Su juicio favorable aún no prueba que el preparado funcione.
+
+## [54-004 · Ilikar recuerda la cita con Naór](../capitulos/54.md) · 00:02:28.480
+
+Tipo: `declaracion_personaje`.
+
+El goliat recuerda la búsqueda de baba para Walulu, el encuentro con los dos visitantes y la noche que pasó con Naór. Explica que después siguió entrenando y volvió a intentar pescar.
+
+Los detalles de la cita se conservan en el rol escrito.

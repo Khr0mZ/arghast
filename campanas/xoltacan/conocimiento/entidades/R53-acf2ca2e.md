@@ -12,7 +12,7 @@ Base para revisar equivalencia: [51-058](../capitulos/51.md), [51-084](../capitu
 
 ## Su historia en Xoltacan
 
-Relato revisado hasta el capítulo 52.
+Relato revisado hasta el capítulo 54.
 
 ### La primera canción y el final de la pelea
 

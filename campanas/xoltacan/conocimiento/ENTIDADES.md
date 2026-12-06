@@ -325,6 +325,13 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:21:15.800: Oghma se anuncia como emisaria de un conde ([50-091](capitulos/50.md)).
 - Cap. 50, 02:22:05.000: Una habitación reservada y vino por una futura presentación ([50-092](capitulos/50.md)).
 - Cap. 50, 02:23:30.240: El sello de Oghma da apariencia oficial a los gastos ([50-093](capitulos/50.md)).
+- Cap. 53, 00:03:41.159: Oghma vive a pensión completa ([53-005](capitulos/53.md)).
+- Cap. 53, 00:04:13.239: Una mesa llena de papeles y viales verdes ([53-006](capitulos/53.md)).
+- Cap. 53, 00:06:20.280: Tesara se presenta a la recién llegada ([53-007](capitulos/53.md)).
+- Cap. 53, 00:10:23.399: Desde la mañana sin noticias de Tryel ([53-010](capitulos/53.md)).
+- Cap. 53, 01:04:17.559: Amigos escritos sobre la lana ([53-040](capitulos/53.md)).
+- Cap. 54, 02:21:56.680: Ilikar paga por dos infusiones ([54-077](capitulos/54.md)).
+- Cap. 54, 02:36:08.359: Tryel e Ilikar beben los pétalos triturados ([54-087](capitulos/54.md)).
 
 ## Angélica Thunder
 
@@ -376,6 +383,11 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 52, 00:08:35.959: Agua para el goliat ([52-006](capitulos/52.md)).
 - Cap. 52, 00:15:39.519: Una pasta que hay que masticar media hora ([52-011](capitulos/52.md)).
 - Cap. 52, 00:18:04.280: Ilikar acepta el viaje y Archi se presenta ([52-012](capitulos/52.md)).
+- Cap. 53, 00:00:00.240: Iktan recibe a los viajeros de otros planos ([53-001](capitulos/53.md)).
+- Cap. 54, 00:11:20.040: Ilikar distingue a Archi de Sir Poncelot ([54-010](capitulos/54.md)).
+- Cap. 54, 00:21:56.720: Archi insiste en invitar a Molly ([54-018](capitulos/54.md)).
+- Cap. 54, 02:37:45.359: Eleanor busca a Erandy en la taberna ([54-088](capitulos/54.md)).
+- Cap. 54, 02:39:08.840: Archi encierra a Eleanor en un cofre de otro plano ([54-089](capitulos/54.md)).
 
 ## Armin
 
@@ -831,6 +843,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 52, 01:59:42.880: Dos recipientes vivos para la muestra ([52-070](capitulos/52.md)).
 - Cap. 52, 02:05:22.320: Las presentaciones de los dos plasmoides ([52-073](capitulos/52.md)).
 - Cap. 52, 02:07:32.360: Walulu acepta la baba en sus tarros ([52-074](capitulos/52.md)).
+- Cap. 54, 00:02:28.480: Ilikar recuerda la cita con Naór ([54-004](capitulos/54.md)).
 
 ## Babs
 
@@ -881,6 +894,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 51, 03:26:01.040: La anciana se lleva la chocolatina ([51-097](capitulos/51.md)).
 - Cap. 51, 03:26:35.120: La espera termina en los camarotes y junto a la alfombra ([51-098](capitulos/51.md)).
 - Cap. 52, 00:02:06.159: El desembarco tras la visita a Archi ([52-002](capitulos/52.md)).
+- Cap. 53, 00:00:00.240: Iktan recibe a los viajeros de otros planos ([53-001](capitulos/53.md)).
 
 ## Beso de sirena
 
@@ -1201,6 +1215,36 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 51, 01:04:55.240: Naór ayuda a Citlali a cruzar ([51-032](capitulos/51.md)).
 - Cap. 51, 01:06:49.640: El puño mecánico cede ante el escudo ([51-033](capitulos/51.md)).
 
+## Campo de entrenamiento de Tryel y Chopito
+
+- Cap. 53, 00:27:15.640: Los dos desaparecidos invitan al grupo a probar su obra ([53-018](capitulos/53.md)).
+- Cap. 53, 00:28:50.640: Un ring en la linde de Iktan ([53-019](capitulos/53.md)).
+- Cap. 53, 00:30:34.799: Cada cual ocupa su puesto ([53-020](capitulos/53.md)).
+- Cap. 53, 00:32:49.000: El embudo de Chopito alcanza a Oghma ([53-021](capitulos/53.md)).
+- Cap. 53, 00:35:04.160: Si uno falla, fallan todos ([53-022](capitulos/53.md)).
+- Cap. 53, 00:38:57.400: Eldrath tapona el embudo ([53-024](capitulos/53.md)).
+- Cap. 53, 00:40:43.880: La última descarga cae como lluvia ([53-025](capitulos/53.md)).
+- Cap. 53, 00:43:06.480: La árbitra anuncia la prueba del coletazo ([53-026](capitulos/53.md)).
+- Cap. 53, 00:45:01.440: Un pulpo con gafas de aviador ([53-027](capitulos/53.md)).
+- Cap. 53, 00:55:35.799: Un fallo en la libreta de Tryel ([53-034](capitulos/53.md)).
+- Cap. 53, 00:57:24.200: Las lonas imitarán las alas ([53-035](capitulos/53.md)).
+- Cap. 53, 01:02:42.359: Tryel aprueba el ejercicio y Chopito acaba mareado ([53-039](capitulos/53.md)).
+- Cap. 53, 01:04:17.559: Amigos escritos sobre la lana ([53-040](capitulos/53.md)).
+- Cap. 53, 01:06:50.880: Una oveja llamada Pinky ([53-041](capitulos/53.md)).
+- Cap. 53, 01:16:10.159: Tryel ve dentro de la oscuridad de su hermano ([53-046](capitulos/53.md)).
+- Cap. 53, 01:19:20.159: La prueba de perder al dragón de vista ([53-048](capitulos/53.md)).
+- Cap. 53, 01:24:22.360: Tryel hace callar el laberinto ([53-051](capitulos/53.md)).
+- Cap. 53, 01:28:13.199: El eco y la cuerda llevan al grupo al norte ([53-054](capitulos/53.md)).
+- Cap. 53, 01:29:33.719: Tryel le pide más colaboración a su hermano ([53-055](capitulos/53.md)).
+- Cap. 53, 01:30:56.400: La aldea ayuda a preparar el ring ([53-056](capitulos/53.md)).
+- Cap. 53, 01:32:38.719: El estegosaurio cae muerto delante de Tryel ([53-057](capitulos/53.md)).
+- Cap. 53, 01:33:27.520: Dos wyverns sobre el recinto ([53-058](capitulos/53.md)).
+- Cap. 53, 01:56:12.719: Tryel y el nuevo eco contienen la última carga ([53-070](capitulos/53.md)).
+- Cap. 53, 02:02:41.239: Tryel discute con Eldrath sobre el resultado ([53-072](capitulos/53.md)).
+- Cap. 53, 02:05:42.639: Oghma defiende el trabajo de Tryel ([53-074](capitulos/53.md)).
+- Cap. 53, 02:11:40.760: Un apoyo hasta el lago ([53-079](capitulos/53.md)).
+- Cap. 54, 00:02:05.399: Los hermanos vuelven a trabajar juntos en el campo ([54-003](capitulos/54.md)).
+
 ## Caparazón del Devorafango
 
 - Cap. 44, 01:31:52.080: Ayoto y Tlachka arrastran el cadáver hacia Cuicapalli ([44-047](capitulos/44.md)).
@@ -1333,6 +1377,42 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 00:51:04.559: La explicación de Chopito depende de quién pueda entenderlo ([50-036](capitulos/50.md)).
 - Cap. 50, 02:03:02.040: La expedición decide llevar a Walulu la escasa muestra ([50-077](capitulos/50.md)).
 - Cap. 50, 02:24:31.760: Tentacol y Chopito regresan al agua; Tortas, a la roca ([50-094](capitulos/50.md)).
+- Cap. 53, 00:01:03.760: Tentacol sopesa el poder del dragón ([53-002](capitulos/53.md)).
+- Cap. 53, 00:16:32.560: Tentacol sale sin órdenes de Chopito ([53-013](capitulos/53.md)).
+- Cap. 53, 00:18:08.760: Un patrón al que le faltan súbditos ([53-014](capitulos/53.md)).
+- Cap. 53, 00:25:25.799: Tryel sale de la maleza con Chopito en la cabeza ([53-017](capitulos/53.md)).
+- Cap. 53, 00:27:15.640: Los dos desaparecidos invitan al grupo a probar su obra ([53-018](capitulos/53.md)).
+- Cap. 53, 00:28:50.640: Un ring en la linde de Iktan ([53-019](capitulos/53.md)).
+- Cap. 53, 00:30:34.799: Cada cual ocupa su puesto ([53-020](capitulos/53.md)).
+- Cap. 53, 00:32:49.000: El embudo de Chopito alcanza a Oghma ([53-021](capitulos/53.md)).
+- Cap. 53, 00:35:04.160: Si uno falla, fallan todos ([53-022](capitulos/53.md)).
+- Cap. 53, 00:37:54.240: Un dracónido en el lugar de Oghma ([53-023](capitulos/53.md)).
+- Cap. 53, 00:38:57.400: Eldrath tapona el embudo ([53-024](capitulos/53.md)).
+- Cap. 53, 00:40:43.880: La última descarga cae como lluvia ([53-025](capitulos/53.md)).
+- Cap. 53, 00:43:06.480: La árbitra anuncia la prueba del coletazo ([53-026](capitulos/53.md)).
+- Cap. 53, 00:45:01.440: Un pulpo con gafas de aviador ([53-027](capitulos/53.md)).
+- Cap. 53, 00:46:10.160: El pergamino agranda a Chopito ([53-028](capitulos/53.md)).
+- Cap. 53, 00:49:07.280: La primera pasada se salva por poco ([53-030](capitulos/53.md)).
+- Cap. 53, 00:51:10.440: Ocho tentáculos para la segunda vuelta ([53-031](capitulos/53.md)).
+- Cap. 53, 00:51:46.480: Eldrath y Tessa pactan ayudarse ([53-032](capitulos/53.md)).
+- Cap. 53, 00:53:55.480: Los polvos acaban sobre quienes los lanzan ([53-033](capitulos/53.md)).
+- Cap. 53, 00:55:35.799: Un fallo en la libreta de Tryel ([53-034](capitulos/53.md)).
+- Cap. 53, 00:57:24.200: Las lonas imitarán las alas ([53-035](capitulos/53.md)).
+- Cap. 53, 01:00:27.640: Un pergamino refuerza el vendaval ([53-037](capitulos/53.md)).
+- Cap. 53, 01:02:42.359: Tryel aprueba el ejercicio y Chopito acaba mareado ([53-039](capitulos/53.md)).
+- Cap. 53, 01:06:50.880: Una oveja llamada Pinky ([53-041](capitulos/53.md)).
+- Cap. 53, 01:07:55.240: El primer lanzamiento se queda vacío ([53-042](capitulos/53.md)).
+- Cap. 53, 01:12:40.320: La ronda de la araña ([53-044](capitulos/53.md)).
+- Cap. 53, 01:13:37.719: Tinta y humo para seguir al pulpo invisible ([53-045](capitulos/53.md)).
+- Cap. 53, 01:16:10.159: Tryel ve dentro de la oscuridad de su hermano ([53-046](capitulos/53.md)).
+- Cap. 53, 01:17:00.120: El pulpo aterriza en la cara de Eldrath ([53-047](capitulos/53.md)).
+- Cap. 53, 01:19:20.159: La prueba de perder al dragón de vista ([53-048](capitulos/53.md)).
+- Cap. 53, 01:24:22.360: Tryel hace callar el laberinto ([53-051](capitulos/53.md)).
+- Cap. 53, 01:29:33.719: Tryel le pide más colaboración a su hermano ([53-055](capitulos/53.md)).
+- Cap. 53, 01:30:56.400: La aldea ayuda a preparar el ring ([53-056](capitulos/53.md)).
+- Cap. 53, 01:32:38.719: El estegosaurio cae muerto delante de Tryel ([53-057](capitulos/53.md)).
+- Cap. 53, 01:51:48.000: Tentacol derriba a uno y cae al retirarse ([53-068](capitulos/53.md)).
+- Cap. 53, 02:06:45.880: Chopito pone su propia nota en acuano ([53-075](capitulos/53.md)).
 
 ## Cinco reyes piratas
 
@@ -1785,6 +1865,25 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:06:29.760: Tryel vuelve a Iktan sin que el grupo perciba al dragón ([50-079](capitulos/50.md)).
 - Cap. 50, 02:10:55.840: El olor a muerte del árbol difiere de los venenos conocidos ([50-082](capitulos/50.md)).
 - Cap. 50, 02:19:08.080: Walulu no puede identificar una tercera amenaza ([50-089](capitulos/50.md)).
+- Cap. 53, 00:01:03.760: Tentacol sopesa el poder del dragón ([53-002](capitulos/53.md)).
+- Cap. 53, 00:02:06.840: La muestra de la cueva llega al alquimista ([53-003](capitulos/53.md)).
+- Cap. 53, 00:02:45.720: Tessa abastece a las guardias y estudia con Walulu ([53-004](capitulos/53.md)).
+- Cap. 53, 00:10:23.399: Desde la mañana sin noticias de Tryel ([53-010](capitulos/53.md)).
+- Cap. 53, 00:14:12.519: Tessa recoge sus notas y sale con Eldrath ([53-012](capitulos/53.md)).
+- Cap. 53, 00:28:50.640: Un ring en la linde de Iktan ([53-019](capitulos/53.md)).
+- Cap. 53, 01:19:20.159: La prueba de perder al dragón de vista ([53-048](capitulos/53.md)).
+- Cap. 53, 02:13:06.079: Walulu examina las heridas del aguijón ([53-080](capitulos/53.md)).
+- Cap. 54, 00:13:22.199: El veneno de la guarida y la defensa contra el dragón ([54-011](capitulos/54.md)).
+- Cap. 54, 00:16:25.959: Walulu trata a Tesara con magia feérica ([54-013](capitulos/54.md)).
+- Cap. 54, 02:19:54.000: Eldrath pide flores para Walulu y para las pociones ([54-076](capitulos/54.md)).
+- Cap. 54, 02:25:04.640: Walulu explica para qué quiere las flores ([54-079](capitulos/54.md)).
+- Cap. 54, 02:25:46.920: Un escudo y un herborista para enfrentar al dragón ([54-080](capitulos/54.md)).
+- Cap. 54, 02:35:04.399: Primero tendrá que clasificar las plantas ([54-086](capitulos/54.md)).
+
+## Cofre extraplanar de Archi
+
+- Cap. 54, 02:39:08.840: Archi encierra a Eleanor en un cofre de otro plano ([54-089](capitulos/54.md)).
+- Cap. 54, 02:41:22.560: El baño de Eldrath y los desenlaces pendientes ([54-090](capitulos/54.md)).
 
 ## Colegio de Iktan
 
@@ -2018,6 +2117,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 48, 03:11:50.560: Tesara detecta el mismo rastro en toda la cámara ([48-123](capitulos/48.md)).
 - Cap. 48, 03:20:48.760: Coyote obtiene veneno del colmillo restante ([48-127](capitulos/48.md)).
 - Cap. 48, 03:21:47.680: Los compañeros abandonan la cueva heridos ([48-128](capitulos/48.md)).
+- Cap. 54, 00:13:22.199: El veneno de la guarida y la defensa contra el dragón ([54-011](capitulos/54.md)).
 
 ## Criatura serpentina que ataca al corcel
 
@@ -2132,6 +2232,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 48, 03:18:45.600: Eldrath llena su cantimplora de veneno ([48-125](capitulos/48.md)).
 - Cap. 48, 03:19:49.239: Tesara recoge una segunda muestra de las pozas ([48-126](capitulos/48.md)).
 - Cap. 48, 03:21:47.680: Los compañeros abandonan la cueva heridos ([48-128](capitulos/48.md)).
+- Cap. 53, 00:02:06.840: La muestra de la cueva llega al alquimista ([53-003](capitulos/53.md)).
 
 ## Cuicapalli
 
@@ -2351,6 +2452,23 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:19:59.040: Tryel presenta a Oghma en Los Miaullidos de Angelique ([50-090](capitulos/50.md)).
 - Cap. 50, 02:22:05.000: Una habitación reservada y vino por una futura presentación ([50-092](capitulos/50.md)).
 - Cap. 50, 02:23:30.240: El sello de Oghma da apariencia oficial a los gastos ([50-093](capitulos/50.md)).
+- Cap. 53, 00:03:41.159: Oghma vive a pensión completa ([53-005](capitulos/53.md)).
+- Cap. 53, 00:04:13.239: Una mesa llena de papeles y viales verdes ([53-006](capitulos/53.md)).
+- Cap. 53, 00:06:20.280: Tesara se presenta a la recién llegada ([53-007](capitulos/53.md)).
+- Cap. 53, 00:08:33.159: Una investigadora y una heroína de la savia ([53-008](capitulos/53.md)).
+- Cap. 53, 00:09:48.000: El conde del que habla Oghma sigue ausente ([53-009](capitulos/53.md)).
+- Cap. 53, 00:10:23.399: Desde la mañana sin noticias de Tryel ([53-010](capitulos/53.md)).
+- Cap. 53, 00:12:33.800: Oghma se ofrece a ayudar a su nueva amiga ([53-011](capitulos/53.md)).
+- Cap. 53, 00:14:12.519: Tessa recoge sus notas y sale con Eldrath ([53-012](capitulos/53.md)).
+- Cap. 53, 02:10:35.679: Los viajeros toman caminos distintos en Iktan ([53-078](capitulos/53.md)).
+- Cap. 53, 02:11:40.760: Un apoyo hasta el lago ([53-079](capitulos/53.md)).
+- Cap. 54, 00:21:56.720: Archi insiste en invitar a Molly ([54-018](capitulos/54.md)).
+- Cap. 54, 00:23:04.720: Un chuletón antes de salir ([54-019](capitulos/54.md)).
+- Cap. 54, 00:24:00.279: Tryel come la fruta de su hermano ([54-020](capitulos/54.md)).
+- Cap. 54, 02:21:56.680: Ilikar paga por dos infusiones ([54-077](capitulos/54.md)).
+- Cap. 54, 02:36:08.359: Tryel e Ilikar beben los pétalos triturados ([54-087](capitulos/54.md)).
+- Cap. 54, 02:37:45.359: Eleanor busca a Erandy en la taberna ([54-088](capitulos/54.md)).
+- Cap. 54, 02:39:08.840: Archi encierra a Eleanor en un cofre de otro plano ([54-089](capitulos/54.md)).
 
 ## Eldrath
 
@@ -2538,6 +2656,107 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 00:26:25.440: Tryel sabe por Tesara que el dragón busca a los hermanos ([50-020](capitulos/50.md)).
 - Cap. 50, 01:55:52.719: Tryel acaba con la resistencia junto al árbol ([50-071](capitulos/50.md)).
 - Cap. 50, 02:06:29.760: Tryel vuelve a Iktan sin que el grupo perciba al dragón ([50-079](capitulos/50.md)).
+- Cap. 53, 00:02:06.840: La muestra de la cueva llega al alquimista ([53-003](capitulos/53.md)).
+- Cap. 53, 00:10:23.399: Desde la mañana sin noticias de Tryel ([53-010](capitulos/53.md)).
+- Cap. 53, 00:12:33.800: Oghma se ofrece a ayudar a su nueva amiga ([53-011](capitulos/53.md)).
+- Cap. 53, 00:14:12.519: Tessa recoge sus notas y sale con Eldrath ([53-012](capitulos/53.md)).
+- Cap. 53, 00:16:32.560: Tentacol sale sin órdenes de Chopito ([53-013](capitulos/53.md)).
+- Cap. 53, 00:18:08.760: Un patrón al que le faltan súbditos ([53-014](capitulos/53.md)).
+- Cap. 53, 00:21:39.520: Un vecino dirige a Eldrath a la zona destrozada ([53-015](capitulos/53.md)).
+- Cap. 53, 00:23:03.600: Huellas de ida y vuelta ([53-016](capitulos/53.md)).
+- Cap. 53, 00:25:25.799: Tryel sale de la maleza con Chopito en la cabeza ([53-017](capitulos/53.md)).
+- Cap. 53, 00:27:15.640: Los dos desaparecidos invitan al grupo a probar su obra ([53-018](capitulos/53.md)).
+- Cap. 53, 00:28:50.640: Un ring en la linde de Iktan ([53-019](capitulos/53.md)).
+- Cap. 53, 00:30:34.799: Cada cual ocupa su puesto ([53-020](capitulos/53.md)).
+- Cap. 53, 00:32:49.000: El embudo de Chopito alcanza a Oghma ([53-021](capitulos/53.md)).
+- Cap. 53, 00:35:04.160: Si uno falla, fallan todos ([53-022](capitulos/53.md)).
+- Cap. 53, 00:38:57.400: Eldrath tapona el embudo ([53-024](capitulos/53.md)).
+- Cap. 53, 00:40:43.880: La última descarga cae como lluvia ([53-025](capitulos/53.md)).
+- Cap. 53, 00:43:06.480: La árbitra anuncia la prueba del coletazo ([53-026](capitulos/53.md)).
+- Cap. 53, 00:47:28.960: Agacharse, resbalar o quedarse junto al borde ([53-029](capitulos/53.md)).
+- Cap. 53, 00:49:07.280: La primera pasada se salva por poco ([53-030](capitulos/53.md)).
+- Cap. 53, 00:51:46.480: Eldrath y Tessa pactan ayudarse ([53-032](capitulos/53.md)).
+- Cap. 53, 00:53:55.480: Los polvos acaban sobre quienes los lanzan ([53-033](capitulos/53.md)).
+- Cap. 53, 00:55:35.799: Un fallo en la libreta de Tryel ([53-034](capitulos/53.md)).
+- Cap. 53, 00:59:46.680: La cadena de la kusarigama sirve de amarre ([53-036](capitulos/53.md)).
+- Cap. 53, 01:00:27.640: Un pergamino refuerza el vendaval ([53-037](capitulos/53.md)).
+- Cap. 53, 01:02:05.079: El aterrizaje de Tentacol ([53-038](capitulos/53.md)).
+- Cap. 53, 01:02:42.359: Tryel aprueba el ejercicio y Chopito acaba mareado ([53-039](capitulos/53.md)).
+- Cap. 53, 01:07:55.240: El primer lanzamiento se queda vacío ([53-042](capitulos/53.md)).
+- Cap. 53, 01:10:50.400: El grupo oye la voz de Eldrath ([53-043](capitulos/53.md)).
+- Cap. 53, 01:12:40.320: La ronda de la araña ([53-044](capitulos/53.md)).
+- Cap. 53, 01:13:37.719: Tinta y humo para seguir al pulpo invisible ([53-045](capitulos/53.md)).
+- Cap. 53, 01:16:10.159: Tryel ve dentro de la oscuridad de su hermano ([53-046](capitulos/53.md)).
+- Cap. 53, 01:17:00.120: El pulpo aterriza en la cara de Eldrath ([53-047](capitulos/53.md)).
+- Cap. 53, 01:19:20.159: La prueba de perder al dragón de vista ([53-048](capitulos/53.md)).
+- Cap. 53, 01:21:42.840: Una avanzada y una retaguardia entre paredes ([53-050](capitulos/53.md)).
+- Cap. 53, 01:24:22.360: Tryel hace callar el laberinto ([53-051](capitulos/53.md)).
+- Cap. 53, 01:25:27.760: Una mirada al norte y una cuerda a tientas ([53-052](capitulos/53.md)).
+- Cap. 53, 01:27:25.480: De espaldas al olor de la fogata ([53-053](capitulos/53.md)).
+- Cap. 53, 01:28:13.199: El eco y la cuerda llevan al grupo al norte ([53-054](capitulos/53.md)).
+- Cap. 53, 01:29:33.719: Tryel le pide más colaboración a su hermano ([53-055](capitulos/53.md)).
+- Cap. 53, 01:35:11.760: Eldrath reparte los blancos desde el enlace mental ([53-059](capitulos/53.md)).
+- Cap. 53, 01:44:36.320: Eldrath concentra sus dagas en el wyvern herido ([53-064](capitulos/53.md)).
+- Cap. 53, 01:50:33.560: El segundo aguijonazo derriba a Tesara ([53-067](capitulos/53.md)).
+- Cap. 53, 01:53:49.119: El wyvern deshace el eco y Eldrath intenta socorrer a Tesara ([53-069](capitulos/53.md)).
+- Cap. 53, 02:00:47.199: Palabras de curación para Tentacol y Tesara ([53-071](capitulos/53.md)).
+- Cap. 53, 02:02:41.239: Tryel discute con Eldrath sobre el resultado ([53-072](capitulos/53.md)).
+- Cap. 53, 02:04:27.920: Eldrath contiene la hemorragia de Tesara ([53-073](capitulos/53.md)).
+- Cap. 53, 02:05:42.639: Oghma defiende el trabajo de Tryel ([53-074](capitulos/53.md)).
+- Cap. 53, 02:06:45.880: Chopito pone su propia nota en acuano ([53-075](capitulos/53.md)).
+- Cap. 53, 02:08:29.040: La heroína de Oghma ([53-076](capitulos/53.md)).
+- Cap. 53, 02:10:35.679: Los viajeros toman caminos distintos en Iktan ([53-078](capitulos/53.md)).
+- Cap. 53, 02:13:06.079: Walulu examina las heridas del aguijón ([53-080](capitulos/53.md)).
+- Cap. 54, 00:01:12.479: Eldrath recuerda el ritual de Walulu ([54-002](capitulos/54.md)).
+- Cap. 54, 00:02:05.399: Los hermanos vuelven a trabajar juntos en el campo ([54-003](capitulos/54.md)).
+- Cap. 54, 00:04:18.919: Las espadas de Tryel y el colgante de Eldrath ([54-006](capitulos/54.md)).
+- Cap. 54, 00:06:12.880: Una apuesta de cinco monedas ([54-007](capitulos/54.md)).
+- Cap. 54, 00:08:08.800: Eldrath gana el duelo e Ilikar paga ([54-008](capitulos/54.md)).
+- Cap. 54, 00:09:35.440: Ilikar dice que ha muerto dos veces ([54-009](capitulos/54.md)).
+- Cap. 54, 00:11:20.040: Ilikar distingue a Archi de Sir Poncelot ([54-010](capitulos/54.md)).
+- Cap. 54, 00:13:22.199: El veneno de la guarida y la defensa contra el dragón ([54-011](capitulos/54.md)).
+- Cap. 54, 00:16:25.959: Walulu trata a Tesara con magia feérica ([54-013](capitulos/54.md)).
+- Cap. 54, 00:17:13.199: Un manantial entre las ruinas ([54-014](capitulos/54.md)).
+- Cap. 54, 00:18:05.360: Las plantas que cambian a sus vecinas ([54-015](capitulos/54.md)).
+- Cap. 54, 00:18:59.480: Tres colores junto al estanque ([54-016](capitulos/54.md)).
+- Cap. 54, 00:20:25.919: Ilikar se apunta a la expedición ([54-017](capitulos/54.md)).
+- Cap. 54, 00:23:04.720: Un chuletón antes de salir ([54-019](capitulos/54.md)).
+- Cap. 54, 00:24:00.279: Tryel come la fruta de su hermano ([54-020](capitulos/54.md)).
+- Cap. 54, 00:25:49.720: El pedazo que comparte Tryel ([54-021](capitulos/54.md)).
+- Cap. 54, 00:26:38.640: La libreta de Ilikar no identifica la flor ([54-022](capitulos/54.md)).
+- Cap. 54, 00:28:56.240: Eleanor acepta salir con los viajeros ([54-023](capitulos/54.md)).
+- Cap. 54, 00:32:18.840: Escamas azules entre flores azules ([54-025](capitulos/54.md)).
+- Cap. 54, 00:34:43.399: Descanso con el estómago lleno ([54-026](capitulos/54.md)).
+- Cap. 54, 00:37:29.280: Los viajeros discrepan sobre la dirección ([54-027](capitulos/54.md)).
+- Cap. 54, 00:40:23.680: Un viajero con pétalos en la mochila ([54-028](capitulos/54.md)).
+- Cap. 54, 00:44:36.280: Zelatros estudia la diversidad de la selva ([54-029](capitulos/54.md)).
+- Cap. 54, 00:47:00.400: Zelatros acepta ir sin cobrar ([54-030](capitulos/54.md)).
+- Cap. 54, 00:50:10.680: El límite del conocimiento de Zelatros ([54-033](capitulos/54.md)).
+- Cap. 54, 00:51:30.079: El grupo pierde de vista a Ilikar ([54-034](capitulos/54.md)).
+- Cap. 54, 00:53:30.119: Eldrath encuentra a Ilikar encajado en un hoyo ([54-035](capitulos/54.md)).
+- Cap. 54, 00:55:31.760: Eleanor saca a Ilikar del hoyo ([54-036](capitulos/54.md)).
+- Cap. 54, 00:59:11.240: Tryel regresa con un tronco ([54-038](capitulos/54.md)).
+- Cap. 54, 01:00:22.520: Eldrath se pone en marcha ([54-039](capitulos/54.md)).
+- Cap. 54, 01:01:03.280: Un estanque brillante entre las ruinas ([54-040](capitulos/54.md)).
+- Cap. 54, 01:03:05.319: La advertencia de Eldrath ([54-042](capitulos/54.md)).
+- Cap. 54, 01:07:54.760: Eleanor queda ciega y presa del moho ([54-044](capitulos/54.md)).
+- Cap. 54, 01:09:44.319: Las raíces enganchan a Zelatros ([54-045](capitulos/54.md)).
+- Cap. 54, 01:12:03.600: Las dagas de Eldrath y el relevo de Ilikar ([54-046](capitulos/54.md)).
+- Cap. 54, 01:24:17.760: Tryel auxilia a Eldrath desde la invisibilidad ([54-051](capitulos/54.md)).
+- Cap. 54, 01:34:05.400: Eldrath abate la planta que retiene al druida ([54-055](capitulos/54.md)).
+- Cap. 54, 01:37:26.239: Ilikar se abre paso por el agua ([54-056](capitulos/54.md)).
+- Cap. 54, 01:43:34.520: El combate prosigue junto a la piedra ([54-058](capitulos/54.md)).
+- Cap. 54, 01:53:48.360: La daga deja la presa al alcance de Ilikar ([54-063](capitulos/54.md)).
+- Cap. 54, 02:09:57.280: El polen desata el baile ([54-072](capitulos/54.md)).
+- Cap. 54, 02:11:42.920: Tos al cabo de uno o dos minutos ([54-073](capitulos/54.md)).
+- Cap. 54, 02:14:21.480: Tryel recoge plantas y obliga a otro baile ([54-074](capitulos/54.md)).
+- Cap. 54, 02:19:54.000: Eldrath pide flores para Walulu y para las pociones ([54-076](capitulos/54.md)).
+- Cap. 54, 02:24:00.560: Zelatros entrega la muestra en el templo ([54-078](capitulos/54.md)).
+- Cap. 54, 02:25:04.640: Walulu explica para qué quiere las flores ([54-079](capitulos/54.md)).
+- Cap. 54, 02:25:46.920: Un escudo y un herborista para enfrentar al dragón ([54-080](capitulos/54.md)).
+- Cap. 54, 02:27:48.439: Tesara aún no se estabiliza ([54-081](capitulos/54.md)).
+- Cap. 54, 02:29:14.120: Un regalo sin perdón inmediato ([54-082](capitulos/54.md)).
+- Cap. 54, 02:41:22.560: El baño de Eldrath y los desenlaces pendientes ([54-090](capitulos/54.md)).
 
 ## Eleanor
 
@@ -2701,6 +2920,36 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 49, 02:23:55.920: Los papeles están escritos en abisal y ninguno lo conoce ([49-105](capitulos/49.md)).
 - Cap. 49, 02:31:18.160: Los papeles salen del templo en manos de Patata ([49-113](capitulos/49.md)).
 - Cap. 51, 00:04:38.880: Molly recordó el Ojo que Nox le había enseñado ([51-007](capitulos/51.md)).
+- Cap. 54, 00:00:18.000: Eleanor intenta conocer la organización de Iktan ([54-001](capitulos/54.md)).
+- Cap. 54, 00:28:56.240: Eleanor acepta salir con los viajeros ([54-023](capitulos/54.md)).
+- Cap. 54, 00:32:18.840: Escamas azules entre flores azules ([54-025](capitulos/54.md)).
+- Cap. 54, 00:34:43.399: Descanso con el estómago lleno ([54-026](capitulos/54.md)).
+- Cap. 54, 00:40:23.680: Un viajero con pétalos en la mochila ([54-028](capitulos/54.md)).
+- Cap. 54, 00:47:00.400: Zelatros acepta ir sin cobrar ([54-030](capitulos/54.md)).
+- Cap. 54, 00:48:32.520: La paladina supersticiosa y el goliat torpe ([54-031](capitulos/54.md)).
+- Cap. 54, 00:51:30.079: El grupo pierde de vista a Ilikar ([54-034](capitulos/54.md)).
+- Cap. 54, 00:55:31.760: Eleanor saca a Ilikar del hoyo ([54-036](capitulos/54.md)).
+- Cap. 54, 00:57:40.839: Los cuatro dinosaurios que recuerda Eleanor ([54-037](capitulos/54.md)).
+- Cap. 54, 01:00:22.520: Eldrath se pone en marcha ([54-039](capitulos/54.md)).
+- Cap. 54, 01:03:05.319: La advertencia de Eldrath ([54-042](capitulos/54.md)).
+- Cap. 54, 01:07:54.760: Eleanor queda ciega y presa del moho ([54-044](capitulos/54.md)).
+- Cap. 54, 01:12:03.600: Las dagas de Eldrath y el relevo de Ilikar ([54-046](capitulos/54.md)).
+- Cap. 54, 01:21:19.440: Eleanor rompe las hojas con su escudo ([54-050](capitulos/54.md)).
+- Cap. 54, 01:34:05.400: Eldrath abate la planta que retiene al druida ([54-055](capitulos/54.md)).
+- Cap. 54, 01:39:12.719: La ayuda invisible llega hasta Eleanor ([54-057](capitulos/54.md)).
+- Cap. 54, 01:43:34.520: El combate prosigue junto a la piedra ([54-058](capitulos/54.md)).
+- Cap. 54, 01:47:34.639: Una voz y una curación para Eleanor ([54-060](capitulos/54.md)).
+- Cap. 54, 01:57:21.480: El cuchillo de hielo alcanza también a Eleanor ([54-066](capitulos/54.md)).
+- Cap. 54, 02:00:26.159: Eleanor se cura al terminar la pelea ([54-067](capitulos/54.md)).
+- Cap. 54, 02:11:42.920: Tos al cabo de uno o dos minutos ([54-073](capitulos/54.md)).
+- Cap. 54, 02:17:33.359: El paño mojado de Eleanor ([54-075](capitulos/54.md)).
+- Cap. 54, 02:24:00.560: Zelatros entrega la muestra en el templo ([54-078](capitulos/54.md)).
+- Cap. 54, 02:25:04.640: Walulu explica para qué quiere las flores ([54-079](capitulos/54.md)).
+- Cap. 54, 02:25:46.920: Un escudo y un herborista para enfrentar al dragón ([54-080](capitulos/54.md)).
+- Cap. 54, 02:29:14.120: Un regalo sin perdón inmediato ([54-082](capitulos/54.md)).
+- Cap. 54, 02:37:45.359: Eleanor busca a Erandy en la taberna ([54-088](capitulos/54.md)).
+- Cap. 54, 02:39:08.840: Archi encierra a Eleanor en un cofre de otro plano ([54-089](capitulos/54.md)).
+- Cap. 54, 02:41:22.560: El baño de Eldrath y los desenlaces pendientes ([54-090](capitulos/54.md)).
 
 ## Elger Banana
 
@@ -2841,6 +3090,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 49, 02:31:18.160: Los papeles salen del templo en manos de Patata ([49-113](capitulos/49.md)).
 - Cap. 51, 00:04:38.880: Molly recordó el Ojo que Nox le había enseñado ([51-007](capitulos/51.md)).
 - Cap. 51, 00:18:37.080: Erandy ha indicado la zona de los pecios ([51-015](capitulos/51.md)).
+- Cap. 54, 02:37:45.359: Eleanor busca a Erandy en la taberna ([54-088](capitulos/54.md)).
 
 ## Eromov
 
@@ -2918,6 +3168,10 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 01:16:20.600: Los golpes del eco de Oghma abren el saco y caen seis zombis ([50-050](capitulos/50.md)).
 - Cap. 50, 01:44:04.280: Oghma supera el efecto que la había tumbado y dispara desde el suelo ([50-064](capitulos/50.md)).
 - Cap. 50, 01:51:11.639: Oghma cambia de sitio con su eco y parte en dos a un zombi ([50-068](capitulos/50.md)).
+- Cap. 53, 01:21:04.520: Una advertencia para la espada de Oghma ([53-049](capitulos/53.md)).
+- Cap. 53, 01:21:42.840: Una avanzada y una retaguardia entre paredes ([53-050](capitulos/53.md)).
+- Cap. 53, 01:37:15.679: Oghma invoca su espada y Tesara toma posición ([53-060](capitulos/53.md)).
+- Cap. 53, 01:46:17.840: El eco golpea y Oghma aparta a Tesara ([53-065](capitulos/53.md)).
 
 ## Espinas del Devorafango
 
@@ -2960,6 +3214,12 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 49, 01:42:52.440: Las cuatro estatuas superiores no contienen trampas ([49-075](capitulos/49.md)).
 - Cap. 49, 01:53:39.280: La comprobación de trampas no descubre a los enemigos ([49-083](capitulos/49.md)).
 
+## Estegosaurio del entrenamiento
+
+- Cap. 53, 01:30:56.400: La aldea ayuda a preparar el ring ([53-056](capitulos/53.md)).
+- Cap. 53, 01:32:38.719: El estegosaurio cae muerto delante de Tryel ([53-057](capitulos/53.md)).
+- Cap. 53, 01:33:27.520: Dos wyverns sobre el recinto ([53-058](capitulos/53.md)).
+
 ## Eztli
 
 - Cap. 34, 02:32:00.000: Eclosiona bebé dinosaurio ([34-018](capitulos/34.md)).
@@ -2998,6 +3258,29 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 46, 02:21:14.359: Zoltan y Angelique se retiran a una habitación ([46-066](capitulos/46.md)).
 - Cap. 48, 00:00:13.160: Naór recuerda el colegio y sus nuevos encuentros ([48-001](capitulos/48.md)).
 
+## Flores del estanque
+
+- Cap. 54, 00:16:25.959: Walulu trata a Tesara con magia feérica ([54-013](capitulos/54.md)).
+- Cap. 54, 00:18:59.480: Tres colores junto al estanque ([54-016](capitulos/54.md)).
+- Cap. 54, 00:26:38.640: La libreta de Ilikar no identifica la flor ([54-022](capitulos/54.md)).
+- Cap. 54, 01:02:32.359: Flores que solo nacen junto al estanque ([54-041](capitulos/54.md)).
+- Cap. 54, 01:04:47.680: Zelatros observa pétalos que laten ([54-043](capitulos/54.md)).
+- Cap. 54, 01:09:44.319: Las raíces enganchan a Zelatros ([54-045](capitulos/54.md)).
+- Cap. 54, 02:06:51.440: Una búsqueda bajo el agua ([54-070](capitulos/54.md)).
+- Cap. 54, 02:08:31.440: Pétalos y estambres para llevar a Iktan ([54-071](capitulos/54.md)).
+- Cap. 54, 02:09:57.280: El polen desata el baile ([54-072](capitulos/54.md)).
+- Cap. 54, 02:11:42.920: Tos al cabo de uno o dos minutos ([54-073](capitulos/54.md)).
+- Cap. 54, 02:14:21.480: Tryel recoge plantas y obliga a otro baile ([54-074](capitulos/54.md)).
+- Cap. 54, 02:17:33.359: El paño mojado de Eleanor ([54-075](capitulos/54.md)).
+- Cap. 54, 02:19:54.000: Eldrath pide flores para Walulu y para las pociones ([54-076](capitulos/54.md)).
+- Cap. 54, 02:21:56.680: Ilikar paga por dos infusiones ([54-077](capitulos/54.md)).
+- Cap. 54, 02:24:00.560: Zelatros entrega la muestra en el templo ([54-078](capitulos/54.md)).
+- Cap. 54, 02:25:04.640: Walulu explica para qué quiere las flores ([54-079](capitulos/54.md)).
+- Cap. 54, 02:27:48.439: Tesara aún no se estabiliza ([54-081](capitulos/54.md)).
+- Cap. 54, 02:31:12.200: Walulu advierte del peligro de preparar infusiones ([54-083](capitulos/54.md)).
+- Cap. 54, 02:36:08.359: Tryel e Ilikar beben los pétalos triturados ([54-087](capitulos/54.md)).
+- Cap. 54, 02:41:22.560: El baño de Eldrath y los desenlaces pendientes ([54-090](capitulos/54.md)).
+
 ## Forja del Águila de Sangre
 
 - Cap. 16, 02:10:40.000: Comercios de Cuicapalli y tatuajes ([16-018](capitulos/16.md)).
@@ -3020,6 +3303,9 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 46, 02:15:37.639: La búsqueda de comprador separa a Ione de Citlali ([46-062](capitulos/46.md)).
 - Cap. 46, 02:17:24.120: Froger compra el collar a Ione por veinticuatro monedas ([46-063](capitulos/46.md)).
 - Cap. 46, 02:21:14.359: Zoltan y Angelique se retiran a una habitación ([46-066](capitulos/46.md)).
+- Cap. 54, 02:33:40.800: Walulu presenta al druida a Froger ([54-085](capitulos/54.md)).
+- Cap. 54, 02:35:04.399: Primero tendrá que clasificar las plantas ([54-086](capitulos/54.md)).
+- Cap. 54, 02:41:22.560: El baño de Eldrath y los desenlaces pendientes ([54-090](capitulos/54.md)).
 
 ## Fuerte Aurora
 
@@ -3102,6 +3388,10 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 52, 02:07:32.360: Walulu acepta la baba en sus tarros ([52-074](capitulos/52.md)).
 - Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
 - Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
+- Cap. 53, 00:00:00.240: Iktan recibe a los viajeros de otros planos ([53-001](capitulos/53.md)).
+- Cap. 54, 00:02:28.480: Ilikar recuerda la cita con Naór ([54-004](capitulos/54.md)).
+- Cap. 54, 00:11:20.040: Ilikar distingue a Archi de Sir Poncelot ([54-010](capitulos/54.md)).
+- Cap. 54, 00:13:22.199: El veneno de la guarida y la defensa contra el dragón ([54-011](capitulos/54.md)).
 
 ## Gobs
 
@@ -3145,6 +3435,8 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:19:08.080: Walulu no puede identificar una tercera amenaza ([50-089](capitulos/50.md)).
 - Cap. 52, 00:12:38.680: Walulu comunica la muerte del Gran Árbol Anciano ([52-008](capitulos/52.md)).
 - Cap. 52, 00:14:06.240: El árbol servía para preparar un antiveneno ([52-009](capitulos/52.md)).
+- Cap. 53, 00:08:33.159: Una investigadora y una heroína de la savia ([53-008](capitulos/53.md)).
+- Cap. 54, 00:18:05.360: Las plantas que cambian a sus vecinas ([54-015](capitulos/54.md)).
 
 ## Granja de Patata
 
@@ -3165,6 +3457,9 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 00:03:15.680: Los guardias dejan entrar a Oghma ([50-004](capitulos/50.md)).
 - Cap. 50, 00:18:06.919: Walulu ha llamado de vuelta a los guardias del contorno ([50-013](capitulos/50.md)).
 - Cap. 52, 02:00:56.079: La guardia abre paso a la princesa ([52-071](capitulos/52.md)).
+- Cap. 53, 00:02:45.720: Tessa abastece a las guardias y estudia con Walulu ([53-004](capitulos/53.md)).
+- Cap. 54, 00:06:12.880: Una apuesta de cinco monedas ([54-007](capitulos/54.md)).
+- Cap. 54, 00:08:08.800: Eldrath gana el duelo e Ilikar paga ([54-008](capitulos/54.md)).
 
 ## Guayacán
 
@@ -3446,6 +3741,29 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
 - Cap. 52, 02:09:17.719: Naór propone cenar junto a la estatua de Tortas ([52-076](capitulos/52.md)).
 - Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
+- Cap. 53, 00:00:00.240: Iktan recibe a los viajeros de otros planos ([53-001](capitulos/53.md)).
+- Cap. 53, 00:01:03.760: Tentacol sopesa el poder del dragón ([53-002](capitulos/53.md)).
+- Cap. 53, 00:02:45.720: Tessa abastece a las guardias y estudia con Walulu ([53-004](capitulos/53.md)).
+- Cap. 53, 00:03:41.159: Oghma vive a pensión completa ([53-005](capitulos/53.md)).
+- Cap. 53, 00:08:33.159: Una investigadora y una heroína de la savia ([53-008](capitulos/53.md)).
+- Cap. 53, 00:21:39.520: Un vecino dirige a Eldrath a la zona destrozada ([53-015](capitulos/53.md)).
+- Cap. 53, 00:23:03.600: Huellas de ida y vuelta ([53-016](capitulos/53.md)).
+- Cap. 53, 00:28:50.640: Un ring en la linde de Iktan ([53-019](capitulos/53.md)).
+- Cap. 53, 01:19:20.159: La prueba de perder al dragón de vista ([53-048](capitulos/53.md)).
+- Cap. 53, 01:30:56.400: La aldea ayuda a preparar el ring ([53-056](capitulos/53.md)).
+- Cap. 53, 02:09:36.679: Tentacol pide llegar al agua ([53-077](capitulos/53.md)).
+- Cap. 53, 02:10:35.679: Los viajeros toman caminos distintos en Iktan ([53-078](capitulos/53.md)).
+- Cap. 53, 02:11:40.760: Un apoyo hasta el lago ([53-079](capitulos/53.md)).
+- Cap. 53, 02:13:06.079: Walulu examina las heridas del aguijón ([53-080](capitulos/53.md)).
+- Cap. 54, 00:00:18.000: Eleanor intenta conocer la organización de Iktan ([54-001](capitulos/54.md)).
+- Cap. 54, 00:03:35.239: La leyenda del suelo arrasado ([54-005](capitulos/54.md)).
+- Cap. 54, 00:04:18.919: Las espadas de Tryel y el colgante de Eldrath ([54-006](capitulos/54.md)).
+- Cap. 54, 00:28:56.240: Eleanor acepta salir con los viajeros ([54-023](capitulos/54.md)).
+- Cap. 54, 02:19:54.000: Eldrath pide flores para Walulu y para las pociones ([54-076](capitulos/54.md)).
+- Cap. 54, 02:24:00.560: Zelatros entrega la muestra en el templo ([54-078](capitulos/54.md)).
+- Cap. 54, 02:25:46.920: Un escudo y un herborista para enfrentar al dragón ([54-080](capitulos/54.md)).
+- Cap. 54, 02:32:11.840: La flora que solo ve en Iktan ([54-084](capitulos/54.md)).
+- Cap. 54, 02:33:40.800: Walulu presenta al druida a Froger ([54-085](capitulos/54.md)).
 
 ## Ilikar
 
@@ -3556,6 +3874,59 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
 - Cap. 52, 02:09:17.719: Naór propone cenar junto a la estatua de Tortas ([52-076](capitulos/52.md)).
 - Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
+- Cap. 54, 00:02:28.480: Ilikar recuerda la cita con Naór ([54-004](capitulos/54.md)).
+- Cap. 54, 00:06:12.880: Una apuesta de cinco monedas ([54-007](capitulos/54.md)).
+- Cap. 54, 00:08:08.800: Eldrath gana el duelo e Ilikar paga ([54-008](capitulos/54.md)).
+- Cap. 54, 00:09:35.440: Ilikar dice que ha muerto dos veces ([54-009](capitulos/54.md)).
+- Cap. 54, 00:11:20.040: Ilikar distingue a Archi de Sir Poncelot ([54-010](capitulos/54.md)).
+- Cap. 54, 00:13:22.199: El veneno de la guarida y la defensa contra el dragón ([54-011](capitulos/54.md)).
+- Cap. 54, 00:14:56.040: Ilikar conserva una piedra llamada Palopalo ([54-012](capitulos/54.md)).
+- Cap. 54, 00:20:25.919: Ilikar se apunta a la expedición ([54-017](capitulos/54.md)).
+- Cap. 54, 00:21:56.720: Archi insiste en invitar a Molly ([54-018](capitulos/54.md)).
+- Cap. 54, 00:23:04.720: Un chuletón antes de salir ([54-019](capitulos/54.md)).
+- Cap. 54, 00:24:00.279: Tryel come la fruta de su hermano ([54-020](capitulos/54.md)).
+- Cap. 54, 00:25:49.720: El pedazo que comparte Tryel ([54-021](capitulos/54.md)).
+- Cap. 54, 00:26:38.640: La libreta de Ilikar no identifica la flor ([54-022](capitulos/54.md)).
+- Cap. 54, 00:28:56.240: Eleanor acepta salir con los viajeros ([54-023](capitulos/54.md)).
+- Cap. 54, 00:32:18.840: Escamas azules entre flores azules ([54-025](capitulos/54.md)).
+- Cap. 54, 00:34:43.399: Descanso con el estómago lleno ([54-026](capitulos/54.md)).
+- Cap. 54, 00:37:29.280: Los viajeros discrepan sobre la dirección ([54-027](capitulos/54.md)).
+- Cap. 54, 00:40:23.680: Un viajero con pétalos en la mochila ([54-028](capitulos/54.md)).
+- Cap. 54, 00:44:36.280: Zelatros estudia la diversidad de la selva ([54-029](capitulos/54.md)).
+- Cap. 54, 00:47:00.400: Zelatros acepta ir sin cobrar ([54-030](capitulos/54.md)).
+- Cap. 54, 00:48:32.520: La paladina supersticiosa y el goliat torpe ([54-031](capitulos/54.md)).
+- Cap. 54, 00:49:38.400: Tryel recoge el arma de Ilikar ([54-032](capitulos/54.md)).
+- Cap. 54, 00:51:30.079: El grupo pierde de vista a Ilikar ([54-034](capitulos/54.md)).
+- Cap. 54, 00:53:30.119: Eldrath encuentra a Ilikar encajado en un hoyo ([54-035](capitulos/54.md)).
+- Cap. 54, 00:55:31.760: Eleanor saca a Ilikar del hoyo ([54-036](capitulos/54.md)).
+- Cap. 54, 00:57:40.839: Los cuatro dinosaurios que recuerda Eleanor ([54-037](capitulos/54.md)).
+- Cap. 54, 00:59:11.240: Tryel regresa con un tronco ([54-038](capitulos/54.md)).
+- Cap. 54, 01:00:22.520: Eldrath se pone en marcha ([54-039](capitulos/54.md)).
+- Cap. 54, 01:03:05.319: La advertencia de Eldrath ([54-042](capitulos/54.md)).
+- Cap. 54, 01:07:54.760: Eleanor queda ciega y presa del moho ([54-044](capitulos/54.md)).
+- Cap. 54, 01:12:03.600: Las dagas de Eldrath y el relevo de Ilikar ([54-046](capitulos/54.md)).
+- Cap. 54, 01:17:32.920: Una segunda planta prende a Ilikar ([54-048](capitulos/54.md)).
+- Cap. 54, 01:24:17.760: Tryel auxilia a Eldrath desde la invisibilidad ([54-051](capitulos/54.md)).
+- Cap. 54, 01:28:09.360: Ilikar saca al alosaurio de la boca ([54-052](capitulos/54.md)).
+- Cap. 54, 01:29:30.960: El peligro de quedar dentro ([54-053](capitulos/54.md)).
+- Cap. 54, 01:31:15.960: Las raíces vuelven a prender a Zelatros ([54-054](capitulos/54.md)).
+- Cap. 54, 01:34:05.400: Eldrath abate la planta que retiene al druida ([54-055](capitulos/54.md)).
+- Cap. 54, 01:37:26.239: Ilikar se abre paso por el agua ([54-056](capitulos/54.md)).
+- Cap. 54, 01:45:40.080: Fuego y frío contra la planta grande ([54-059](capitulos/54.md)).
+- Cap. 54, 01:48:57.000: Zelatros devuelve el favor a Ilikar ([54-061](capitulos/54.md)).
+- Cap. 54, 01:53:48.360: La daga deja la presa al alcance de Ilikar ([54-063](capitulos/54.md)).
+- Cap. 54, 01:54:40.800: Ilikar acaba con la planta desde el suelo ([54-064](capitulos/54.md)).
+- Cap. 54, 01:56:31.480: Alguien busca una piedra en el bolsillo ([54-065](capitulos/54.md)).
+- Cap. 54, 02:05:01.719: Tryel sale a la luz en manos de Ilikar ([54-069](capitulos/54.md)).
+- Cap. 54, 02:06:51.440: Una búsqueda bajo el agua ([54-070](capitulos/54.md)).
+- Cap. 54, 02:09:57.280: El polen desata el baile ([54-072](capitulos/54.md)).
+- Cap. 54, 02:11:42.920: Tos al cabo de uno o dos minutos ([54-073](capitulos/54.md)).
+- Cap. 54, 02:14:21.480: Tryel recoge plantas y obliga a otro baile ([54-074](capitulos/54.md)).
+- Cap. 54, 02:21:56.680: Ilikar paga por dos infusiones ([54-077](capitulos/54.md)).
+- Cap. 54, 02:31:12.200: Walulu advierte del peligro de preparar infusiones ([54-083](capitulos/54.md)).
+- Cap. 54, 02:36:08.359: Tryel e Ilikar beben los pétalos triturados ([54-087](capitulos/54.md)).
+- Cap. 54, 02:37:45.359: Eleanor busca a Erandy en la taberna ([54-088](capitulos/54.md)).
+- Cap. 54, 02:41:22.560: El baño de Eldrath y los desenlaces pendientes ([54-090](capitulos/54.md)).
 
 ## Infiltrada serpiente del festival de Iktan
 
@@ -4388,6 +4759,9 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 45, 00:28:53.720: Coyote activa la perla dentro del agua y contacta con Maris ([45-012](capitulos/45.md)).
 - Cap. 45, 00:32:35.440: Triel sale del lago y sus prácticas no le dan respiración acuática ([45-014](capitulos/45.md)).
 - Cap. 45, 00:44:28.200: El lago conduce por una gruta de corrientes hasta el mar ([45-019](capitulos/45.md)).
+- Cap. 53, 02:09:36.679: Tentacol pide llegar al agua ([53-077](capitulos/53.md)).
+- Cap. 53, 02:11:40.760: Un apoyo hasta el lago ([53-079](capitulos/53.md)).
+- Cap. 54, 02:41:22.560: El baño de Eldrath y los desenlaces pendientes ([54-090](capitulos/54.md)).
 
 ## Leo
 
@@ -4595,6 +4969,11 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 01:58:11.520: Entre los huesos del árbol solo asoma líquido negro ([50-073](capitulos/50.md)).
 - Cap. 50, 02:09:38.280: La expedición cuenta a Walulu lo que encontró bajo el árbol ([50-081](capitulos/50.md)).
 
+## Libreta de Ilikar
+
+- Cap. 54, 00:26:38.640: La libreta de Ilikar no identifica la flor ([54-022](capitulos/54.md)).
+- Cap. 54, 00:44:36.280: Zelatros estudia la diversidad de la selva ([54-029](capitulos/54.md)).
+
 ## Libro histórico mostrado por Walulu
 
 - Cap. 47, 02:07:40.440: Walulu remite a un antiguo ritual tras el ataque del dragón ([47-082](capitulos/47.md)).
@@ -4640,6 +5019,9 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 52, 02:07:32.360: Walulu acepta la baba en sus tarros ([52-074](capitulos/52.md)).
 - Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
 - Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
+- Cap. 53, 00:00:00.240: Iktan recibe a los viajeros de otros planos ([53-001](capitulos/53.md)).
+- Cap. 54, 00:02:28.480: Ilikar recuerda la cita con Naór ([54-004](capitulos/54.md)).
+- Cap. 54, 00:11:20.040: Ilikar distingue a Archi de Sir Poncelot ([54-010](capitulos/54.md)).
 
 ## Liz
 
@@ -4909,6 +5291,57 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:21:15.800: Oghma se anuncia como emisaria de un conde ([50-091](capitulos/50.md)).
 - Cap. 50, 02:22:05.000: Una habitación reservada y vino por una futura presentación ([50-092](capitulos/50.md)).
 - Cap. 50, 02:23:30.240: El sello de Oghma da apariencia oficial a los gastos ([50-093](capitulos/50.md)).
+- Cap. 53, 00:03:41.159: Oghma vive a pensión completa ([53-005](capitulos/53.md)).
+- Cap. 53, 00:04:13.239: Una mesa llena de papeles y viales verdes ([53-006](capitulos/53.md)).
+- Cap. 53, 00:06:20.280: Tesara se presenta a la recién llegada ([53-007](capitulos/53.md)).
+- Cap. 53, 00:08:33.159: Una investigadora y una heroína de la savia ([53-008](capitulos/53.md)).
+- Cap. 53, 00:09:48.000: El conde del que habla Oghma sigue ausente ([53-009](capitulos/53.md)).
+- Cap. 53, 00:10:23.399: Desde la mañana sin noticias de Tryel ([53-010](capitulos/53.md)).
+- Cap. 53, 00:12:33.800: Oghma se ofrece a ayudar a su nueva amiga ([53-011](capitulos/53.md)).
+- Cap. 53, 00:14:12.519: Tessa recoge sus notas y sale con Eldrath ([53-012](capitulos/53.md)).
+- Cap. 53, 00:16:32.560: Tentacol sale sin órdenes de Chopito ([53-013](capitulos/53.md)).
+- Cap. 53, 00:18:08.760: Un patrón al que le faltan súbditos ([53-014](capitulos/53.md)).
+- Cap. 53, 00:23:03.600: Huellas de ida y vuelta ([53-016](capitulos/53.md)).
+- Cap. 53, 00:25:25.799: Tryel sale de la maleza con Chopito en la cabeza ([53-017](capitulos/53.md)).
+- Cap. 53, 00:27:15.640: Los dos desaparecidos invitan al grupo a probar su obra ([53-018](capitulos/53.md)).
+- Cap. 53, 00:28:50.640: Un ring en la linde de Iktan ([53-019](capitulos/53.md)).
+- Cap. 53, 00:30:34.799: Cada cual ocupa su puesto ([53-020](capitulos/53.md)).
+- Cap. 53, 00:32:49.000: El embudo de Chopito alcanza a Oghma ([53-021](capitulos/53.md)).
+- Cap. 53, 00:35:04.160: Si uno falla, fallan todos ([53-022](capitulos/53.md)).
+- Cap. 53, 00:37:54.240: Un dracónido en el lugar de Oghma ([53-023](capitulos/53.md)).
+- Cap. 53, 00:40:43.880: La última descarga cae como lluvia ([53-025](capitulos/53.md)).
+- Cap. 53, 00:43:06.480: La árbitra anuncia la prueba del coletazo ([53-026](capitulos/53.md)).
+- Cap. 53, 00:49:07.280: La primera pasada se salva por poco ([53-030](capitulos/53.md)).
+- Cap. 53, 00:53:55.480: Los polvos acaban sobre quienes los lanzan ([53-033](capitulos/53.md)).
+- Cap. 53, 00:59:46.680: La cadena de la kusarigama sirve de amarre ([53-036](capitulos/53.md)).
+- Cap. 53, 01:00:27.640: Un pergamino refuerza el vendaval ([53-037](capitulos/53.md)).
+- Cap. 53, 01:02:42.359: Tryel aprueba el ejercicio y Chopito acaba mareado ([53-039](capitulos/53.md)).
+- Cap. 53, 01:07:55.240: El primer lanzamiento se queda vacío ([53-042](capitulos/53.md)).
+- Cap. 53, 01:10:50.400: El grupo oye la voz de Eldrath ([53-043](capitulos/53.md)).
+- Cap. 53, 01:12:40.320: La ronda de la araña ([53-044](capitulos/53.md)).
+- Cap. 53, 01:13:37.719: Tinta y humo para seguir al pulpo invisible ([53-045](capitulos/53.md)).
+- Cap. 53, 01:16:10.159: Tryel ve dentro de la oscuridad de su hermano ([53-046](capitulos/53.md)).
+- Cap. 53, 01:17:00.120: El pulpo aterriza en la cara de Eldrath ([53-047](capitulos/53.md)).
+- Cap. 53, 01:19:20.159: La prueba de perder al dragón de vista ([53-048](capitulos/53.md)).
+- Cap. 53, 01:21:04.520: Una advertencia para la espada de Oghma ([53-049](capitulos/53.md)).
+- Cap. 53, 01:21:42.840: Una avanzada y una retaguardia entre paredes ([53-050](capitulos/53.md)).
+- Cap. 53, 01:24:22.360: Tryel hace callar el laberinto ([53-051](capitulos/53.md)).
+- Cap. 53, 01:25:27.760: Una mirada al norte y una cuerda a tientas ([53-052](capitulos/53.md)).
+- Cap. 53, 01:27:25.480: De espaldas al olor de la fogata ([53-053](capitulos/53.md)).
+- Cap. 53, 01:28:13.199: El eco y la cuerda llevan al grupo al norte ([53-054](capitulos/53.md)).
+- Cap. 53, 01:37:15.679: Oghma invoca su espada y Tesara toma posición ([53-060](capitulos/53.md)).
+- Cap. 53, 01:39:37.920: Tesara recibe el aguijón destinado a Oghma ([53-061](capitulos/53.md)).
+- Cap. 53, 01:46:17.840: El eco golpea y Oghma aparta a Tesara ([53-065](capitulos/53.md)).
+- Cap. 53, 01:50:33.560: El segundo aguijonazo derriba a Tesara ([53-067](capitulos/53.md)).
+- Cap. 53, 01:53:49.119: El wyvern deshace el eco y Eldrath intenta socorrer a Tesara ([53-069](capitulos/53.md)).
+- Cap. 53, 01:56:12.719: Tryel y el nuevo eco contienen la última carga ([53-070](capitulos/53.md)).
+- Cap. 53, 02:00:47.199: Palabras de curación para Tentacol y Tesara ([53-071](capitulos/53.md)).
+- Cap. 53, 02:02:41.239: Tryel discute con Eldrath sobre el resultado ([53-072](capitulos/53.md)).
+- Cap. 53, 02:05:42.639: Oghma defiende el trabajo de Tryel ([53-074](capitulos/53.md)).
+- Cap. 53, 02:08:29.040: La heroína de Oghma ([53-076](capitulos/53.md)).
+- Cap. 53, 02:09:36.679: Tentacol pide llegar al agua ([53-077](capitulos/53.md)).
+- Cap. 53, 02:10:35.679: Los viajeros toman caminos distintos en Iktan ([53-078](capitulos/53.md)).
+- Cap. 53, 02:11:40.760: Un apoyo hasta el lago ([53-079](capitulos/53.md)).
 
 ## Mango
 
@@ -5152,6 +5585,20 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 40, 01:31:32.639: Tortas consigue aturdir a un enemigo y se repliega ([40-022](capitulos/40.md)).
 - Cap. 40, 01:37:01.719: Triel imita las patadas de Tortas e Ilikar mantiene la presión ([40-023](capitulos/40.md)).
 - Cap. 40, 01:41:12.760: Los últimos golpes y el remate de Tortas ([40-024](capitulos/40.md)).
+
+## Masas de moho del estanque
+
+- Cap. 54, 01:07:54.760: Eleanor queda ciega y presa del moho ([54-044](capitulos/54.md)).
+- Cap. 54, 01:12:03.600: Las dagas de Eldrath y el relevo de Ilikar ([54-046](capitulos/54.md)).
+- Cap. 54, 01:15:20.800: Tryel se cura y desaparece ([54-047](capitulos/54.md)).
+- Cap. 54, 01:21:19.440: Eleanor rompe las hojas con su escudo ([54-050](capitulos/54.md)).
+- Cap. 54, 01:24:17.760: Tryel auxilia a Eldrath desde la invisibilidad ([54-051](capitulos/54.md)).
+- Cap. 54, 01:34:05.400: Eldrath abate la planta que retiene al druida ([54-055](capitulos/54.md)).
+- Cap. 54, 01:39:12.719: La ayuda invisible llega hasta Eleanor ([54-057](capitulos/54.md)).
+- Cap. 54, 01:43:34.520: El combate prosigue junto a la piedra ([54-058](capitulos/54.md)).
+- Cap. 54, 01:47:34.639: Una voz y una curación para Eleanor ([54-060](capitulos/54.md)).
+- Cap. 54, 01:57:21.480: El cuchillo de hielo alcanza también a Eleanor ([54-066](capitulos/54.md)).
+- Cap. 54, 02:00:26.159: Eleanor se cura al terminar la pelea ([54-067](capitulos/54.md)).
 
 ## Melisa
 
@@ -5417,6 +5864,10 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 49, 02:20:27.680: Molly cuestiona que Eleanor siga tratando a Erandy como una niña ([49-103](capitulos/49.md)).
 - Cap. 49, 02:31:18.160: Los papeles salen del templo en manos de Patata ([49-113](capitulos/49.md)).
 - Cap. 51, 00:04:38.880: Molly recordó el Ojo que Nox le había enseñado ([51-007](capitulos/51.md)).
+- Cap. 54, 00:00:18.000: Eleanor intenta conocer la organización de Iktan ([54-001](capitulos/54.md)).
+- Cap. 54, 00:21:56.720: Archi insiste en invitar a Molly ([54-018](capitulos/54.md)).
+- Cap. 54, 02:37:45.359: Eleanor busca a Erandy en la taberna ([54-088](capitulos/54.md)).
+- Cap. 54, 02:39:08.840: Archi encierra a Eleanor en un cofre de otro plano ([54-089](capitulos/54.md)).
 
 ## Moneda negra del mercante
 
@@ -5461,6 +5912,12 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 48, 03:19:49.239: Tesara recoge una segunda muestra de las pozas ([48-126](capitulos/48.md)).
 - Cap. 48, 03:20:48.760: Coyote obtiene veneno del colmillo restante ([48-127](capitulos/48.md)).
 - Cap. 48, 03:21:47.680: Los compañeros abandonan la cueva heridos ([48-128](capitulos/48.md)).
+- Cap. 53, 00:02:06.840: La muestra de la cueva llega al alquimista ([53-003](capitulos/53.md)).
+- Cap. 54, 00:13:22.199: El veneno de la guarida y la defensa contra el dragón ([54-011](capitulos/54.md)).
+- Cap. 54, 00:16:25.959: Walulu trata a Tesara con magia feérica ([54-013](capitulos/54.md)).
+- Cap. 54, 02:19:54.000: Eldrath pide flores para Walulu y para las pociones ([54-076](capitulos/54.md)).
+- Cap. 54, 02:24:00.560: Zelatros entrega la muestra en el templo ([54-078](capitulos/54.md)).
+- Cap. 54, 02:25:04.640: Walulu explica para qué quiere las flores ([54-079](capitulos/54.md)).
 
 ## Mugre
 
@@ -5802,6 +6259,10 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
 - Cap. 52, 02:09:17.719: Naór propone cenar junto a la estatua de Tortas ([52-076](capitulos/52.md)).
 - Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
+- Cap. 53, 01:04:17.559: Amigos escritos sobre la lana ([53-040](capitulos/53.md)).
+- Cap. 53, 01:17:00.120: El pulpo aterriza en la cara de Eldrath ([53-047](capitulos/53.md)).
+- Cap. 54, 00:02:28.480: Ilikar recuerda la cita con Naór ([54-004](capitulos/54.md)).
+- Cap. 54, 00:13:22.199: El veneno de la guarida y la defensa contra el dragón ([54-011](capitulos/54.md)).
 
 ## Negociación
 
@@ -6335,6 +6796,13 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 ## Oliver
 
 - Cap. 47, 01:52:00.000: El dragón nombra a Oliver, hermano de Tesara ([47-074](capitulos/47.md)).
+- Cap. 53, 01:04:17.559: Amigos escritos sobre la lana ([53-040](capitulos/53.md)).
+
+## Palopalo
+
+- Cap. 54, 00:14:56.040: Ilikar conserva una piedra llamada Palopalo ([54-012](capitulos/54.md)).
+- Cap. 54, 01:56:31.480: Alguien busca una piedra en el bolsillo ([54-065](capitulos/54.md)).
+- Cap. 54, 02:05:01.719: Tryel sale a la luz en manos de Ilikar ([54-069](capitulos/54.md)).
 
 ## Papeles abisales recuperados por Patata
 
@@ -6680,6 +7148,8 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 47, 01:49:04.280: Chopito rechaza que le ofrezcan Perlasal ([47-071](capitulos/47.md)).
 - Cap. 50, 00:13:07.959: Los «primos» podrían estar en la taberna ([50-011](capitulos/50.md)).
 - Cap. 50, 02:18:33.160: Walulu enumera los contactos de Naór con los dirigentes ([50-088](capitulos/50.md)).
+- Cap. 53, 00:18:08.760: Un patrón al que le faltan súbditos ([53-014](capitulos/53.md)).
+- Cap. 53, 02:09:36.679: Tentacol pide llegar al agua ([53-077](capitulos/53.md)).
 
 ## Piedra sagrada de Iktan
 
@@ -6778,6 +7248,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 42, 01:49:27.280: Nox cambia los emblemas del Invictus y Pinky prende la pólvora ([42-057](capitulos/42.md)).
 - Cap. 42, 02:00:20.239: El Invictus explota contra la flota y los buques restantes se retiran ([42-062](capitulos/42.md)).
 - Cap. 42, 02:23:47.600: Taylor dispara a la frente de Bonnie y el director despide a tres personajes ([42-072](capitulos/42.md)).
+- Cap. 53, 01:06:50.880: Una oveja llamada Pinky ([53-041](capitulos/53.md)).
 
 ## Pirata llamado Jim
 
@@ -6847,6 +7318,26 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 01:16:20.600: Los golpes del eco de Oghma abren el saco y caen seis zombis ([50-050](capitulos/50.md)).
 - Cap. 52, 00:12:38.680: Walulu comunica la muerte del Gran Árbol Anciano ([52-008](capitulos/52.md)).
 
+## Plantas devoradoras del estanque
+
+- Cap. 54, 01:03:05.319: La advertencia de Eldrath ([54-042](capitulos/54.md)).
+- Cap. 54, 01:09:44.319: Las raíces enganchan a Zelatros ([54-045](capitulos/54.md)).
+- Cap. 54, 01:12:03.600: Las dagas de Eldrath y el relevo de Ilikar ([54-046](capitulos/54.md)).
+- Cap. 54, 01:15:20.800: Tryel se cura y desaparece ([54-047](capitulos/54.md)).
+- Cap. 54, 01:17:32.920: Una segunda planta prende a Ilikar ([54-048](capitulos/54.md)).
+- Cap. 54, 01:18:58.800: La forma de alosaurio ([54-049](capitulos/54.md)).
+- Cap. 54, 01:24:17.760: Tryel auxilia a Eldrath desde la invisibilidad ([54-051](capitulos/54.md)).
+- Cap. 54, 01:28:09.360: Ilikar saca al alosaurio de la boca ([54-052](capitulos/54.md)).
+- Cap. 54, 01:29:30.960: El peligro de quedar dentro ([54-053](capitulos/54.md)).
+- Cap. 54, 01:31:15.960: Las raíces vuelven a prender a Zelatros ([54-054](capitulos/54.md)).
+- Cap. 54, 01:34:05.400: Eldrath abate la planta que retiene al druida ([54-055](capitulos/54.md)).
+- Cap. 54, 01:37:26.239: Ilikar se abre paso por el agua ([54-056](capitulos/54.md)).
+- Cap. 54, 01:39:12.719: La ayuda invisible llega hasta Eleanor ([54-057](capitulos/54.md)).
+- Cap. 54, 01:45:40.080: Fuego y frío contra la planta grande ([54-059](capitulos/54.md)).
+- Cap. 54, 01:48:57.000: Zelatros devuelve el favor a Ilikar ([54-061](capitulos/54.md)).
+- Cap. 54, 01:53:48.360: La daga deja la presa al alcance de Ilikar ([54-063](capitulos/54.md)).
+- Cap. 54, 01:54:40.800: Ilikar acaba con la planta desde el suelo ([54-064](capitulos/54.md)).
+
 ## Pociones de Arwen
 
 - Cap. 28, 00:58:00.000: Blink abandona el collar y las serpientes se unen ([28-010](capitulos/28.md)).
@@ -6908,6 +7399,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 31, 00:24:00.000: Naór, princesa de Atlan, y el objetivo de llegar a Iktan ([31-005](capitulos/31.md)).
 - Cap. 32, 00:14:00.000: Patata explica guerra y autoridades ([32-004](capitulos/32.md)).
 - Cap. 42, 02:22:01.359: Taylor dice haber capturado al joven Jackie rumbo a Puerto de Espadas ([42-070](capitulos/42.md)).
+- Cap. 53, 00:06:20.280: Tesara se presenta a la recién llegada ([53-007](capitulos/53.md)).
 
 ## R53
 
@@ -6960,6 +7452,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:11:32.280: Walulu guarda la muestra bajo el altar ([50-083](capitulos/50.md)).
 - Cap. 52, 00:12:38.680: Walulu comunica la muerte del Gran Árbol Anciano ([52-008](capitulos/52.md)).
 - Cap. 52, 00:14:06.240: El árbol servía para preparar un antiveneno ([52-009](capitulos/52.md)).
+- Cap. 53, 00:08:33.159: Una investigadora y una heroína de la savia ([53-008](capitulos/53.md)).
 
 ## Ristel
 
@@ -6998,6 +7491,28 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 45, 00:48:40.520: La guía admite que huyó mientras quedaban compañeros ([45-020](capitulos/45.md)).
 - Cap. 45, 00:50:22.440: Tentacol encuentra coral roto y señales de armas cortantes ([45-021](capitulos/45.md)).
 - Cap. 45, 00:57:23.319: Naór detecta un rastro mágico hacia el norte ([45-023](capitulos/45.md)).
+
+## Ruinas del estanque de las flores
+
+- Cap. 54, 00:17:13.199: Un manantial entre las ruinas ([54-014](capitulos/54.md)).
+- Cap. 54, 00:18:05.360: Las plantas que cambian a sus vecinas ([54-015](capitulos/54.md)).
+- Cap. 54, 00:18:59.480: Tres colores junto al estanque ([54-016](capitulos/54.md)).
+- Cap. 54, 00:37:29.280: Los viajeros discrepan sobre la dirección ([54-027](capitulos/54.md)).
+- Cap. 54, 00:50:10.680: El límite del conocimiento de Zelatros ([54-033](capitulos/54.md)).
+- Cap. 54, 01:01:03.280: Un estanque brillante entre las ruinas ([54-040](capitulos/54.md)).
+- Cap. 54, 01:02:32.359: Flores que solo nacen junto al estanque ([54-041](capitulos/54.md)).
+- Cap. 54, 01:03:05.319: La advertencia de Eldrath ([54-042](capitulos/54.md)).
+- Cap. 54, 01:04:47.680: Zelatros observa pétalos que laten ([54-043](capitulos/54.md)).
+- Cap. 54, 01:07:54.760: Eleanor queda ciega y presa del moho ([54-044](capitulos/54.md)).
+- Cap. 54, 01:09:44.319: Las raíces enganchan a Zelatros ([54-045](capitulos/54.md)).
+- Cap. 54, 01:17:32.920: Una segunda planta prende a Ilikar ([54-048](capitulos/54.md)).
+- Cap. 54, 01:37:26.239: Ilikar se abre paso por el agua ([54-056](capitulos/54.md)).
+- Cap. 54, 02:02:47.960: Zelatros toma muestras de los hongos ([54-068](capitulos/54.md)).
+- Cap. 54, 02:06:51.440: Una búsqueda bajo el agua ([54-070](capitulos/54.md)).
+- Cap. 54, 02:08:31.440: Pétalos y estambres para llevar a Iktan ([54-071](capitulos/54.md)).
+- Cap. 54, 02:09:57.280: El polen desata el baile ([54-072](capitulos/54.md)).
+- Cap. 54, 02:17:33.359: El paño mojado de Eleanor ([54-075](capitulos/54.md)).
+- Cap. 54, 02:25:04.640: Walulu explica para qué quiere las flores ([54-079](capitulos/54.md)).
 
 ## Ruki Peten
 
@@ -7499,6 +8014,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 51, 03:26:35.120: La espera termina en los camarotes y junto a la alfombra ([51-098](capitulos/51.md)).
 - Cap. 52, 00:02:06.159: El desembarco tras la visita a Archi ([52-002](capitulos/52.md)).
 - Cap. 52, 00:28:10.919: El remedio empieza a hacer efecto en el camino ([52-018](capitulos/52.md)).
+- Cap. 54, 00:11:20.040: Ilikar distingue a Archi de Sir Poncelot ([54-010](capitulos/54.md)).
 
 ## Sirena cautiva del altar
 
@@ -7657,6 +8173,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 49, 02:23:55.920: Los papeles están escritos en abisal y ninguno lo conoce ([49-105](capitulos/49.md)).
 - Cap. 49, 02:28:32.560: La inscripción enlaza el fuego velado, los ojos y un santuario ([49-110](capitulos/49.md)).
 - Cap. 49, 02:31:18.160: Los papeles salen del templo en manos de Patata ([49-113](capitulos/49.md)).
+- Cap. 54, 00:00:18.000: Eleanor intenta conocer la organización de Iktan ([54-001](capitulos/54.md)).
 
 ## Tentacol
 
@@ -7790,6 +8307,51 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:12:13.159: Walulu reparte donaciones del templo ([50-084](capitulos/50.md)).
 - Cap. 50, 02:17:13.000: Walulu explica a Tortas por qué peligra la aldea ([50-087](capitulos/50.md)).
 - Cap. 50, 02:24:31.760: Tentacol y Chopito regresan al agua; Tortas, a la roca ([50-094](capitulos/50.md)).
+- Cap. 53, 00:01:03.760: Tentacol sopesa el poder del dragón ([53-002](capitulos/53.md)).
+- Cap. 53, 00:16:32.560: Tentacol sale sin órdenes de Chopito ([53-013](capitulos/53.md)).
+- Cap. 53, 00:18:08.760: Un patrón al que le faltan súbditos ([53-014](capitulos/53.md)).
+- Cap. 53, 00:23:03.600: Huellas de ida y vuelta ([53-016](capitulos/53.md)).
+- Cap. 53, 00:25:25.799: Tryel sale de la maleza con Chopito en la cabeza ([53-017](capitulos/53.md)).
+- Cap. 53, 00:27:15.640: Los dos desaparecidos invitan al grupo a probar su obra ([53-018](capitulos/53.md)).
+- Cap. 53, 00:28:50.640: Un ring en la linde de Iktan ([53-019](capitulos/53.md)).
+- Cap. 53, 00:30:34.799: Cada cual ocupa su puesto ([53-020](capitulos/53.md)).
+- Cap. 53, 00:32:49.000: El embudo de Chopito alcanza a Oghma ([53-021](capitulos/53.md)).
+- Cap. 53, 00:35:04.160: Si uno falla, fallan todos ([53-022](capitulos/53.md)).
+- Cap. 53, 00:38:57.400: Eldrath tapona el embudo ([53-024](capitulos/53.md)).
+- Cap. 53, 00:40:43.880: La última descarga cae como lluvia ([53-025](capitulos/53.md)).
+- Cap. 53, 00:43:06.480: La árbitra anuncia la prueba del coletazo ([53-026](capitulos/53.md)).
+- Cap. 53, 00:47:28.960: Agacharse, resbalar o quedarse junto al borde ([53-029](capitulos/53.md)).
+- Cap. 53, 00:49:07.280: La primera pasada se salva por poco ([53-030](capitulos/53.md)).
+- Cap. 53, 00:51:10.440: Ocho tentáculos para la segunda vuelta ([53-031](capitulos/53.md)).
+- Cap. 53, 00:53:55.480: Los polvos acaban sobre quienes los lanzan ([53-033](capitulos/53.md)).
+- Cap. 53, 00:57:24.200: Las lonas imitarán las alas ([53-035](capitulos/53.md)).
+- Cap. 53, 00:59:46.680: La cadena de la kusarigama sirve de amarre ([53-036](capitulos/53.md)).
+- Cap. 53, 01:00:27.640: Un pergamino refuerza el vendaval ([53-037](capitulos/53.md)).
+- Cap. 53, 01:02:05.079: El aterrizaje de Tentacol ([53-038](capitulos/53.md)).
+- Cap. 53, 01:02:42.359: Tryel aprueba el ejercicio y Chopito acaba mareado ([53-039](capitulos/53.md)).
+- Cap. 53, 01:07:55.240: El primer lanzamiento se queda vacío ([53-042](capitulos/53.md)).
+- Cap. 53, 01:10:50.400: El grupo oye la voz de Eldrath ([53-043](capitulos/53.md)).
+- Cap. 53, 01:12:40.320: La ronda de la araña ([53-044](capitulos/53.md)).
+- Cap. 53, 01:13:37.719: Tinta y humo para seguir al pulpo invisible ([53-045](capitulos/53.md)).
+- Cap. 53, 01:16:10.159: Tryel ve dentro de la oscuridad de su hermano ([53-046](capitulos/53.md)).
+- Cap. 53, 01:17:00.120: El pulpo aterriza en la cara de Eldrath ([53-047](capitulos/53.md)).
+- Cap. 53, 01:19:20.159: La prueba de perder al dragón de vista ([53-048](capitulos/53.md)).
+- Cap. 53, 01:21:42.840: Una avanzada y una retaguardia entre paredes ([53-050](capitulos/53.md)).
+- Cap. 53, 01:24:22.360: Tryel hace callar el laberinto ([53-051](capitulos/53.md)).
+- Cap. 53, 01:25:27.760: Una mirada al norte y una cuerda a tientas ([53-052](capitulos/53.md)).
+- Cap. 53, 01:27:25.480: De espaldas al olor de la fogata ([53-053](capitulos/53.md)).
+- Cap. 53, 01:28:13.199: El eco y la cuerda llevan al grupo al norte ([53-054](capitulos/53.md)).
+- Cap. 53, 01:30:56.400: La aldea ayuda a preparar el ring ([53-056](capitulos/53.md)).
+- Cap. 53, 01:42:02.840: El frío de un tentáculo alcanza a la bestia ([53-062](capitulos/53.md)).
+- Cap. 53, 01:43:35.119: La cola rompe la concentración de Tentacol ([53-063](capitulos/53.md)).
+- Cap. 53, 01:46:17.840: El eco golpea y Oghma aparta a Tesara ([53-065](capitulos/53.md)).
+- Cap. 53, 01:51:48.000: Tentacol derriba a uno y cae al retirarse ([53-068](capitulos/53.md)).
+- Cap. 53, 01:56:12.719: Tryel y el nuevo eco contienen la última carga ([53-070](capitulos/53.md)).
+- Cap. 53, 02:00:47.199: Palabras de curación para Tentacol y Tesara ([53-071](capitulos/53.md)).
+- Cap. 53, 02:02:41.239: Tryel discute con Eldrath sobre el resultado ([53-072](capitulos/53.md)).
+- Cap. 53, 02:06:45.880: Chopito pone su propia nota en acuano ([53-075](capitulos/53.md)).
+- Cap. 53, 02:09:36.679: Tentacol pide llegar al agua ([53-077](capitulos/53.md)).
+- Cap. 53, 02:11:40.760: Un apoyo hasta el lago ([53-079](capitulos/53.md)).
 
 ## Tesara Queen
 
@@ -7941,6 +8503,66 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 48, 03:21:47.680: Los compañeros abandonan la cueva heridos ([48-128](capitulos/48.md)).
 - Cap. 50, 00:26:25.440: Tryel sabe por Tesara que el dragón busca a los hermanos ([50-020](capitulos/50.md)).
 - Cap. 52, 00:02:50.800: Naór piensa en Leo y en su cuidadora ([52-003](capitulos/52.md)).
+- Cap. 53, 00:02:45.720: Tessa abastece a las guardias y estudia con Walulu ([53-004](capitulos/53.md)).
+- Cap. 53, 00:04:13.239: Una mesa llena de papeles y viales verdes ([53-006](capitulos/53.md)).
+- Cap. 53, 00:06:20.280: Tesara se presenta a la recién llegada ([53-007](capitulos/53.md)).
+- Cap. 53, 00:08:33.159: Una investigadora y una heroína de la savia ([53-008](capitulos/53.md)).
+- Cap. 53, 00:09:48.000: El conde del que habla Oghma sigue ausente ([53-009](capitulos/53.md)).
+- Cap. 53, 00:10:23.399: Desde la mañana sin noticias de Tryel ([53-010](capitulos/53.md)).
+- Cap. 53, 00:12:33.800: Oghma se ofrece a ayudar a su nueva amiga ([53-011](capitulos/53.md)).
+- Cap. 53, 00:14:12.519: Tessa recoge sus notas y sale con Eldrath ([53-012](capitulos/53.md)).
+- Cap. 53, 00:16:32.560: Tentacol sale sin órdenes de Chopito ([53-013](capitulos/53.md)).
+- Cap. 53, 00:18:08.760: Un patrón al que le faltan súbditos ([53-014](capitulos/53.md)).
+- Cap. 53, 00:23:03.600: Huellas de ida y vuelta ([53-016](capitulos/53.md)).
+- Cap. 53, 00:25:25.799: Tryel sale de la maleza con Chopito en la cabeza ([53-017](capitulos/53.md)).
+- Cap. 53, 00:27:15.640: Los dos desaparecidos invitan al grupo a probar su obra ([53-018](capitulos/53.md)).
+- Cap. 53, 00:28:50.640: Un ring en la linde de Iktan ([53-019](capitulos/53.md)).
+- Cap. 53, 00:30:34.799: Cada cual ocupa su puesto ([53-020](capitulos/53.md)).
+- Cap. 53, 00:32:49.000: El embudo de Chopito alcanza a Oghma ([53-021](capitulos/53.md)).
+- Cap. 53, 00:35:04.160: Si uno falla, fallan todos ([53-022](capitulos/53.md)).
+- Cap. 53, 00:37:54.240: Un dracónido en el lugar de Oghma ([53-023](capitulos/53.md)).
+- Cap. 53, 00:40:43.880: La última descarga cae como lluvia ([53-025](capitulos/53.md)).
+- Cap. 53, 00:43:06.480: La árbitra anuncia la prueba del coletazo ([53-026](capitulos/53.md)).
+- Cap. 53, 00:47:28.960: Agacharse, resbalar o quedarse junto al borde ([53-029](capitulos/53.md)).
+- Cap. 53, 00:49:07.280: La primera pasada se salva por poco ([53-030](capitulos/53.md)).
+- Cap. 53, 00:51:46.480: Eldrath y Tessa pactan ayudarse ([53-032](capitulos/53.md)).
+- Cap. 53, 00:53:55.480: Los polvos acaban sobre quienes los lanzan ([53-033](capitulos/53.md)).
+- Cap. 53, 00:55:35.799: Un fallo en la libreta de Tryel ([53-034](capitulos/53.md)).
+- Cap. 53, 01:00:27.640: Un pergamino refuerza el vendaval ([53-037](capitulos/53.md)).
+- Cap. 53, 01:02:42.359: Tryel aprueba el ejercicio y Chopito acaba mareado ([53-039](capitulos/53.md)).
+- Cap. 53, 01:04:17.559: Amigos escritos sobre la lana ([53-040](capitulos/53.md)).
+- Cap. 53, 01:07:55.240: El primer lanzamiento se queda vacío ([53-042](capitulos/53.md)).
+- Cap. 53, 01:10:50.400: El grupo oye la voz de Eldrath ([53-043](capitulos/53.md)).
+- Cap. 53, 01:12:40.320: La ronda de la araña ([53-044](capitulos/53.md)).
+- Cap. 53, 01:13:37.719: Tinta y humo para seguir al pulpo invisible ([53-045](capitulos/53.md)).
+- Cap. 53, 01:16:10.159: Tryel ve dentro de la oscuridad de su hermano ([53-046](capitulos/53.md)).
+- Cap. 53, 01:17:00.120: El pulpo aterriza en la cara de Eldrath ([53-047](capitulos/53.md)).
+- Cap. 53, 01:19:20.159: La prueba de perder al dragón de vista ([53-048](capitulos/53.md)).
+- Cap. 53, 01:21:42.840: Una avanzada y una retaguardia entre paredes ([53-050](capitulos/53.md)).
+- Cap. 53, 01:24:22.360: Tryel hace callar el laberinto ([53-051](capitulos/53.md)).
+- Cap. 53, 01:25:27.760: Una mirada al norte y una cuerda a tientas ([53-052](capitulos/53.md)).
+- Cap. 53, 01:27:25.480: De espaldas al olor de la fogata ([53-053](capitulos/53.md)).
+- Cap. 53, 01:28:13.199: El eco y la cuerda llevan al grupo al norte ([53-054](capitulos/53.md)).
+- Cap. 53, 01:37:15.679: Oghma invoca su espada y Tesara toma posición ([53-060](capitulos/53.md)).
+- Cap. 53, 01:39:37.920: Tesara recibe el aguijón destinado a Oghma ([53-061](capitulos/53.md)).
+- Cap. 53, 01:46:17.840: El eco golpea y Oghma aparta a Tesara ([53-065](capitulos/53.md)).
+- Cap. 53, 01:48:30.520: El latigazo que permite a Tesara retroceder ([53-066](capitulos/53.md)).
+- Cap. 53, 01:50:33.560: El segundo aguijonazo derriba a Tesara ([53-067](capitulos/53.md)).
+- Cap. 53, 01:53:49.119: El wyvern deshace el eco y Eldrath intenta socorrer a Tesara ([53-069](capitulos/53.md)).
+- Cap. 53, 01:56:12.719: Tryel y el nuevo eco contienen la última carga ([53-070](capitulos/53.md)).
+- Cap. 53, 02:00:47.199: Palabras de curación para Tentacol y Tesara ([53-071](capitulos/53.md)).
+- Cap. 53, 02:02:41.239: Tryel discute con Eldrath sobre el resultado ([53-072](capitulos/53.md)).
+- Cap. 53, 02:04:27.920: Eldrath contiene la hemorragia de Tesara ([53-073](capitulos/53.md)).
+- Cap. 53, 02:05:42.639: Oghma defiende el trabajo de Tryel ([53-074](capitulos/53.md)).
+- Cap. 53, 02:08:29.040: La heroína de Oghma ([53-076](capitulos/53.md)).
+- Cap. 53, 02:10:35.679: Los viajeros toman caminos distintos en Iktan ([53-078](capitulos/53.md)).
+- Cap. 53, 02:13:06.079: Walulu examina las heridas del aguijón ([53-080](capitulos/53.md)).
+- Cap. 54, 00:01:12.479: Eldrath recuerda el ritual de Walulu ([54-002](capitulos/54.md)).
+- Cap. 54, 00:13:22.199: El veneno de la guarida y la defensa contra el dragón ([54-011](capitulos/54.md)).
+- Cap. 54, 00:16:25.959: Walulu trata a Tesara con magia feérica ([54-013](capitulos/54.md)).
+- Cap. 54, 02:24:00.560: Zelatros entrega la muestra en el templo ([54-078](capitulos/54.md)).
+- Cap. 54, 02:25:04.640: Walulu explica para qué quiere las flores ([54-079](capitulos/54.md)).
+- Cap. 54, 02:27:48.439: Tesara aún no se estabiliza ([54-081](capitulos/54.md)).
 
 ## Tesoro de la cueva envenenada
 
@@ -8275,6 +8897,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 52, 00:00:19.240: Los dos recuerdos de la pelea nocturna ([52-001](capitulos/52.md)).
 - Cap. 52, 00:11:01.959: Ilikar pide cuentas a Naór ([52-007](capitulos/52.md)).
 - Cap. 52, 02:09:17.719: Naór propone cenar junto a la estatua de Tortas ([52-076](capitulos/52.md)).
+- Cap. 54, 00:57:40.839: Los cuatro dinosaurios que recuerda Eleanor ([54-037](capitulos/54.md)).
 
 ## Tortuga terapeuta del templo de Iktan
 
@@ -8325,6 +8948,7 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 51, 00:24:37.320: Una ballena engulle al Zampaolas ([51-017](capitulos/51.md)).
 - Cap. 51, 00:28:01.880: El barco encalla en el estómago ([51-018](capitulos/51.md)).
 - Cap. 51, 00:32:03.840: Cuatro salen y los trillizos guardan la nave ([51-019](capitulos/51.md)).
+- Cap. 54, 00:21:56.720: Archi insiste en invitar a Molly ([54-018](capitulos/54.md)).
 
 ## Tryel
 
@@ -8582,6 +9206,86 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 50, 02:21:15.800: Oghma se anuncia como emisaria de un conde ([50-091](capitulos/50.md)).
 - Cap. 50, 02:22:05.000: Una habitación reservada y vino por una futura presentación ([50-092](capitulos/50.md)).
 - Cap. 50, 02:23:30.240: El sello de Oghma da apariencia oficial a los gastos ([50-093](capitulos/50.md)).
+- Cap. 53, 00:10:23.399: Desde la mañana sin noticias de Tryel ([53-010](capitulos/53.md)).
+- Cap. 53, 00:12:33.800: Oghma se ofrece a ayudar a su nueva amiga ([53-011](capitulos/53.md)).
+- Cap. 53, 00:14:12.519: Tessa recoge sus notas y sale con Eldrath ([53-012](capitulos/53.md)).
+- Cap. 53, 00:18:08.760: Un patrón al que le faltan súbditos ([53-014](capitulos/53.md)).
+- Cap. 53, 00:21:39.520: Un vecino dirige a Eldrath a la zona destrozada ([53-015](capitulos/53.md)).
+- Cap. 53, 00:23:03.600: Huellas de ida y vuelta ([53-016](capitulos/53.md)).
+- Cap. 53, 00:25:25.799: Tryel sale de la maleza con Chopito en la cabeza ([53-017](capitulos/53.md)).
+- Cap. 53, 00:27:15.640: Los dos desaparecidos invitan al grupo a probar su obra ([53-018](capitulos/53.md)).
+- Cap. 53, 00:28:50.640: Un ring en la linde de Iktan ([53-019](capitulos/53.md)).
+- Cap. 53, 00:30:34.799: Cada cual ocupa su puesto ([53-020](capitulos/53.md)).
+- Cap. 53, 00:32:49.000: El embudo de Chopito alcanza a Oghma ([53-021](capitulos/53.md)).
+- Cap. 53, 00:35:04.160: Si uno falla, fallan todos ([53-022](capitulos/53.md)).
+- Cap. 53, 00:38:57.400: Eldrath tapona el embudo ([53-024](capitulos/53.md)).
+- Cap. 53, 00:40:43.880: La última descarga cae como lluvia ([53-025](capitulos/53.md)).
+- Cap. 53, 00:43:06.480: La árbitra anuncia la prueba del coletazo ([53-026](capitulos/53.md)).
+- Cap. 53, 00:45:01.440: Un pulpo con gafas de aviador ([53-027](capitulos/53.md)).
+- Cap. 53, 00:46:10.160: El pergamino agranda a Chopito ([53-028](capitulos/53.md)).
+- Cap. 53, 00:55:35.799: Un fallo en la libreta de Tryel ([53-034](capitulos/53.md)).
+- Cap. 53, 00:57:24.200: Las lonas imitarán las alas ([53-035](capitulos/53.md)).
+- Cap. 53, 01:00:27.640: Un pergamino refuerza el vendaval ([53-037](capitulos/53.md)).
+- Cap. 53, 01:02:42.359: Tryel aprueba el ejercicio y Chopito acaba mareado ([53-039](capitulos/53.md)).
+- Cap. 53, 01:04:17.559: Amigos escritos sobre la lana ([53-040](capitulos/53.md)).
+- Cap. 53, 01:06:50.880: Una oveja llamada Pinky ([53-041](capitulos/53.md)).
+- Cap. 53, 01:07:55.240: El primer lanzamiento se queda vacío ([53-042](capitulos/53.md)).
+- Cap. 53, 01:12:40.320: La ronda de la araña ([53-044](capitulos/53.md)).
+- Cap. 53, 01:16:10.159: Tryel ve dentro de la oscuridad de su hermano ([53-046](capitulos/53.md)).
+- Cap. 53, 01:17:00.120: El pulpo aterriza en la cara de Eldrath ([53-047](capitulos/53.md)).
+- Cap. 53, 01:19:20.159: La prueba de perder al dragón de vista ([53-048](capitulos/53.md)).
+- Cap. 53, 01:21:04.520: Una advertencia para la espada de Oghma ([53-049](capitulos/53.md)).
+- Cap. 53, 01:21:42.840: Una avanzada y una retaguardia entre paredes ([53-050](capitulos/53.md)).
+- Cap. 53, 01:24:22.360: Tryel hace callar el laberinto ([53-051](capitulos/53.md)).
+- Cap. 53, 01:29:33.719: Tryel le pide más colaboración a su hermano ([53-055](capitulos/53.md)).
+- Cap. 53, 01:30:56.400: La aldea ayuda a preparar el ring ([53-056](capitulos/53.md)).
+- Cap. 53, 01:32:38.719: El estegosaurio cae muerto delante de Tryel ([53-057](capitulos/53.md)).
+- Cap. 53, 01:33:27.520: Dos wyverns sobre el recinto ([53-058](capitulos/53.md)).
+- Cap. 53, 01:48:30.520: El latigazo que permite a Tesara retroceder ([53-066](capitulos/53.md)).
+- Cap. 53, 01:56:12.719: Tryel y el nuevo eco contienen la última carga ([53-070](capitulos/53.md)).
+- Cap. 53, 02:00:47.199: Palabras de curación para Tentacol y Tesara ([53-071](capitulos/53.md)).
+- Cap. 53, 02:02:41.239: Tryel discute con Eldrath sobre el resultado ([53-072](capitulos/53.md)).
+- Cap. 53, 02:05:42.639: Oghma defiende el trabajo de Tryel ([53-074](capitulos/53.md)).
+- Cap. 53, 02:06:45.880: Chopito pone su propia nota en acuano ([53-075](capitulos/53.md)).
+- Cap. 53, 02:08:29.040: La heroína de Oghma ([53-076](capitulos/53.md)).
+- Cap. 53, 02:10:35.679: Los viajeros toman caminos distintos en Iktan ([53-078](capitulos/53.md)).
+- Cap. 53, 02:11:40.760: Un apoyo hasta el lago ([53-079](capitulos/53.md)).
+- Cap. 54, 00:02:05.399: Los hermanos vuelven a trabajar juntos en el campo ([54-003](capitulos/54.md)).
+- Cap. 54, 00:04:18.919: Las espadas de Tryel y el colgante de Eldrath ([54-006](capitulos/54.md)).
+- Cap. 54, 00:06:12.880: Una apuesta de cinco monedas ([54-007](capitulos/54.md)).
+- Cap. 54, 00:08:08.800: Eldrath gana el duelo e Ilikar paga ([54-008](capitulos/54.md)).
+- Cap. 54, 00:09:35.440: Ilikar dice que ha muerto dos veces ([54-009](capitulos/54.md)).
+- Cap. 54, 00:14:56.040: Ilikar conserva una piedra llamada Palopalo ([54-012](capitulos/54.md)).
+- Cap. 54, 00:20:25.919: Ilikar se apunta a la expedición ([54-017](capitulos/54.md)).
+- Cap. 54, 00:24:00.279: Tryel come la fruta de su hermano ([54-020](capitulos/54.md)).
+- Cap. 54, 00:25:49.720: El pedazo que comparte Tryel ([54-021](capitulos/54.md)).
+- Cap. 54, 00:28:56.240: Eleanor acepta salir con los viajeros ([54-023](capitulos/54.md)).
+- Cap. 54, 00:32:18.840: Escamas azules entre flores azules ([54-025](capitulos/54.md)).
+- Cap. 54, 00:34:43.399: Descanso con el estómago lleno ([54-026](capitulos/54.md)).
+- Cap. 54, 00:37:29.280: Los viajeros discrepan sobre la dirección ([54-027](capitulos/54.md)).
+- Cap. 54, 00:40:23.680: Un viajero con pétalos en la mochila ([54-028](capitulos/54.md)).
+- Cap. 54, 00:47:00.400: Zelatros acepta ir sin cobrar ([54-030](capitulos/54.md)).
+- Cap. 54, 00:48:32.520: La paladina supersticiosa y el goliat torpe ([54-031](capitulos/54.md)).
+- Cap. 54, 00:49:38.400: Tryel recoge el arma de Ilikar ([54-032](capitulos/54.md)).
+- Cap. 54, 00:51:30.079: El grupo pierde de vista a Ilikar ([54-034](capitulos/54.md)).
+- Cap. 54, 00:59:11.240: Tryel regresa con un tronco ([54-038](capitulos/54.md)).
+- Cap. 54, 01:00:22.520: Eldrath se pone en marcha ([54-039](capitulos/54.md)).
+- Cap. 54, 01:12:03.600: Las dagas de Eldrath y el relevo de Ilikar ([54-046](capitulos/54.md)).
+- Cap. 54, 01:15:20.800: Tryel se cura y desaparece ([54-047](capitulos/54.md)).
+- Cap. 54, 01:24:17.760: Tryel auxilia a Eldrath desde la invisibilidad ([54-051](capitulos/54.md)).
+- Cap. 54, 01:39:12.719: La ayuda invisible llega hasta Eleanor ([54-057](capitulos/54.md)).
+- Cap. 54, 01:47:34.639: Una voz y una curación para Eleanor ([54-060](capitulos/54.md)).
+- Cap. 54, 01:56:31.480: Alguien busca una piedra en el bolsillo ([54-065](capitulos/54.md)).
+- Cap. 54, 02:05:01.719: Tryel sale a la luz en manos de Ilikar ([54-069](capitulos/54.md)).
+- Cap. 54, 02:06:51.440: Una búsqueda bajo el agua ([54-070](capitulos/54.md)).
+- Cap. 54, 02:09:57.280: El polen desata el baile ([54-072](capitulos/54.md)).
+- Cap. 54, 02:11:42.920: Tos al cabo de uno o dos minutos ([54-073](capitulos/54.md)).
+- Cap. 54, 02:14:21.480: Tryel recoge plantas y obliga a otro baile ([54-074](capitulos/54.md)).
+- Cap. 54, 02:21:56.680: Ilikar paga por dos infusiones ([54-077](capitulos/54.md)).
+- Cap. 54, 02:31:12.200: Walulu advierte del peligro de preparar infusiones ([54-083](capitulos/54.md)).
+- Cap. 54, 02:36:08.359: Tryel e Ilikar beben los pétalos triturados ([54-087](capitulos/54.md)).
+- Cap. 54, 02:37:45.359: Eleanor busca a Erandy en la taberna ([54-088](capitulos/54.md)).
+- Cap. 54, 02:41:22.560: El baño de Eldrath y los desenlaces pendientes ([54-090](capitulos/54.md)).
 
 ## Tutucan
 
@@ -8721,6 +9425,29 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 52, 02:08:19.480: Un favor a cambio de acoger a los recién llegados ([52-075](capitulos/52.md)).
 - Cap. 52, 02:09:17.719: Naór propone cenar junto a la estatua de Tortas ([52-076](capitulos/52.md)).
 - Cap. 52, 02:09:54.320: Ilikar corresponde al obsequio de Glob ([52-077](capitulos/52.md)).
+- Cap. 53, 00:02:45.720: Tessa abastece a las guardias y estudia con Walulu ([53-004](capitulos/53.md)).
+- Cap. 53, 00:08:33.159: Una investigadora y una heroína de la savia ([53-008](capitulos/53.md)).
+- Cap. 53, 02:04:27.920: Eldrath contiene la hemorragia de Tesara ([53-073](capitulos/53.md)).
+- Cap. 53, 02:10:35.679: Los viajeros toman caminos distintos en Iktan ([53-078](capitulos/53.md)).
+- Cap. 53, 02:13:06.079: Walulu examina las heridas del aguijón ([53-080](capitulos/53.md)).
+- Cap. 54, 00:01:12.479: Eldrath recuerda el ritual de Walulu ([54-002](capitulos/54.md)).
+- Cap. 54, 00:02:28.480: Ilikar recuerda la cita con Naór ([54-004](capitulos/54.md)).
+- Cap. 54, 00:16:25.959: Walulu trata a Tesara con magia feérica ([54-013](capitulos/54.md)).
+- Cap. 54, 00:17:13.199: Un manantial entre las ruinas ([54-014](capitulos/54.md)).
+- Cap. 54, 00:18:05.360: Las plantas que cambian a sus vecinas ([54-015](capitulos/54.md)).
+- Cap. 54, 00:18:59.480: Tres colores junto al estanque ([54-016](capitulos/54.md)).
+- Cap. 54, 01:01:03.280: Un estanque brillante entre las ruinas ([54-040](capitulos/54.md)).
+- Cap. 54, 01:02:32.359: Flores que solo nacen junto al estanque ([54-041](capitulos/54.md)).
+- Cap. 54, 02:19:54.000: Eldrath pide flores para Walulu y para las pociones ([54-076](capitulos/54.md)).
+- Cap. 54, 02:24:00.560: Zelatros entrega la muestra en el templo ([54-078](capitulos/54.md)).
+- Cap. 54, 02:25:04.640: Walulu explica para qué quiere las flores ([54-079](capitulos/54.md)).
+- Cap. 54, 02:25:46.920: Un escudo y un herborista para enfrentar al dragón ([54-080](capitulos/54.md)).
+- Cap. 54, 02:27:48.439: Tesara aún no se estabiliza ([54-081](capitulos/54.md)).
+- Cap. 54, 02:31:12.200: Walulu advierte del peligro de preparar infusiones ([54-083](capitulos/54.md)).
+- Cap. 54, 02:32:11.840: La flora que solo ve en Iktan ([54-084](capitulos/54.md)).
+- Cap. 54, 02:33:40.800: Walulu presenta al druida a Froger ([54-085](capitulos/54.md)).
+- Cap. 54, 02:35:04.399: Primero tendrá que clasificar las plantas ([54-086](capitulos/54.md)).
+- Cap. 54, 02:41:22.560: El baño de Eldrath y los desenlaces pendientes ([54-090](capitulos/54.md)).
 
 ## Winscore
 
@@ -8794,6 +9521,24 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 41, 02:16:37.800: Naór evacua al grupo y Winscore ve un dragón verde ([41-051](capitulos/41.md)).
 - Cap. 41, 02:20:48.880: Winscore y Blink se presentan ante el anciano ([41-053](capitulos/41.md)).
 - Cap. 41, 02:26:36.080: Leo llega al encuentro y la guarida sigue sin localizarse ([41-055](capitulos/41.md)).
+
+## Wyverns del entrenamiento
+
+- Cap. 53, 01:33:27.520: Dos wyverns sobre el recinto ([53-058](capitulos/53.md)).
+- Cap. 53, 01:35:11.760: Eldrath reparte los blancos desde el enlace mental ([53-059](capitulos/53.md)).
+- Cap. 53, 01:37:15.679: Oghma invoca su espada y Tesara toma posición ([53-060](capitulos/53.md)).
+- Cap. 53, 01:39:37.920: Tesara recibe el aguijón destinado a Oghma ([53-061](capitulos/53.md)).
+- Cap. 53, 01:42:02.840: El frío de un tentáculo alcanza a la bestia ([53-062](capitulos/53.md)).
+- Cap. 53, 01:43:35.119: La cola rompe la concentración de Tentacol ([53-063](capitulos/53.md)).
+- Cap. 53, 01:44:36.320: Eldrath concentra sus dagas en el wyvern herido ([53-064](capitulos/53.md)).
+- Cap. 53, 01:46:17.840: El eco golpea y Oghma aparta a Tesara ([53-065](capitulos/53.md)).
+- Cap. 53, 01:48:30.520: El latigazo que permite a Tesara retroceder ([53-066](capitulos/53.md)).
+- Cap. 53, 01:50:33.560: El segundo aguijonazo derriba a Tesara ([53-067](capitulos/53.md)).
+- Cap. 53, 01:51:48.000: Tentacol derriba a uno y cae al retirarse ([53-068](capitulos/53.md)).
+- Cap. 53, 01:53:49.119: El wyvern deshace el eco y Eldrath intenta socorrer a Tesara ([53-069](capitulos/53.md)).
+- Cap. 53, 01:56:12.719: Tryel y el nuevo eco contienen la última carga ([53-070](capitulos/53.md)).
+- Cap. 53, 02:13:06.079: Walulu examina las heridas del aguijón ([53-080](capitulos/53.md)).
+- Cap. 54, 00:01:12.479: Eldrath recuerda el ritual de Walulu ([54-002](capitulos/54.md)).
 
 ## Xoltacan
 
@@ -9015,6 +9760,46 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 15, 02:56:30.000: Treinta monedas repartidas entre cuatro; el dragón busca a la abuela ([15-022](capitulos/15.md)).
 - Cap. 16, 00:02:20.000: Muerte del elfo referida y búsqueda de templo ([16-002](capitulos/16.md)).
 
+## Zelatros
+
+- Cap. 54, 00:29:58.880: Zelatros recorre el camino buscando flores ([54-024](capitulos/54.md)).
+- Cap. 54, 00:32:18.840: Escamas azules entre flores azules ([54-025](capitulos/54.md)).
+- Cap. 54, 00:34:43.399: Descanso con el estómago lleno ([54-026](capitulos/54.md)).
+- Cap. 54, 00:40:23.680: Un viajero con pétalos en la mochila ([54-028](capitulos/54.md)).
+- Cap. 54, 00:44:36.280: Zelatros estudia la diversidad de la selva ([54-029](capitulos/54.md)).
+- Cap. 54, 00:47:00.400: Zelatros acepta ir sin cobrar ([54-030](capitulos/54.md)).
+- Cap. 54, 00:48:32.520: La paladina supersticiosa y el goliat torpe ([54-031](capitulos/54.md)).
+- Cap. 54, 00:49:38.400: Tryel recoge el arma de Ilikar ([54-032](capitulos/54.md)).
+- Cap. 54, 00:50:10.680: El límite del conocimiento de Zelatros ([54-033](capitulos/54.md)).
+- Cap. 54, 00:51:30.079: El grupo pierde de vista a Ilikar ([54-034](capitulos/54.md)).
+- Cap. 54, 00:53:30.119: Eldrath encuentra a Ilikar encajado en un hoyo ([54-035](capitulos/54.md)).
+- Cap. 54, 01:00:22.520: Eldrath se pone en marcha ([54-039](capitulos/54.md)).
+- Cap. 54, 01:04:47.680: Zelatros observa pétalos que laten ([54-043](capitulos/54.md)).
+- Cap. 54, 01:09:44.319: Las raíces enganchan a Zelatros ([54-045](capitulos/54.md)).
+- Cap. 54, 01:12:03.600: Las dagas de Eldrath y el relevo de Ilikar ([54-046](capitulos/54.md)).
+- Cap. 54, 01:15:20.800: Tryel se cura y desaparece ([54-047](capitulos/54.md)).
+- Cap. 54, 01:18:58.800: La forma de alosaurio ([54-049](capitulos/54.md)).
+- Cap. 54, 01:28:09.360: Ilikar saca al alosaurio de la boca ([54-052](capitulos/54.md)).
+- Cap. 54, 01:29:30.960: El peligro de quedar dentro ([54-053](capitulos/54.md)).
+- Cap. 54, 01:31:15.960: Las raíces vuelven a prender a Zelatros ([54-054](capitulos/54.md)).
+- Cap. 54, 01:34:05.400: Eldrath abate la planta que retiene al druida ([54-055](capitulos/54.md)).
+- Cap. 54, 01:48:57.000: Zelatros devuelve el favor a Ilikar ([54-061](capitulos/54.md)).
+- Cap. 54, 01:51:27.599: El druida se cura en forma de dinosaurio ([54-062](capitulos/54.md)).
+- Cap. 54, 01:57:21.480: El cuchillo de hielo alcanza también a Eleanor ([54-066](capitulos/54.md)).
+- Cap. 54, 02:00:26.159: Eleanor se cura al terminar la pelea ([54-067](capitulos/54.md)).
+- Cap. 54, 02:02:47.960: Zelatros toma muestras de los hongos ([54-068](capitulos/54.md)).
+- Cap. 54, 02:08:31.440: Pétalos y estambres para llevar a Iktan ([54-071](capitulos/54.md)).
+- Cap. 54, 02:09:57.280: El polen desata el baile ([54-072](capitulos/54.md)).
+- Cap. 54, 02:11:42.920: Tos al cabo de uno o dos minutos ([54-073](capitulos/54.md)).
+- Cap. 54, 02:24:00.560: Zelatros entrega la muestra en el templo ([54-078](capitulos/54.md)).
+- Cap. 54, 02:25:04.640: Walulu explica para qué quiere las flores ([54-079](capitulos/54.md)).
+- Cap. 54, 02:25:46.920: Un escudo y un herborista para enfrentar al dragón ([54-080](capitulos/54.md)).
+- Cap. 54, 02:31:12.200: Walulu advierte del peligro de preparar infusiones ([54-083](capitulos/54.md)).
+- Cap. 54, 02:32:11.840: La flora que solo ve en Iktan ([54-084](capitulos/54.md)).
+- Cap. 54, 02:33:40.800: Walulu presenta al druida a Froger ([54-085](capitulos/54.md)).
+- Cap. 54, 02:35:04.399: Primero tendrá que clasificar las plantas ([54-086](capitulos/54.md)).
+- Cap. 54, 02:41:22.560: El baño de Eldrath y los desenlaces pendientes ([54-090](capitulos/54.md)).
+
 ## Zippo
 
 - Cap. 01, 01:30:03.000: Incidente con la criatura ígnea ([01-022](capitulos/01.md)).
@@ -9108,4 +9893,5 @@ Una entrada por identidad revisada, con sus variantes agrupadas. Las etiquetas d
 - Cap. 46, 02:03:44.679: Zoltan toma una cerveza y Angelique lo corteja ([46-057](capitulos/46.md)).
 - Cap. 46, 02:21:14.359: Zoltan y Angelique se retiran a una habitación ([46-066](capitulos/46.md)).
 - Cap. 47, 02:17:15.880: Angelique cuenta a Patata su encuentro con Zoltan ([47-090](capitulos/47.md)).
+- Cap. 54, 00:57:40.839: Los cuatro dinosaurios que recuerda Eleanor ([54-037](capitulos/54.md)).
 
